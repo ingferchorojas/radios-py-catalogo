@@ -487,9 +487,8 @@
       "source": "https://www.desdeparaguay.com/1300",
       "verifiedAt": "2026-11-05",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-11-28T10:12:27.660991+00:00"
+        "status": "available",
+        "checkedAt": "2026-11-28T20:47:47.125568+00:00"
       }
     },
     {
@@ -768,8 +767,9 @@
       "source": "https://www.desdeparaguay.com/aranduka",
       "verifiedAt": "2026-11-05",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-25T10:14:46.378142+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-11-28T20:47:47.125568+00:00"
       }
     },
     {
@@ -2506,9 +2506,8 @@
       "source": "https://www.desdeparaguay.com/multiradio",
       "verifiedAt": "2026-11-05",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-11-28T13:42:23.917346+00:00"
+        "status": "available",
+        "checkedAt": "2026-11-28T20:47:47.125568+00:00"
       }
     },
     {
@@ -2749,9 +2748,8 @@
       "source": "https://www.desdeparaguay.com/ciudad",
       "verifiedAt": "2026-11-26",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-11-28T12:12:19.872859+00:00"
+        "status": "available",
+        "checkedAt": "2026-11-28T20:47:47.125568+00:00"
       }
     },
     {
