@@ -1869,19 +1869,19 @@
           "url": "https://www.desdeparaguay.com/660",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/mov660/mov660.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/mov660/mov660.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/660"
         },
         {
           "url": "https://www.desdeparaguay.com/660",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/mov660/mov660.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/mov660/mov660.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/660"
         }
       ],
       "source": "https://www.desdeparaguay.com/660",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-11-29",
       "availability": {
         "status": "available",
         "checkedAt": "2026-11-28T07:15:05.415352+00:00"
@@ -3705,8 +3705,9 @@
       ],
       "verifiedAt": "2026-11-20",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-28T12:42:05.856027+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-11-29T11:12:48.878260+00:00"
       }
     }
   ]
