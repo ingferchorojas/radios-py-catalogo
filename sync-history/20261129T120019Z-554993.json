@@ -1,0 +1,25 @@
+{
+  "baseCommit": "ebcef46526b1a7e24a2c2be6154bb3b37a9b3ac8",
+  "createdAt": "2026-11-29T12:12:38.189255+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-centro",
+      "name": "Centro",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/centro",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/movcentro/movcentro.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/centro"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-11-29",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    }
+  ]
+}
