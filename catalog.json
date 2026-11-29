@@ -1217,8 +1217,9 @@
       "source": "https://www.desdeparaguay.com/hit",
       "verifiedAt": "2026-11-17",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-19T13:14:09.900627+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-11-29T20:49:43.554745+00:00"
       }
     },
     {
