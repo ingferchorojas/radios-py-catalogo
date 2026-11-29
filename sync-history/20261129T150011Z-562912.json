@@ -1,0 +1,18 @@
+{
+  "baseCommit": "f0459e1f30f0eacacd15e5b49c3f84474d72d4d7",
+  "createdAt": "2026-11-29T15:13:37.223207+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-medano",
+      "name": "Medano",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-11-29T15:13:36.248094+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
