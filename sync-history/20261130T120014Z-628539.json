@@ -1,0 +1,18 @@
+{
+  "baseCommit": "a731772ad8cd30442e66eae374a5ef46e0ea77d1",
+  "createdAt": "2026-11-30T12:11:55.042493+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-700",
+      "name": "Carlos A. López",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-11-30T12:11:54.074122+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
