@@ -3409,8 +3409,9 @@
       "source": "https://www.desdeparaguay.com/portaldelchaco",
       "verifiedAt": "2026-11-19",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-30T08:13:41.090344+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-11-30T22:16:46.239458+00:00"
       }
     },
     {

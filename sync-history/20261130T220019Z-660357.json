@@ -1,0 +1,19 @@
+{
+  "baseCommit": "14b27cd5c99a072c6833c8b496671ebdfd8bf5dc",
+  "createdAt": "2026-11-30T22:16:47.193497+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-portaldelchaco",
+      "name": "Portal del Chaco",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-11-30T22:16:46.239458+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
