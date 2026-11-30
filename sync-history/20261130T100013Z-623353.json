@@ -1,0 +1,47 @@
+{
+  "baseCommit": "6a928a0953b7c871522a2b63c9df0418c3199a39",
+  "createdAt": "2026-11-30T10:11:58.551941+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-4dmasnoticias",
+      "name": "4Dmás Noticias",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/4dmasnoticias",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/mov4dmasnoticias/mov4dmasnoticias.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/4dmasnoticias"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-11-30",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-curuguaty",
+      "name": "Curuguaty",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-11-30T10:11:57.686879+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-4dmasnoticias",
+      "name": "4Dmás Noticias",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-11-30T10:11:57.686879+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
