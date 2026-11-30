@@ -2605,9 +2605,8 @@
       "source": "https://www.desdeparaguay.com/1069",
       "verifiedAt": "2026-11-19",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-11-30T14:41:52.867403+00:00"
+        "status": "available",
+        "checkedAt": "2026-11-30T21:43:24.281130+00:00"
       }
     },
     {
@@ -3480,8 +3479,9 @@
       "source": "https://www.desdeparaguay.com/centro",
       "verifiedAt": "2026-11-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-30T07:44:44.613131+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-11-30T21:43:24.281130+00:00"
       }
     },
     {
