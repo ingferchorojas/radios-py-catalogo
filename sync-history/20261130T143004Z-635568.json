@@ -1,0 +1,30 @@
+{
+  "baseCommit": "f4999f0320a127182784281e9a8f71239a62d1e6",
+  "createdAt": "2026-11-30T14:41:53.800474+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "radio-encarnacion",
+      "name": "Radio Encarnación",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-11-30T14:41:52.867403+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1069",
+      "name": "Pilar Pilar",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-11-30T14:41:52.867403+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
