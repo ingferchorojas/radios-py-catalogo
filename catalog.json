@@ -1883,8 +1883,9 @@
       "source": "https://www.desdeparaguay.com/660",
       "verifiedAt": "2026-11-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-28T07:15:05.415352+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-11-30T02:44:30.115137+00:00"
       }
     },
     {
@@ -2023,9 +2024,8 @@
       "source": "https://www.desdeparaguay.com/megaestacion95",
       "verifiedAt": "2026-11-20",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-11-30T02:17:11.793603+00:00"
+        "status": "available",
+        "checkedAt": "2026-11-30T02:44:30.115137+00:00"
       }
     },
     {
@@ -3343,8 +3343,9 @@
       "source": "https://www.desdeparaguay.com/1420",
       "verifiedAt": "2026-11-09",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-27T13:13:51.207170+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-11-30T02:44:30.115137+00:00"
       }
     },
     {
