@@ -1,0 +1,18 @@
+{
+  "baseCommit": "df0d3647fbeb4660908422d1aa9a5f5792f3d27c",
+  "createdAt": "2026-11-30T11:12:46.058227+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-pueblo",
+      "name": "Pueblo",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-11-30T11:12:45.195149+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
