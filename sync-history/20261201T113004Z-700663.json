@@ -1,0 +1,62 @@
+{
+  "baseCommit": "950ee5713b04e300ff18243093f1cf2c6f23d316",
+  "createdAt": "2026-12-01T11:41:37.997074+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-centenario",
+      "name": "Centenario",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-01T11:41:37.027867+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-kaaguazu",
+      "name": "Kaaguazú",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-01T11:41:37.027867+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-delsol",
+      "name": "Del Sol",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-01T11:41:37.027867+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-fiesta",
+      "name": "Fiesta",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-01T11:41:37.027867+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-radiomas",
+      "name": "Más",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-01T11:41:37.027867+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
