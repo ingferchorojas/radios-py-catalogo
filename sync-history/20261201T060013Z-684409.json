@@ -1,0 +1,18 @@
+{
+  "baseCommit": "03bb6d2a66b22e0a06253645428237cf96456d92",
+  "createdAt": "2026-12-01T06:15:18.424366+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-ycuamandyyu",
+      "name": "Ycuamandyyú",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-01T06:15:17.447678+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
