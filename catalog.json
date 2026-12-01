@@ -2095,8 +2095,9 @@
       "source": "https://www.desdeparaguay.com/capital",
       "verifiedAt": "2026-11-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-30T07:14:58.642172+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-01T04:15:41.203418+00:00"
       }
     },
     {

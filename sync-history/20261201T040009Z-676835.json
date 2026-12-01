@@ -1,0 +1,19 @@
+{
+  "baseCommit": "13c0f93413831e5a9ca2d194869f82de460e02ff",
+  "createdAt": "2026-12-01T04:15:42.173518+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-capital",
+      "name": "Capital",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-01T04:15:41.203418+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
