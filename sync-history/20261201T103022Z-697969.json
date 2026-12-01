@@ -1,0 +1,43 @@
+{
+  "baseCommit": "62ff555f0152ca60cc87f81eee852512b10366d2",
+  "createdAt": "2026-12-01T10:48:47.602990+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-lacosta",
+      "name": "La Costa",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/lacosta",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/movlacosta/movlacosta.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/lacosta"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-capital",
+      "name": "Capital",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/capital",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/movcapital/movcapital.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/capital"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    }
+  ]
+}

@@ -1974,19 +1974,19 @@
           "url": "https://www.desdeparaguay.com/lacosta",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movlacosta/movlacosta.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movlacosta/movlacosta.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/lacosta"
         },
         {
           "url": "https://www.desdeparaguay.com/lacosta",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movlacosta/movlacosta.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movlacosta/movlacosta.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/lacosta"
         }
       ],
       "source": "https://www.desdeparaguay.com/lacosta",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-01",
       "availability": {
         "status": "available",
         "checkedAt": "2026-11-20T01:43:42.709926+00:00"
@@ -2080,19 +2080,19 @@
           "url": "https://www.desdeparaguay.com/capital",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movcapital/movcapital.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movcapital/movcapital.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/capital"
         },
         {
           "url": "https://www.desdeparaguay.com/capital",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movcapital/movcapital.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movcapital/movcapital.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/capital"
         }
       ],
       "source": "https://www.desdeparaguay.com/capital",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-01",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-01T07:17:41.888911+00:00"
