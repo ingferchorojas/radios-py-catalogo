@@ -2815,8 +2815,9 @@
       "source": "https://www.desdeparaguay.com/unasur",
       "verifiedAt": "2026-11-20",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-25T09:45:19.619588+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-01T02:16:21.949770+00:00"
       }
     },
     {
