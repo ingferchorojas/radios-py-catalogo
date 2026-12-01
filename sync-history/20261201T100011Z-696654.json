@@ -1,0 +1,18 @@
+{
+  "baseCommit": "26e3369d2e296e8aa4d1f4d2bc214f1bb034fabf",
+  "createdAt": "2026-12-01T10:12:14.448960+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-4dmasnoticias",
+      "name": "4Dmás Noticias",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-01T10:12:13.607890+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
