@@ -1,0 +1,25 @@
+{
+  "baseCommit": "eaf945a088b69f42b45a7c87f194302bbe2f755a",
+  "createdAt": "2026-12-01T09:12:07.910084+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-agr",
+      "name": "AGR",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/agr",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/movagr/movagr.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/agr"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    }
+  ]
+}
