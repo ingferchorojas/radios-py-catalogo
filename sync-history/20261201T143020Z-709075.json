@@ -1,0 +1,47 @@
+{
+  "baseCommit": "02075a10209c5a293c534625d930f6b26958762e",
+  "createdAt": "2026-12-01T14:42:17.691076+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-pueblo",
+      "name": "Pueblo",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/pueblo",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/movpueblo/movpueblo.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/pueblo"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "corazon",
+      "name": "Radio Corazón",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-01T14:42:16.771191+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-pueblo",
+      "name": "Pueblo",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-01T14:42:16.771191+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
