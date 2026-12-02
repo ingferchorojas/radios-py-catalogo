@@ -3630,8 +3630,9 @@
       ],
       "verifiedAt": "2026-11-28",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-01T06:15:17.447678+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-02T09:16:44.591314+00:00"
       }
     },
     {
@@ -3658,9 +3659,8 @@
       ],
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-02T08:17:28.589496+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-02T09:16:44.591314+00:00"
       }
     },
     {
@@ -3717,22 +3717,21 @@
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         },
         {
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         }
       ],
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-02",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-11-29T11:12:48.878260+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-02T09:16:44.591314+00:00"
       }
     }
   ]
