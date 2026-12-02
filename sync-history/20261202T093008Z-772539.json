@@ -1,0 +1,18 @@
+{
+  "baseCommit": "f66ea69c201e43483b8f7e35d6daa457674e1f3a",
+  "createdAt": "2026-12-02T09:45:57.008678+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-losangeles",
+      "name": "Los Angeles",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-02T09:45:56.158600+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}

@@ -2488,9 +2488,8 @@
       "source": "https://www.desdeparaguay.com/losangeles",
       "verifiedAt": "2026-11-19",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-02T08:17:28.589496+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-02T09:45:56.158600+00:00"
       }
     },
     {
