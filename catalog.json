@@ -1956,8 +1956,9 @@
       "source": "https://www.desdeparaguay.com/concepcion",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-25T10:14:46.378142+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-02T12:15:58.568219+00:00"
       }
     },
     {
@@ -2364,23 +2365,22 @@
           "url": "https://www.desdeparaguay.com/evolucion",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/evolucion"
         },
         {
           "url": "https://www.desdeparaguay.com/evolucion",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/evolucion"
         }
       ],
       "source": "https://www.desdeparaguay.com/evolucion",
-      "verifiedAt": "2026-11-07",
+      "verifiedAt": "2026-12-02",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-02T08:17:28.589496+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-02T12:15:58.568219+00:00"
       }
     },
     {
@@ -3286,8 +3286,9 @@
       "source": "https://www.desdeparaguay.com/lareddelsol",
       "verifiedAt": "2026-11-06",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-21T12:44:55.439889+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-02T12:15:58.568219+00:00"
       }
     },
     {
