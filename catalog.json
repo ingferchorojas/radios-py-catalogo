@@ -2099,9 +2099,8 @@
       "source": "https://www.desdeparaguay.com/capital",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-02T08:17:28.589496+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-02T10:15:11.617161+00:00"
       }
     },
     {
@@ -3049,9 +3048,8 @@
       "source": "https://www.desdeparaguay.com/tvillarrica",
       "verifiedAt": "2026-11-06",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-02T08:17:28.589496+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-02T10:15:11.617161+00:00"
       }
     },
     {
