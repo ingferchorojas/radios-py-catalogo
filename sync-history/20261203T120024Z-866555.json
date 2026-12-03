@@ -1,0 +1,18 @@
+{
+  "baseCommit": "c49bcfc75431764435500e4b17eb7a10aef2917b",
+  "createdAt": "2026-12-03T12:15:07.363015+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "universo",
+      "name": "Universo 970",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-03T12:15:06.478269+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
