@@ -2516,8 +2516,9 @@
       "source": "https://www.desdeparaguay.com/multiradio",
       "verifiedAt": "2026-11-05",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-02T11:44:54.955241+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-03T12:45:30.384183+00:00"
       }
     },
     {
@@ -2863,8 +2864,9 @@
       "source": "https://www.desdeparaguay.com/pueblo",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-03T10:46:17.807022+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-03T12:45:30.384183+00:00"
       }
     },
     {
@@ -2989,19 +2991,19 @@
           "url": "https://www.desdeparaguay.com/republica",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movrepublica/movrepublica.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movrepublica/movrepublica.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/republica"
         },
         {
           "url": "https://www.desdeparaguay.com/republica",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movrepublica/movrepublica.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movrepublica/movrepublica.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/republica"
         }
       ],
       "source": "https://www.desdeparaguay.com/republica",
-      "verifiedAt": "2026-11-05",
+      "verifiedAt": "2026-12-03",
       "availability": {
         "status": "available",
         "checkedAt": "2026-11-04T01:14:11.201638+00:00"
