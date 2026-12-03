@@ -1,0 +1,18 @@
+{
+  "baseCommit": "64126cf22e157de145bfd5021a0c86605cea1fe1",
+  "createdAt": "2026-12-03T15:13:57.157356+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "montecarlo",
+      "name": "Radio Montecarlo",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-03T15:13:56.165022+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
