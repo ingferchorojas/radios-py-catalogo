@@ -1,0 +1,106 @@
+{
+  "baseCommit": "b15d0e41c9bcfbc0e64a3720bc003c3835c322ee",
+  "createdAt": "2026-12-03T09:41:53.596607+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "nacional-san-pedro",
+      "name": "Radio Nacional San Pedro",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-03T09:41:52.713539+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 3
+    },
+    {
+      "action": "availability",
+      "id": "dsd-altopy",
+      "name": "Alto Paraguay",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-03T09:41:52.713539+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 3
+    },
+    {
+      "action": "availability",
+      "id": "dsd-aquidaban",
+      "name": "Aquidabán",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-03T09:41:52.713539+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 26
+    },
+    {
+      "action": "availability",
+      "id": "dsd-agr",
+      "name": "AGR",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-03T09:41:52.713539+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 28
+    },
+    {
+      "action": "availability",
+      "id": "dsd-curuguaty",
+      "name": "Curuguaty",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-03T09:41:52.713539+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 28
+    },
+    {
+      "action": "availability",
+      "id": "dsd-saltosdelguaira",
+      "name": "Multi",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-03T09:41:52.713539+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 37
+    },
+    {
+      "action": "availability",
+      "id": "dsd-lareddelsol",
+      "name": "La Red del Sol",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-03T09:41:52.713539+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 38
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1059",
+      "name": "Nacional San Pedro",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-03T09:41:52.713539+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 3
+    },
+    {
+      "action": "availability",
+      "id": "dsd-ycuamandyyu",
+      "name": "Ycuamandyyú",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-03T09:41:52.713539+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 8
+    }
+  ]
+}
