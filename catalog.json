@@ -234,9 +234,8 @@
       "source": "https://www.lanacion.com.py/medios/",
       "verifiedAt": "2026-10-27",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-03T13:45:04.600064+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-03T14:44:51.067755+00:00"
       }
     },
     {
@@ -261,9 +260,8 @@
       "source": "https://www.lanacion.com.py/medios/",
       "verifiedAt": "2026-10-27",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-03T11:45:54.120062+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-03T14:44:51.067755+00:00"
       }
     },
     {
@@ -289,9 +287,8 @@
       "source": "https://www.lanacion.com.py/medios/",
       "verifiedAt": "2026-10-27",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-03T11:45:54.120062+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-03T14:44:51.067755+00:00"
       }
     },
     {
@@ -2850,23 +2847,22 @@
           "url": "https://www.desdeparaguay.com/pueblo",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movpueblo/movpueblo.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movpueblo/movpueblo.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/pueblo"
         },
         {
           "url": "https://www.desdeparaguay.com/pueblo",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movpueblo/movpueblo.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movpueblo/movpueblo.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/pueblo"
         }
       ],
       "source": "https://www.desdeparaguay.com/pueblo",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-03",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-03T12:45:30.384183+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-03T14:44:51.067755+00:00"
       }
     },
     {
