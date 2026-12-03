@@ -1,0 +1,18 @@
+{
+  "baseCommit": "4efd0a57b2de76e855169f8db058249b49914180",
+  "createdAt": "2026-12-03T14:14:57.057495+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-multiradio",
+      "name": "Multi",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-03T14:14:56.079733+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}

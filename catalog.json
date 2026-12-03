@@ -2517,9 +2517,8 @@
       "source": "https://www.desdeparaguay.com/multiradio",
       "verifiedAt": "2026-11-05",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-03T12:45:30.384183+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-03T14:14:56.079733+00:00"
       }
     },
     {
