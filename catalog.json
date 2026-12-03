@@ -234,8 +234,9 @@
       "source": "https://www.lanacion.com.py/medios/",
       "verifiedAt": "2026-10-27",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-03T12:15:06.478269+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-03T13:45:04.600064+00:00"
       }
     },
     {
