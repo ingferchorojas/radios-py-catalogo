@@ -3413,23 +3413,22 @@
           "url": "https://www.desdeparaguay.com/portaldelchaco",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movportaldelchaco/movportaldelchaco.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movportaldelchaco/movportaldelchaco.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/portaldelchaco"
         },
         {
           "url": "https://www.desdeparaguay.com/portaldelchaco",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movportaldelchaco/movportaldelchaco.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movportaldelchaco/movportaldelchaco.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/portaldelchaco"
         }
       ],
       "source": "https://www.desdeparaguay.com/portaldelchaco",
-      "verifiedAt": "2026-11-19",
+      "verifiedAt": "2026-12-04",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-02T13:15:41.326555+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-04T07:43:57.323761+00:00"
       }
     },
     {
@@ -3499,9 +3498,8 @@
       "source": "https://www.desdeparaguay.com/centro",
       "verifiedAt": "2026-11-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-04T07:14:57.181596+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-04T07:43:57.323761+00:00"
       }
     },
     {
