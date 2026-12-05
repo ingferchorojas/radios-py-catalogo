@@ -2915,23 +2915,22 @@
           "url": "https://www.desdeparaguay.com/sanguri",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movsanguri/movsanguri.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movsanguri/movsanguri.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/sanguri"
         },
         {
           "url": "https://www.desdeparaguay.com/sanguri",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movsanguri/movsanguri.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movsanguri/movsanguri.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/sanguri"
         }
       ],
       "source": "https://www.desdeparaguay.com/sanguri",
-      "verifiedAt": "2026-11-06",
+      "verifiedAt": "2026-12-05",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-05T08:42:44.007972+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-05T11:11:18.171265+00:00"
       }
     },
     {

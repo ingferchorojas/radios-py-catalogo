@@ -1,0 +1,36 @@
+{
+  "baseCommit": "a1eaaf96ad22d17e81139cd86bf1d5207062429b",
+  "createdAt": "2026-12-05T11:11:19.137215+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-sanguri",
+      "name": "Sanguri",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/sanguri",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/movsanguri/movsanguri.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/sanguri"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-05",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-sanguri",
+      "name": "Sanguri",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-05T11:11:18.171265+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
