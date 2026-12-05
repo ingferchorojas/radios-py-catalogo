@@ -2932,8 +2932,9 @@
       "source": "https://www.desdeparaguay.com/sanguri",
       "verifiedAt": "2026-11-06",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-03T09:43:09.204928+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-05T08:42:44.007972+00:00"
       }
     },
     {

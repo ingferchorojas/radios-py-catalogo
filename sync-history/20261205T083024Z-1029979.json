@@ -1,0 +1,19 @@
+{
+  "baseCommit": "ae16f45a9a31ecf76564e3d7c4b1b045acfdebe0",
+  "createdAt": "2026-12-05T08:42:44.987003+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-sanguri",
+      "name": "Sanguri",
+      "availability": {
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-05T08:42:44.007972+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
