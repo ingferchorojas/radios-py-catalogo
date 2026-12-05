@@ -1677,8 +1677,9 @@
       "source": "https://www.desdeparaguay.com/serrania",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-04T23:12:14.715238+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-05T04:14:19.247761+00:00"
       }
     },
     {
@@ -1747,8 +1748,9 @@
       "source": "https://www.desdeparaguay.com/caraguatay",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-04T23:12:14.715238+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-05T04:14:19.247761+00:00"
       }
     },
     {
@@ -1782,8 +1784,9 @@
       "source": "https://www.desdeparaguay.com/altopy",
       "verifiedAt": "2026-11-30",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-04T23:12:14.715238+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-05T04:14:19.247761+00:00"
       }
     },
     {
@@ -1883,8 +1886,9 @@
       "source": "https://www.desdeparaguay.com/660",
       "verifiedAt": "2026-11-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-01T07:17:41.888911+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-05T04:14:19.247761+00:00"
       }
     },
     {
@@ -2649,8 +2653,9 @@
       "source": "https://www.desdeparaguay.com/piribebuy",
       "verifiedAt": "2026-11-06",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-04T23:12:14.715238+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-05T04:14:19.247761+00:00"
       }
     },
     {
@@ -2825,8 +2830,9 @@
       "source": "https://www.desdeparaguay.com/unasur",
       "verifiedAt": "2026-11-20",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-04T23:12:14.715238+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-05T04:14:19.247761+00:00"
       }
     },
     {
@@ -2860,8 +2866,9 @@
       "source": "https://www.desdeparaguay.com/pueblo",
       "verifiedAt": "2026-12-03",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-04T23:12:14.715238+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-05T04:14:19.247761+00:00"
       }
     },
     {
@@ -3384,8 +3391,9 @@
       "source": "https://www.desdeparaguay.com/700",
       "verifiedAt": "2026-11-30",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-04T23:12:14.715238+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-05T04:14:19.247761+00:00"
       }
     },
     {
