@@ -2860,8 +2860,9 @@
       "source": "https://www.desdeparaguay.com/pueblo",
       "verifiedAt": "2026-12-03",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-05T10:41:23.585788+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-05T21:12:09.342988+00:00"
       }
     },
     {
