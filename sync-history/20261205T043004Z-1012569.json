@@ -1,0 +1,25 @@
+{
+  "baseCommit": "f965e3253f1a73668548425227721c440a4f6f5a",
+  "createdAt": "2026-12-05T04:44:37.081666+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-universocde",
+      "name": "Universo",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/universocde",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/universocde"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-05",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    }
+  ]
+}
