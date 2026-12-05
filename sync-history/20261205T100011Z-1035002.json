@@ -1,0 +1,18 @@
+{
+  "baseCommit": "bad5e0918317017147aaa92663bc558ec9b53d3e",
+  "createdAt": "2026-12-05T10:11:45.424297+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-unasur",
+      "name": "Unasur",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-05T10:11:44.575258+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
