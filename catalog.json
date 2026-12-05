@@ -1781,8 +1781,9 @@
       "source": "https://www.desdeparaguay.com/altopy",
       "verifiedAt": "2026-12-05",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-05T07:44:05.947905+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-05T18:41:05.374846+00:00"
       }
     },
     {

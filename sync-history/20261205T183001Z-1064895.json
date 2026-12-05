@@ -1,0 +1,19 @@
+{
+  "baseCommit": "f28dbd090b9fa0750965166c8571e1141d66d5b9",
+  "createdAt": "2026-12-05T18:41:06.320059+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-altopy",
+      "name": "Alto Paraguay",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-05T18:41:05.374846+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
