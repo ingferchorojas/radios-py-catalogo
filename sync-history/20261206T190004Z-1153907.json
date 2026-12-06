@@ -1,0 +1,195 @@
+{
+  "baseCommit": "4b66a6db7d3cf7520b241652f2c38c3888fa05c3",
+  "createdAt": "2026-12-06T19:12:35.467217+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "nacional-san-pedro",
+      "name": "Radio Nacional San Pedro",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 10
+    },
+    {
+      "action": "availability",
+      "id": "dsd-serrania",
+      "name": "Serranía",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 19
+    },
+    {
+      "action": "availability",
+      "id": "dsd-caraguatay",
+      "name": "Caraguatay",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 19
+    },
+    {
+      "action": "availability",
+      "id": "dsd-660",
+      "name": "Regional",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 25
+    },
+    {
+      "action": "availability",
+      "id": "dsd-aquidaban",
+      "name": "Aquidabán",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 32,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-megaestacion95",
+      "name": "Megaestación",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 25
+    },
+    {
+      "action": "availability",
+      "id": "dsd-evolucion",
+      "name": "Evolución",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 17
+    },
+    {
+      "action": "availability",
+      "id": "dsd-multiradio",
+      "name": "Multi",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 19
+    },
+    {
+      "action": "availability",
+      "id": "dsd-arapy",
+      "name": "Arapy",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 19
+    },
+    {
+      "action": "availability",
+      "id": "dsd-piribebuy",
+      "name": "Piribebuy",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 23
+    },
+    {
+      "action": "availability",
+      "id": "dsd-arandu",
+      "name": "Arandú",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 20
+    },
+    {
+      "action": "availability",
+      "id": "dsd-unasur",
+      "name": "Unasur",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 6
+    },
+    {
+      "action": "availability",
+      "id": "dsd-700",
+      "name": "Carlos A. López",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 7
+    },
+    {
+      "action": "availability",
+      "id": "dsd-portaldelchaco",
+      "name": "Portal del Chaco",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 20
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1059",
+      "name": "Nacional San Pedro",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 18
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1200",
+      "name": "Libre",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 16
+    },
+    {
+      "action": "availability",
+      "id": "dsd-mdq",
+      "name": "MDQ",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 15
+    }
+  ]
+}
