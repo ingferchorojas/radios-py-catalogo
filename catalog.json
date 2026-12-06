@@ -2967,8 +2967,9 @@
       "source": "https://www.desdeparaguay.com/itapora",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-01T08:13:43.674598+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-06T22:12:49.699359+00:00"
       }
     },
     {
@@ -3421,8 +3422,9 @@
       "source": "https://www.desdeparaguay.com/portaldelchaco",
       "verifiedAt": "2026-12-05",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-06T22:12:49.699359+00:00"
       }
     },
     {
