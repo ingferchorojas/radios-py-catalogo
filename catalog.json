@@ -1919,9 +1919,8 @@
       "source": "https://www.desdeparaguay.com/aquidaban",
       "verifiedAt": "2026-11-30",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-06T20:12:31.790549+00:00"
       }
     },
     {

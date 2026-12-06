@@ -1,0 +1,18 @@
+{
+  "baseCommit": "f0841b79ab1b1ffd0b8d0d9042e73861844d6379",
+  "createdAt": "2026-12-06T20:12:32.731426+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-aquidaban",
+      "name": "Aquidabán",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-06T20:12:31.790549+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
