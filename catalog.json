@@ -2521,8 +2521,9 @@
       "source": "https://www.desdeparaguay.com/multiradio",
       "verifiedAt": "2026-11-05",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-03T14:14:56.079733+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-06T04:16:47.537201+00:00"
       }
     },
     {
@@ -2835,8 +2836,9 @@
       "source": "https://www.desdeparaguay.com/unasur",
       "verifiedAt": "2026-11-20",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-05T10:11:44.575258+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-06T04:16:47.537201+00:00"
       }
     },
     {
