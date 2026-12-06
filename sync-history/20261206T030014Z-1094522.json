@@ -1,0 +1,19 @@
+{
+  "baseCommit": "bd005c3276f29eb514bad7e39f91623ba8c85865",
+  "createdAt": "2026-12-06T03:16:32.558964+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-caraguatay",
+      "name": "Caraguatay",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-06T03:16:31.674519+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
