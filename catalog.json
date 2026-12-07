@@ -1677,8 +1677,9 @@
       "source": "https://www.desdeparaguay.com/serrania",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-07T04:16:04.291397+00:00"
       }
     },
     {
@@ -1747,8 +1748,9 @@
       "source": "https://www.desdeparaguay.com/caraguatay",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-07T04:16:04.291397+00:00"
       }
     },
     {
@@ -2654,8 +2656,9 @@
       "source": "https://www.desdeparaguay.com/piribebuy",
       "verifiedAt": "2026-11-06",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-07T04:16:04.291397+00:00"
       }
     },
     {
