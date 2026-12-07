@@ -1886,9 +1886,8 @@
       "source": "https://www.desdeparaguay.com/660",
       "verifiedAt": "2026-11-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-07T02:14:47.775513+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-07T07:15:41.540981+00:00"
       }
     },
     {
@@ -2099,9 +2098,8 @@
       "source": "https://www.desdeparaguay.com/capital",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-07T06:16:12.034884+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-07T07:15:41.540981+00:00"
       }
     },
     {
