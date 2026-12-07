@@ -1,0 +1,19 @@
+{
+  "baseCommit": "2f3197b21904fca339e0ad145aff68ee18d22296",
+  "createdAt": "2026-12-07T00:14:50.908277+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-1200",
+      "name": "Libre",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-07T00:14:50.048917+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
