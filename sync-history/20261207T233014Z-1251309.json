@@ -1,0 +1,64 @@
+{
+  "baseCommit": "a518f0470f496be72a511551524c2601275232c8",
+  "createdAt": "2026-12-07T23:43:24.719734+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "nacional-fm",
+      "name": "Radio Nacional del Paraguay FM",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-07T23:43:23.753291+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 18
+    },
+    {
+      "action": "availability",
+      "id": "nacional-san-pedro",
+      "name": "Radio Nacional San Pedro",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-07T23:43:23.753291+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 7
+    },
+    {
+      "action": "availability",
+      "id": "dsd-medano",
+      "name": "Medano",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-07T23:43:23.753291+00:00"
+      },
+      "consecutiveFailures": 8,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1059",
+      "name": "Nacional San Pedro",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-07T23:43:23.753291+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 7
+    },
+    {
+      "action": "availability",
+      "id": "dsd-mdq",
+      "name": "MDQ",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-07T23:43:23.753291+00:00"
+      },
+      "consecutiveFailures": 5,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
