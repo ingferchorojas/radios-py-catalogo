@@ -1,0 +1,19 @@
+{
+  "baseCommit": "42b69387c402e937ca4b5fcf5d82a8b6a83f94fd",
+  "createdAt": "2026-12-07T00:44:33.546214+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-mdq",
+      "name": "MDQ",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-07T00:44:32.562765+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
