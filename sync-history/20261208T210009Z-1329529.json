@@ -1,0 +1,119 @@
+{
+  "baseCommit": "ff454c6a8392afea6b19e12443244f2e2b263ef0",
+  "createdAt": "2026-12-08T21:14:43.558455+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-exclusiva",
+      "name": "Exclusiva",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-08T21:14:42.584011+00:00"
+      },
+      "consecutiveFailures": 4,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-660",
+      "name": "Regional",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-08T21:14:42.584011+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 29
+    },
+    {
+      "action": "availability",
+      "id": "dsd-aquidaban",
+      "name": "Aquidabán",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-08T21:14:42.584011+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-capital",
+      "name": "Capital",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-08T21:14:42.584011+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 26
+    },
+    {
+      "action": "availability",
+      "id": "dsd-agr",
+      "name": "AGR",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-08T21:14:42.584011+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 25
+    },
+    {
+      "action": "availability",
+      "id": "dsd-medano",
+      "name": "Medano",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-08T21:14:42.584011+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 2
+    },
+    {
+      "action": "availability",
+      "id": "dsd-arapy",
+      "name": "Arapy",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-08T21:14:42.584011+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 25
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1420",
+      "name": "Guyrá Campana",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-08T21:14:42.584011+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 26
+    },
+    {
+      "action": "availability",
+      "id": "dsd-700",
+      "name": "Carlos A. López",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-08T21:14:42.584011+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 27
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1200",
+      "name": "Libre",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-08T21:14:42.584011+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 20
+    }
+  ]
+}
