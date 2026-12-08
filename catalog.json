@@ -3418,8 +3418,9 @@
       "source": "https://www.desdeparaguay.com/portaldelchaco",
       "verifiedAt": "2026-12-05",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-07T13:11:00.841979+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-08T00:14:34.892709+00:00"
       }
     },
     {
@@ -3453,8 +3454,9 @@
       "source": "https://www.desdeparaguay.com/4dmasnoticias",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-07T10:11:51.901937+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-08T00:14:34.892709+00:00"
       }
     },
     {
@@ -3639,8 +3641,9 @@
       ],
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-07T10:11:51.901937+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-08T00:14:34.892709+00:00"
       }
     },
     {
