@@ -2579,8 +2579,9 @@
       "source": "https://www.desdeparaguay.com/arapy",
       "verifiedAt": "2026-11-19",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-08T00:44:08.668000+00:00"
       }
     },
     {
@@ -3490,8 +3491,9 @@
       "source": "https://www.desdeparaguay.com/centro",
       "verifiedAt": "2026-11-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-07T10:11:51.901937+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-08T00:44:08.668000+00:00"
       }
     },
     {
