@@ -1133,8 +1133,9 @@
       "source": "https://www.desdeparaguay.com/farra",
       "verifiedAt": "2026-11-02",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-06T17:15:17.829670+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-09T07:53:03.530824+00:00"
       }
     },
     {
@@ -2059,8 +2060,9 @@
       "source": "https://www.desdeparaguay.com/megaestacion95",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-07T11:12:42.573655+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T07:53:03.530824+00:00"
       }
     },
     {
@@ -2624,8 +2626,9 @@
       "source": "https://www.desdeparaguay.com/arapy",
       "verifiedAt": "2026-11-19",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-08T21:14:42.584011+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T07:53:03.530824+00:00"
       }
     },
     {
