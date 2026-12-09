@@ -1002,7 +1002,12 @@
         }
       ],
       "source": "https://www.desdeparaguay.com/radiodisney",
-      "verifiedAt": "2026-11-29"
+      "verifiedAt": "2026-11-29",
+      "availability": {
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-09T07:22:54.354871+00:00"
+      }
     },
     {
       "id": "dsd-estacion40",
@@ -3670,9 +3675,8 @@
       ],
       "verifiedAt": "2026-12-07",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-07T13:11:00.841979+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T07:22:54.354871+00:00"
       }
     },
     {
@@ -3771,8 +3775,9 @@
       ],
       "verifiedAt": "2026-12-02",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-02T09:16:44.591314+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T07:22:54.354871+00:00"
       }
     }
   ]
