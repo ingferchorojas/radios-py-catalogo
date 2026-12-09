@@ -500,8 +500,9 @@
       "source": "https://www.desdeparaguay.com/1300",
       "verifiedAt": "2026-11-05",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-28T20:47:47.125568+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T23:47:56.265289+00:00"
       }
     },
     {
@@ -914,8 +915,9 @@
       "source": "https://www.desdeparaguay.com/cfa",
       "verifiedAt": "2026-10-07",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-20T01:43:42.709926+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T23:47:56.265289+00:00"
       }
     },
     {
@@ -3391,9 +3393,8 @@
       "source": "https://www.desdeparaguay.com/1420",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T20:46:56.318625+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T23:47:56.265289+00:00"
       }
     },
     {
