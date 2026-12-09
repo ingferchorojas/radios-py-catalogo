@@ -1,0 +1,18 @@
+{
+  "baseCommit": "84506bbeb38fa37c20ae800b3bec466fdd42cb73",
+  "createdAt": "2026-12-09T05:51:56.463398+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "itapua",
+      "name": "Itapúa FM",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-09T05:51:55.520685+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
