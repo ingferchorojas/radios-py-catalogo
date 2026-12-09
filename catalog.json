@@ -126,8 +126,9 @@
       "source": "https://mediosdelestado.gov.py/radios/",
       "verifiedAt": "2026-10-27",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-05T00:12:32.070392+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -153,8 +154,9 @@
       "source": "https://mediosdelestado.gov.py/radios/",
       "verifiedAt": "2026-10-27",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-07T23:43:23.753291+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -350,9 +352,8 @@
       "source": "https://www.desdeparaguay.com/780",
       "verifiedAt": "2026-11-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T05:22:40.161700+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -386,9 +387,8 @@
       "source": "https://www.desdeparaguay.com/680",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T05:22:40.161700+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -463,9 +463,8 @@
       "source": "https://www.desdeparaguay.com/1330",
       "verifiedAt": "2026-11-06",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T06:52:23.384843+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -815,8 +814,9 @@
       "source": "https://www.desdeparaguay.com/camara",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-06T17:15:17.829670+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -850,9 +850,8 @@
       "source": "https://www.desdeparaguay.com/canal100",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T05:22:40.161700+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -963,8 +962,9 @@
       "source": "https://www.desdeparaguay.com/conquistador",
       "verifiedAt": "2026-11-27",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-06T17:15:17.829670+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -1003,9 +1003,8 @@
       "source": "https://www.desdeparaguay.com/radiodisney",
       "verifiedAt": "2026-11-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-09T07:22:54.354871+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -1274,9 +1273,8 @@
       "source": "https://www.desdeparaguay.com/latina",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T05:22:40.161700+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -1487,9 +1485,8 @@
       "source": "https://www.desdeparaguay.com/romance",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T05:22:40.161700+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -1740,9 +1737,8 @@
       "source": "https://www.desdeparaguay.com/centenario",
       "verifiedAt": "2026-11-30",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T08:22:19.828864+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -1776,9 +1772,8 @@
       "source": "https://www.desdeparaguay.com/caraguatay",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-08T22:15:32.252530+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -1949,9 +1944,8 @@
       "source": "https://www.desdeparaguay.com/aquidaban",
       "verifiedAt": "2026-11-30",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-08T21:14:42.584011+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -1985,9 +1979,8 @@
       "source": "https://www.desdeparaguay.com/concepcion",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-08T22:15:32.252530+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -2513,9 +2506,8 @@
       "source": "https://www.desdeparaguay.com/losangeles",
       "verifiedAt": "2026-11-19",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T05:22:40.161700+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -2691,8 +2683,9 @@
       "source": "https://www.desdeparaguay.com/piribebuy",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T08:49:49.289352+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -2726,8 +2719,9 @@
       "source": "https://www.desdeparaguay.com/arandu",
       "verifiedAt": "2026-11-26",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-06T19:12:34.588554+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -2797,9 +2791,8 @@
       "source": "https://www.desdeparaguay.com/ciudad",
       "verifiedAt": "2026-11-26",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T05:22:40.161700+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -2833,9 +2826,8 @@
       "source": "https://www.desdeparaguay.com/tapiracuai",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T06:52:23.384843+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -3113,7 +3105,12 @@
         }
       ],
       "source": "https://www.desdeparaguay.com/visionfm",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-11-19",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
+      }
     },
     {
       "id": "dsd-1250",
@@ -3289,9 +3286,8 @@
       "source": "https://www.desdeparaguay.com/elangel",
       "verifiedAt": "2026-11-21",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T05:22:40.161700+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -3325,9 +3321,8 @@
       "source": "https://www.desdeparaguay.com/lareddelsol",
       "verifiedAt": "2026-11-06",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-08T22:15:32.252530+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
@@ -3666,8 +3661,9 @@
       ],
       "verifiedAt": "2026-12-07",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T07:22:54.354871+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
       }
     },
     {
