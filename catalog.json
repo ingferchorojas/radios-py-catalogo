@@ -464,8 +464,9 @@
       "source": "https://www.desdeparaguay.com/1330",
       "verifiedAt": "2026-11-06",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T22:17:09.220615+00:00"
       }
     },
     {
@@ -2541,9 +2542,8 @@
       "source": "https://www.desdeparaguay.com/multiradio",
       "verifiedAt": "2026-11-05",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T05:22:40.161700+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T22:17:09.220615+00:00"
       }
     },
     {
