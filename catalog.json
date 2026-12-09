@@ -814,9 +814,8 @@
       "source": "https://www.desdeparaguay.com/camara",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:47:24.530343+00:00"
       }
     },
     {
@@ -962,9 +961,8 @@
       "source": "https://www.desdeparaguay.com/conquistador",
       "verifiedAt": "2026-11-27",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-09T19:47:24.530343+00:00"
       }
     },
     {
@@ -3002,8 +3000,9 @@
       "source": "https://www.desdeparaguay.com/itapora",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T08:22:19.828864+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T19:47:24.530343+00:00"
       }
     },
     {
