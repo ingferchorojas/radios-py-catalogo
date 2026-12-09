@@ -1,0 +1,19 @@
+{
+  "baseCommit": "08ee9f565765072c122daa89fb6be749bfff0842",
+  "createdAt": "2026-12-09T06:22:22.512253+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-mix",
+      "name": "Mix",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T06:22:21.572271+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
