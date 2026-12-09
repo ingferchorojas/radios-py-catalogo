@@ -461,7 +461,12 @@
         }
       ],
       "source": "https://www.desdeparaguay.com/1330",
-      "verifiedAt": "2026-11-06"
+      "verifiedAt": "2026-11-06",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T06:52:23.384843+00:00"
+      }
     },
     {
       "id": "dsd-1300",
@@ -2827,8 +2832,9 @@
       "source": "https://www.desdeparaguay.com/tapiracuai",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-28T10:42:03.123036+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-09T06:52:23.384843+00:00"
       }
     },
     {
