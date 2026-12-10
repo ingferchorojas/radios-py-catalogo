@@ -1,0 +1,18 @@
+{
+  "baseCommit": "458041ef676ec2abba9ee5e343f0a83ff5d181e2",
+  "createdAt": "2026-12-10T10:16:59.491511+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-emisoras",
+      "name": "Emisoras Paraguay",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-10T10:16:58.537659+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
