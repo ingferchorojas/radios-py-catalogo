@@ -1005,8 +1005,9 @@
       "source": "https://www.desdeparaguay.com/radiodisney",
       "verifiedAt": "2026-11-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-10T00:49:16.231490+00:00"
       }
     },
     {
@@ -3536,8 +3537,9 @@
       "source": "https://www.desdeparaguay.com/centro",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T08:22:19.828864+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-10T00:49:16.231490+00:00"
       }
     },
     {
@@ -3729,8 +3731,9 @@
       ],
       "verifiedAt": "2026-11-20",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T08:49:49.289352+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-10T00:49:16.231490+00:00"
       }
     },
     {
