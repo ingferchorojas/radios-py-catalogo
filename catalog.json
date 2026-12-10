@@ -3397,8 +3397,9 @@
       "source": "https://www.desdeparaguay.com/1420",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T23:47:56.265289+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-10T02:20:37.094331+00:00"
       }
     },
     {
