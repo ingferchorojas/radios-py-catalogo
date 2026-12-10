@@ -2544,8 +2544,9 @@
       "source": "https://www.desdeparaguay.com/multiradio",
       "verifiedAt": "2026-11-05",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T22:17:09.220615+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-10T01:18:56.304032+00:00"
       }
     },
     {
