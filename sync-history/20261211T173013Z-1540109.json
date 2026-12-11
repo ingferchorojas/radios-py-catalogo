@@ -1,0 +1,240 @@
+{
+  "baseCommit": "7816f0904db4768bee27d73aac1f5a1b80ea653d",
+  "createdAt": "2026-12-11T17:44:03.746898+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "aspen",
+      "name": "Aspen",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 31
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1330",
+      "name": "Chaco Boreal",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 14
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1300",
+      "name": "Fe y Alegría",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 18
+    },
+    {
+      "action": "availability",
+      "id": "dsd-anr",
+      "name": "ANR",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 21
+    },
+    {
+      "action": "availability",
+      "id": "dsd-go",
+      "name": "Go",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 5
+    },
+    {
+      "action": "availability",
+      "id": "dsd-atyra",
+      "name": "Atyra",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 18,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-serrania",
+      "name": "Serranía",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 7
+    },
+    {
+      "action": "availability",
+      "id": "dsd-caraguatay",
+      "name": "Caraguatay",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 16
+    },
+    {
+      "action": "availability",
+      "id": "dsd-altopy",
+      "name": "Alto Paraguay",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 17
+    },
+    {
+      "action": "availability",
+      "id": "dsd-capital",
+      "name": "Capital",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 15
+    },
+    {
+      "action": "availability",
+      "id": "dsd-curuguaty",
+      "name": "Curuguaty",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 32,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-evolucion",
+      "name": "Evolución",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 13
+    },
+    {
+      "action": "availability",
+      "id": "dsd-unasur",
+      "name": "Unasur",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 19
+    },
+    {
+      "action": "availability",
+      "id": "dsd-itapora",
+      "name": "Ita Pora",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 11
+    },
+    {
+      "action": "availability",
+      "id": "dsd-tvillarrica",
+      "name": "T",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 17
+    },
+    {
+      "action": "availability",
+      "id": "dsd-visionfm",
+      "name": "Visión",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 7
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1420",
+      "name": "Guyrá Campana",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 18
+    },
+    {
+      "action": "availability",
+      "id": "dsd-700",
+      "name": "Carlos A. López",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 5
+    },
+    {
+      "action": "availability",
+      "id": "dsd-portaldelchaco",
+      "name": "Portal del Chaco",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 16
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1200",
+      "name": "Libre",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 19
+    },
+    {
+      "action": "availability",
+      "id": "dsd-mdq",
+      "name": "MDQ",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 10
+    }
+  ]
+}
