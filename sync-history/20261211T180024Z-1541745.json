@@ -1,0 +1,25 @@
+{
+  "baseCommit": "e1efa729da7a44fd67daf67a2e334bcbb092e4f1",
+  "createdAt": "2026-12-11T18:15:12.109524+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-700",
+      "name": "Carlos A. López",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/700",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/trans700/trans700/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/700"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-11",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    }
+  ]
+}
