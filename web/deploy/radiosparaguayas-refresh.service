@@ -1,0 +1,19 @@
+[Unit]
+Description=Render the Radios Paraguayas website from the public catalog
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=radios-web
+Group=radios-web
+ExecStart=/usr/bin/python3 /opt/radiosparaguayas/build.py --publish /var/www/radiosparaguayas
+TimeoutStartSec=50
+UMask=0022
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/var/www/radiosparaguayas
+MemoryMax=96M
+CPUQuota=30%

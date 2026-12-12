@@ -1,0 +1,22 @@
+[Unit]
+Description=Resolve live radio links for Radios Paraguayas
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=radios-web
+Group=radios-web
+ExecStart=/usr/bin/python3 -B /opt/radiosparaguayas/resolve.py --catalog /var/www/radiosparaguayas/current/catalog.json
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+MemoryMax=96M
+TasksMax=24
+CPUQuota=25%
+
+[Install]
+WantedBy=multi-user.target
