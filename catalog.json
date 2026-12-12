@@ -5385,6 +5385,50 @@
         }
       ],
       "verifiedAt": "2026-12-12"
+    },
+    {
+      "id": "rep-studiofm",
+      "name": "Radio Studio",
+      "city": "Caaguazú",
+      "department": "Caaguazú",
+      "frequency": "104.7",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/studiofm.jpg",
+      "website": "https://www.radiosenparaguay.com/studiofm",
+      "source": "https://www.radiosenparaguay.com/studiofm",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8062/;",
+          "source": "https://www.radiosenparaguay.com/studiofm",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "id": "rdp-tradicionfm",
+      "name": "Radio Tradición",
+      "city": "Santiago",
+      "department": "Misiones",
+      "frequency": "95.5",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2022/11/Tradicion-FM-de-Santiago-Misiones-.png",
+      "website": "https://radiosdeparaguay.com.py/tradicionfm/",
+      "source": "https://radiosdeparaguay.com.py/tradicionfm/",
+      "streams": [
+        {
+          "url": "https://radio.host.com.py:7008/;",
+          "format": "aac",
+          "source": "https://radiosdeparaguay.com.py/tradicionfm/"
+        }
+      ],
+      "verifiedAt": "2026-12-12"
     }
   ]
 }
