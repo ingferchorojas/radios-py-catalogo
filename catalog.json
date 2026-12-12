@@ -2278,14 +2278,14 @@
           "url": "https://www.desdeparaguay.com/curuguaty",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movcuruguaty/movcuruguaty.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movcuruguaty/movcuruguaty.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/curuguaty"
         },
         {
           "url": "https://www.desdeparaguay.com/curuguaty",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movcuruguaty/movcuruguaty.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movcuruguaty/movcuruguaty.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/curuguaty"
         }
       ],
@@ -4821,9 +4821,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-12T19:17:26.420112+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-12T20:46:56.753663+00:00"
       }
     },
     {
@@ -5005,7 +5004,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T20:46:56.753663+00:00"
+      }
     },
     {
       "id": "rep-alientodevida",
@@ -5051,9 +5055,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-12T18:47:38.093650+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-12T20:46:56.753663+00:00"
       }
     },
     {
@@ -5431,6 +5434,28 @@
           "url": "https://radio.host.com.py:7008/;",
           "format": "aac",
           "source": "https://radiosdeparaguay.com.py/tradicionfm/"
+        }
+      ],
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "id": "rdp-ybyrarobanafm",
+      "name": "Radio Ybyrarobana",
+      "city": "Ybyrarobana",
+      "department": "Canindeyú",
+      "frequency": "96.5",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": null,
+      "website": "https://radiosdeparaguay.com.py/ybyrarobanafm/",
+      "source": "https://radiosdeparaguay.com.py/ybyrarobanafm/",
+      "streams": [
+        {
+          "url": "https://streamsoymedios.com/8002/stream",
+          "format": "mp3",
+          "source": "https://radiosdeparaguay.com.py/ybyrarobanafm/"
         }
       ],
       "verifiedAt": "2026-12-12"

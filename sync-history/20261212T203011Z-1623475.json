@@ -1,0 +1,90 @@
+{
+  "baseCommit": "3af54036df7fd554217c42cf3be5fa73c4b0e6c4",
+  "createdAt": "2026-12-12T20:46:57.764792+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-curuguaty",
+      "name": "Curuguaty",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/curuguaty",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/movcuruguaty/movcuruguaty.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/curuguaty"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-12",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-ybyrarobanafm",
+      "name": "Radio Ybyrarobana",
+      "station": {
+        "id": "rdp-ybyrarobanafm",
+        "name": "Radio Ybyrarobana",
+        "city": "Ybyrarobana",
+        "department": "Canindeyú",
+        "frequency": "96.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": null,
+        "website": "https://radiosdeparaguay.com.py/ybyrarobanafm/",
+        "source": "https://radiosdeparaguay.com.py/ybyrarobanafm/",
+        "streams": [
+          {
+            "url": "https://streamsoymedios.com/8002/stream",
+            "format": "mp3",
+            "source": "https://radiosdeparaguay.com.py/ybyrarobanafm/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "rep-santalucia",
+      "name": "Radio Santa Lucía",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-12T20:46:56.753663+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-nuevaitalia",
+      "name": "Radio Nueva Italia",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T20:46:56.753663+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-positiva",
+      "name": "Radio Positiva",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-12T20:46:56.753663+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
