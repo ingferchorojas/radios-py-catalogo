@@ -1093,9 +1093,8 @@
       "source": "https://www.desdeparaguay.com/exclusiva",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-08T21:14:42.584011+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-12T21:17:23.486117+00:00"
       }
     },
     {
@@ -4000,7 +3999,12 @@
           "source": "https://radiosdeparaguay.com.py/fmdelsur/"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T21:17:23.486117+00:00"
+      }
     },
     {
       "id": "rdp-koejufm91-5",
@@ -5456,6 +5460,28 @@
           "url": "https://streamsoymedios.com/8002/stream",
           "format": "mp3",
           "source": "https://radiosdeparaguay.com.py/ybyrarobanafm/"
+        }
+      ],
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "id": "rep-alquimia",
+      "name": "Radio Alquimia",
+      "city": "Choré",
+      "department": "San Pedro",
+      "frequency": "89.5",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/alquimia.jpg",
+      "website": "https://www.radiosenparaguay.com/alquimia",
+      "source": "https://www.radiosenparaguay.com/alquimia",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8198/;",
+          "source": "https://www.radiosenparaguay.com/alquimia",
+          "format": "aac"
         }
       ],
       "verifiedAt": "2026-12-12"

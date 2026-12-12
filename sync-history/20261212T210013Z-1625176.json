@@ -1,0 +1,61 @@
+{
+  "baseCommit": "74907f23aee9bb79d624e3c78fdb27360dc99656",
+  "createdAt": "2026-12-12T21:17:24.569974+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-alquimia",
+      "name": "Radio Alquimia",
+      "station": {
+        "id": "rep-alquimia",
+        "name": "Radio Alquimia",
+        "city": "Choré",
+        "department": "San Pedro",
+        "frequency": "89.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/alquimia.jpg",
+        "website": "https://www.radiosenparaguay.com/alquimia",
+        "source": "https://www.radiosenparaguay.com/alquimia",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8198/;",
+            "source": "https://www.radiosenparaguay.com/alquimia",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-exclusiva",
+      "name": "Exclusiva",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-12T21:17:23.486117+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-fmdelsur",
+      "name": "Radio FM del Sur",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T21:17:23.486117+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
