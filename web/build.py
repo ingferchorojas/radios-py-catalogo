@@ -18,7 +18,7 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parent
 ORIGIN = 'https://radiosdeparaguay.rojasmosqueira.com'
 CATALOG = 'https://raw.githubusercontent.com/ingferchorojas/radios-py-catalogo/main/catalog.json'
-BRAND = 'Radios Paraguayas'
+BRAND = 'Radios de Paraguay'
 PLAY_STORE = 'https://play.google.com/store/apps/details?id=com.radiospy.app'
 DESCRIPTION = 'Escuchá radios del Paraguay en vivo. Encontrá emisoras AM y FM por nombre, ciudad, departamento o frecuencia y escuchalas desde tu navegador.'
 SOCIAL = ORIGIN + '/assets/portada-social.jpg'
@@ -96,7 +96,7 @@ def page(title, description, path, content, structured=(), image=SOCIAL, index=T
     robots = 'index, follow, max-image-preview:large' if index else 'noindex, follow'
     canonical_link = f'<link rel="canonical" href="{canonical}">' if index else ''
     schemas = ''.join('<script type="application/ld+json">' + json_data(item) + '</script>' for item in structured)
-    image_alt = 'Radios Paraguayas · Estudio de radio' if image == SOCIAL else title
+    image_alt = f'{BRAND} · Estudio de radio' if image == SOCIAL else title
     preload = '<link rel="preload" href="/assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>' if hero else ''
     return f'''<!doctype html>
 <html lang="es-PY">
@@ -253,7 +253,7 @@ def render(root, catalog, raw):
 <p>Escuchá emisoras AM y FM de todo el país. Encontrá tu radio por nombre, ciudad o frecuencia.</p>
 <a href="#catalogo" class="listen">Explorar emisoras</a></div></section>'''
     home_schema = schema('WebSite', name=BRAND, url=ORIGIN, inLanguage='es-PY', description=DESCRIPTION)
-    write(root, '/', page('Radios de Paraguay en vivo | Radios Paraguayas', DESCRIPTION, '/',
+    write(root, '/', page('Radios de Paraguay en vivo', DESCRIPTION, '/',
                           hero + directory(stations, groups), (home_schema,), hero=True))
     dept_title = 'Radios por departamento'
     dept_desc = 'Explorá radios AM y FM en vivo de Paraguay por departamento y encontrá emisoras de tu ciudad.'
