@@ -1,0 +1,74 @@
+{
+  "baseCommit": "e7ddd7d6ba871e58e7c79db6d1699d4f21f3193c",
+  "createdAt": "2026-12-12T19:17:27.435128+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-sonadorfm",
+      "name": "Radio Soñador",
+      "station": {
+        "id": "rep-sonadorfm",
+        "name": "Radio Soñador",
+        "city": "Choré",
+        "department": "San Pedro",
+        "frequency": "104.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/sonadorfm.jpg",
+        "website": "https://www.radiosenparaguay.com/sonadorfm",
+        "source": "https://www.radiosenparaguay.com/sonadorfm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8030/;",
+            "source": "https://www.radiosenparaguay.com/sonadorfm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-capital",
+      "name": "Capital",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T19:17:26.420112+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-santalucia",
+      "name": "Radio Santa Lucía",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T19:17:26.420112+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-vivafm",
+      "name": "Radio Viva",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T19:17:26.420112+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}

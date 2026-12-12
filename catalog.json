@@ -2116,8 +2116,9 @@
       "source": "https://www.desdeparaguay.com/capital",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T19:17:26.420112+00:00"
       }
     },
     {
@@ -4818,7 +4819,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T19:17:26.420112+00:00"
+      }
     },
     {
       "id": "rep-katuete",
@@ -5131,7 +5137,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T19:17:26.420112+00:00"
+      }
     },
     {
       "id": "rep-celestialfm",
@@ -5348,6 +5359,28 @@
         {
           "url": "https://stream.radiosenpy.net/8176/;",
           "source": "https://www.radiosenparaguay.com/radioamistadfm",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "id": "rep-sonadorfm",
+      "name": "Radio Soñador",
+      "city": "Choré",
+      "department": "San Pedro",
+      "frequency": "104.3",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/sonadorfm.jpg",
+      "website": "https://www.radiosenparaguay.com/sonadorfm",
+      "source": "https://www.radiosenparaguay.com/sonadorfm",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8030/;",
+          "source": "https://www.radiosenparaguay.com/sonadorfm",
           "format": "aac"
         }
       ],
