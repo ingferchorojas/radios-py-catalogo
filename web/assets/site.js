@@ -164,7 +164,7 @@ async function start(button) {
   showStation(button);
   player.hidden = false;
   updateControls();
-  report('Conectando con la emisora…');
+  report('Conectando…');
   togglePlay.focus({ preventScroll: true });
   try {
     const response = await fetch('/api/emisora/' + encodeURIComponent(button.dataset.play), {
@@ -189,7 +189,7 @@ async function start(button) {
           isLoading = false;
           hasSource = true;
           updateControls();
-          report(playing ? 'Reproduciendo en vivo' : 'Presioná Reproducir para escuchar.');
+          report(playing ? 'En vivo' : 'Presioná Reproducir para escuchar.');
         }
         return;
       } catch {
@@ -224,7 +224,7 @@ togglePlay.addEventListener('click', async () => {
   } else {
     audio.pause();
     updateControls();
-    report('Reproducción pausada');
+    report('En pausa');
   }
 });
 
@@ -242,13 +242,13 @@ audio.addEventListener('volumechange', updateControls);
 audio.addEventListener('playing', () => {
   if (!player.hidden) {
     updateControls();
-    report('Reproduciendo en vivo');
+    report('En vivo');
   }
 });
 audio.addEventListener('pause', () => {
   if (!player.hidden && !isLoading && hasSource) {
     updateControls();
-    report('Reproducción pausada');
+    report('En pausa');
   }
 });
 audio.addEventListener('error', () => {
