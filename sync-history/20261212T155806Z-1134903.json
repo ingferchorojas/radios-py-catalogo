@@ -1,0 +1,224 @@
+{
+  "baseCommit": "36c940f0c50703dcd88b1e3c0634e040a87eac76",
+  "createdAt": "2026-12-12T15:58:06.445594+00:00",
+  "method": "Radios de Paraguay source pages, two fresh-page audio confirmations",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rdp-alboradafm",
+      "name": "Radio Alborada",
+      "station": {
+        "id": "rdp-alboradafm",
+        "name": "Radio Alborada",
+        "city": "Caaguazú",
+        "department": "Caaguazú",
+        "frequency": "90.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": null,
+        "website": "https://radiosdeparaguay.com.py/alboradafm/",
+        "source": "https://radiosdeparaguay.com.py/alboradafm/",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net:7002/;",
+            "format": "mp3",
+            "source": "https://radiosdeparaguay.com.py/alboradafm/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-carapeguafm",
+      "name": "Radio Carapeguá",
+      "station": {
+        "id": "rdp-carapeguafm",
+        "name": "Radio Carapeguá",
+        "city": "Carapeguá",
+        "department": "Paraguarí",
+        "frequency": "90.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": null,
+        "website": "https://radiosdeparaguay.com.py/carapeguafm/",
+        "source": "https://radiosdeparaguay.com.py/carapeguafm/",
+        "streams": [
+          {
+            "url": "https://streamsoymedios.com/8012/stream",
+            "format": "mp3",
+            "source": "https://radiosdeparaguay.com.py/carapeguafm/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-ciudad-fm-98-9",
+      "name": "Radio Ciudad",
+      "station": {
+        "id": "rdp-ciudad-fm-98-9",
+        "name": "Radio Ciudad",
+        "city": "Piribebuy",
+        "department": "Cordillera",
+        "frequency": "98.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": null,
+        "website": "https://radiosdeparaguay.com.py/ciudad-fm-98-9/",
+        "source": "https://radiosdeparaguay.com.py/ciudad-fm-98-9/",
+        "streams": [
+          {
+            "url": "https://radio.host.com.py/9920/;",
+            "format": "mp3",
+            "source": "https://radiosdeparaguay.com.py/ciudad-fm-98-9/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-digital",
+      "name": "Radio Digital",
+      "station": {
+        "id": "rdp-digital",
+        "name": "Radio Digital",
+        "city": "Santa Rosa del Aguaray",
+        "department": "San Pedro",
+        "frequency": "90.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": null,
+        "website": "https://radiosdeparaguay.com.py/digital/",
+        "source": "https://radiosdeparaguay.com.py/digital/",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net:7042/;",
+            "format": "mp3",
+            "source": "https://radiosdeparaguay.com.py/digital/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-edelira-fm",
+      "name": "Radio Edelira",
+      "station": {
+        "id": "rdp-edelira-fm",
+        "name": "Radio Edelira",
+        "city": "Edelira",
+        "department": "Itapúa",
+        "frequency": "92.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": null,
+        "website": "https://radiosdeparaguay.com.py/edelira-fm/",
+        "source": "https://radiosdeparaguay.com.py/edelira-fm/",
+        "streams": [
+          {
+            "url": "https://radio.host.com.py:7015/;",
+            "format": "mp3",
+            "source": "https://radiosdeparaguay.com.py/edelira-fm/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-horizonte-fm",
+      "name": "Radio Horizonte",
+      "station": {
+        "id": "rdp-horizonte-fm",
+        "name": "Radio Horizonte",
+        "city": "Caaguazú",
+        "department": "Caaguazú",
+        "frequency": "106.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": null,
+        "website": "https://radiosdeparaguay.com.py/horizonte-fm/",
+        "source": "https://radiosdeparaguay.com.py/horizonte-fm/",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net:7018/;",
+            "format": "mp3",
+            "source": "https://radiosdeparaguay.com.py/horizonte-fm/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-horqueta-fm",
+      "name": "Radio Horqueta",
+      "station": {
+        "id": "rdp-horqueta-fm",
+        "name": "Radio Horqueta",
+        "city": "Horqueta",
+        "department": "Concepción",
+        "frequency": "88.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": null,
+        "website": "https://radiosdeparaguay.com.py/horqueta-fm/",
+        "source": "https://radiosdeparaguay.com.py/horqueta-fm/",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net:7054/;",
+            "format": "mp3",
+            "source": "https://radiosdeparaguay.com.py/horqueta-fm/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    }
+  ]
+}

@@ -25,3 +25,7 @@ La copia incluida en la app quedó sincronizada. El [informe de revisión](https
 El sincronizador del VPS está preparado para incorporar enlaces publicados por DesdeParaguay después de dos comprobaciones de audio con páginas fuente renovadas. Conserva todas las emisoras, sus IDs, sus metadatos y sus enlaces anteriores como respaldo. No guarda tokens temporales. La activación de esta ampliación requiere actualizar únicamente el servicio dedicado del VPS.
 
 Cada publicación del bot agrega un registro en `sync-history/` con el commit anterior y los enlaces confirmados. No se publican cambios si el catálogo remoto difiere del auditado ni se fuerzan pushes contra cambios concurrentes. Los casos sin un reemplazo comprobado quedan sin cambios. El [código y la operación del sincronizador](https://github.com/ingferchorojas/radios-py/tree/main/ops/catalog-audit) se mantienen junto a la app.
+
+## Descubrimiento desde Radios de Paraguay
+
+El sincronizador también consulta la lista por departamentos de [Radios de Paraguay](https://radiosdeparaguay.com.py/) para descubrir emisoras nuevas. Comprueba identidad y localidad, compara con el catálogo y exige dos pruebas de audio antes de incorporar una emisora. La ficha consultada queda registrada en `source` con el formato existente del catálogo.
