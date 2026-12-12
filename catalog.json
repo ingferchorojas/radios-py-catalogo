@@ -3053,23 +3053,22 @@
           "url": "https://www.desdeparaguay.com/tvillarrica",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movtransamerica/movtransamerica.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movtransamerica/movtransamerica.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/tvillarrica"
         },
         {
           "url": "https://www.desdeparaguay.com/tvillarrica",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movtransamerica/movtransamerica.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movtransamerica/movtransamerica.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/tvillarrica"
         }
       ],
       "source": "https://www.desdeparaguay.com/tvillarrica",
-      "verifiedAt": "2026-11-06",
+      "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-12T17:19:49.244032+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-12T21:47:31.147364+00:00"
       }
     },
     {

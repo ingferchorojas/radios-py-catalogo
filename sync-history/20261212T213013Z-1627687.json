@@ -1,0 +1,36 @@
+{
+  "baseCommit": "f9b3443a010ab2a64d85bb72409ed0cbeae1cd0c",
+  "createdAt": "2026-12-12T21:47:32.096220+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-tvillarrica",
+      "name": "T",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/tvillarrica",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/movtransamerica/movtransamerica.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/tvillarrica"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-12",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-tvillarrica",
+      "name": "T",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-12T21:47:31.147364+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
