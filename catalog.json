@@ -3280,8 +3280,9 @@
       "source": "https://www.desdeparaguay.com/elangel",
       "verifiedAt": "2026-11-21",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T22:17:25.240363+00:00"
       }
     },
     {
@@ -3455,8 +3456,9 @@
       "source": "https://www.desdeparaguay.com/portaldelchaco",
       "verifiedAt": "2026-12-05",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-12T10:17:31.886402+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T22:17:25.240363+00:00"
       }
     },
     {
