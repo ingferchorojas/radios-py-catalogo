@@ -16,7 +16,7 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent
-ORIGIN = 'https://radiosparaguayas.rojasmosqueira.com'
+ORIGIN = 'https://radiosdeparaguay.rojasmosqueira.com'
 CATALOG = 'https://raw.githubusercontent.com/ingferchorojas/radios-py-catalogo/main/catalog.json'
 BRAND = 'Radios Paraguayas'
 PLAY_STORE = 'https://play.google.com/store/apps/details?id=com.radiospy.app'

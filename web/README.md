@@ -1,6 +1,6 @@
 # Radios Paraguayas
 
-[Web pública](https://radiosparaguayas.rojasmosqueira.com/) del catálogo de Radios PY. Las páginas HTML del catálogo, los departamentos y las emisoras se generan a partir del mismo JSON versión 1 que usa la aplicación.
+[Web pública](https://radiosdeparaguay.rojasmosqueira.com/) del catálogo de Radios PY. Las páginas HTML del catálogo, los departamentos y las emisoras se generan a partir del mismo JSON versión 1 que usa la aplicación.
 
 ## Generar y probar
 
@@ -16,7 +16,7 @@ El servidor estático local sirve el catálogo. Para reproducir, el sitio Apache
 
 ## Producción
 
-Apache usa los sitios virtuales de `deploy/` para este subdominio. El certificado de Let's Encrypt se renueva por webroot con `/var/www/radiosparaguayas-acme`. El hook de despliegue recarga Apache tras renovar ese certificado.
+Apache usa los sitios virtuales de `deploy/` para el subdominio principal. El certificado de Let's Encrypt se renueva por webroot con `/var/www/radiosparaguayas-acme`. El hook de despliegue recarga Apache tras renovar ese certificado.
 
 El código y los recursos se instalan en `/opt/radiosparaguayas`. El temporizador `radiosparaguayas-refresh.timer` genera una publicación cada cinco minutos si cambió el catálogo en la rama principal o el código instalado. Las publicaciones quedan en `/var/www/radiosparaguayas/releases` y `current` apunta a la activa. Si la descarga o validación falla, el sitio sigue sirviendo la publicación anterior.
 
