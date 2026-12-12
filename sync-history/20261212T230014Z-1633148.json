@@ -1,0 +1,62 @@
+{
+  "baseCommit": "bb10016614bd37f916e806e52934e3d7b9844811",
+  "createdAt": "2026-12-12T23:18:08.413444+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-emisoralider",
+      "name": "Radio Emisora Lider",
+      "station": {
+        "id": "rep-emisoralider",
+        "name": "Radio Emisora Lider",
+        "city": "San Juan Nepomuceno",
+        "department": "Caazapá",
+        "frequency": "102.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/emisoralider.jpg",
+        "website": "https://www.radiosenparaguay.com/emisoralider",
+        "source": "https://www.radiosenparaguay.com/emisoralider",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/9066/;",
+            "source": "https://www.radiosenparaguay.com/emisoralider",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "rep-original",
+      "name": "Radio Original",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T23:18:07.424646+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-positiva",
+      "name": "Radio Positiva",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T23:18:07.424646+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
