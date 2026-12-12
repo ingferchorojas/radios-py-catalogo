@@ -29,3 +29,7 @@ Cada publicación del bot agrega un registro en `sync-history/` con el commit an
 ## Descubrimiento desde Radios de Paraguay
 
 El sincronizador también consulta la lista por departamentos de [Radios de Paraguay](https://radiosdeparaguay.com.py/) para descubrir emisoras nuevas. Comprueba identidad y localidad, compara con el catálogo y exige dos pruebas de audio antes de incorporar una emisora. La ficha consultada queda registrada en `source` con el formato existente del catálogo.
+
+## Descubrimiento desde Radios En Paraguay
+
+[Radios En Paraguay](https://www.radiosenparaguay.com/) también aporta emisoras. El sincronizador cruza el directorio con la ficha publicada, requiere localidad y departamento de Paraguay, comprueba el logo y decodifica audio dos veces antes de una alta. Los campos existentes del catálogo siguen siendo los mismos.

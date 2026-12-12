@@ -1,0 +1,1402 @@
+{
+  "baseCommit": "b0451607fde7b2cf94eed5843c32bd89a76512e0",
+  "createdAt": "2026-12-12T16:32:29.709757+00:00",
+  "method": "Radios En Paraguay station pages, verified logos and two fresh-page audio confirmations",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-caronay",
+      "name": "Radio Caronay",
+      "station": {
+        "id": "rep-caronay",
+        "name": "Radio Caronay",
+        "city": "Alto Verá",
+        "department": "Itapúa",
+        "frequency": "90.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/caronay.jpg",
+        "website": "https://www.radiosenparaguay.com/caronay",
+        "source": "https://www.radiosenparaguay.com/caronay",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8180/;",
+            "source": "https://www.radiosenparaguay.com/caronay",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-cristalfm",
+      "name": "Radio Cristal",
+      "station": {
+        "id": "rep-cristalfm",
+        "name": "Radio Cristal",
+        "city": "Arroyito",
+        "department": "Concepción",
+        "frequency": "96.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/cristalfm.jpg",
+        "website": "https://www.radiosenparaguay.com/cristalfm",
+        "source": "https://www.radiosenparaguay.com/cristalfm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8276/;",
+            "source": "https://www.radiosenparaguay.com/cristalfm",
+            "format": "mp3"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.993469,
+        7.993469
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-onondivepa",
+      "name": "Radio Oñondivepa",
+      "station": {
+        "id": "rep-onondivepa",
+        "name": "Radio Oñondivepa",
+        "city": "Belén",
+        "department": "Concepción",
+        "frequency": "87.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/onondivepa.jpg",
+        "website": "https://www.radiosenparaguay.com/onondivepa",
+        "source": "https://www.radiosenparaguay.com/onondivepa",
+        "streams": [
+          {
+            "url": "https://svr.radiosenpy.net/8150/;",
+            "source": "https://www.radiosenparaguay.com/onondivepa",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-mundoradio",
+      "name": "Mundo Radio",
+      "station": {
+        "id": "rep-mundoradio",
+        "name": "Mundo Radio",
+        "city": "Caacupé",
+        "department": "Cordillera",
+        "frequency": "91.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/mundoradio.jpg",
+        "website": "https://www.radiosenparaguay.com/mundoradio",
+        "source": "https://www.radiosenparaguay.com/mundoradio",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8242/;",
+            "source": "https://www.radiosenparaguay.com/mundoradio",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-magicafm",
+      "name": "Radio Mágica",
+      "station": {
+        "id": "rep-magicafm",
+        "name": "Radio Mágica",
+        "city": "Caaguazú",
+        "department": "Caaguazú",
+        "frequency": "105.7",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/magicafmczu.jpg",
+        "website": "https://www.radiosenparaguay.com/magicafm",
+        "source": "https://www.radiosenparaguay.com/magicafm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8206/;",
+            "source": "https://www.radiosenparaguay.com/magicafm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-caazapapoty",
+      "name": "Radio Caazapá Poty",
+      "station": {
+        "id": "rep-caazapapoty",
+        "name": "Radio Caazapá Poty",
+        "city": "Caazapá",
+        "department": "Caazapá",
+        "frequency": "98.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/caazapapoty.jpg",
+        "website": "https://www.radiosenparaguay.com/caazapapoty",
+        "source": "https://www.radiosenparaguay.com/caazapapoty",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8190/;",
+            "source": "https://www.radiosenparaguay.com/caazapapoty",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-santafe",
+      "name": "Radio Santa Fe",
+      "station": {
+        "id": "rep-santafe",
+        "name": "Radio Santa Fe",
+        "city": "Caazapá",
+        "department": "Caazapá",
+        "frequency": "104.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/10989.jpg",
+        "website": "https://www.radiosenparaguay.com/santafe",
+        "source": "https://www.radiosenparaguay.com/santafe",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8574/;",
+            "source": "https://www.radiosenparaguay.com/santafe",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-yeruti",
+      "name": "Radio Yeruti",
+      "station": {
+        "id": "rep-yeruti",
+        "name": "Radio Yeruti",
+        "city": "Caazapá",
+        "department": "Caazapá",
+        "frequency": "103.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/10390.jpg",
+        "website": "https://www.radiosenparaguay.com/yeruti",
+        "source": "https://www.radiosenparaguay.com/yeruti",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/10390/;",
+            "source": "https://www.radiosenparaguay.com/yeruti",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-hits",
+      "name": "Radio Hits",
+      "station": {
+        "id": "rep-hits",
+        "name": "Radio Hits",
+        "city": "Cambyretá",
+        "department": "Itapúa",
+        "frequency": "90.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/8072.jpg",
+        "website": "https://www.radiosenparaguay.com/hits",
+        "source": "https://www.radiosenparaguay.com/hits",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8072/;",
+            "source": "https://www.radiosenparaguay.com/hits",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-conquista",
+      "name": "Radio Conquista",
+      "station": {
+        "id": "rep-conquista",
+        "name": "Radio Conquista",
+        "city": "Capitán Bado",
+        "department": "Amambay",
+        "frequency": "90.7",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/9070.png",
+        "website": "https://www.radiosenparaguay.com/conquista",
+        "source": "https://www.radiosenparaguay.com/conquista",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/9070/;",
+            "source": "https://www.radiosenparaguay.com/conquista",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-magica",
+      "name": "Radio Magica",
+      "station": {
+        "id": "rep-magica",
+        "name": "Radio Magica",
+        "city": "Choré",
+        "department": "San Pedro",
+        "frequency": "88.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/8890.png",
+        "website": "https://www.radiosenparaguay.com/magica",
+        "source": "https://www.radiosenparaguay.com/magica",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8890/;",
+            "source": "https://www.radiosenparaguay.com/magica",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-conecta",
+      "name": "Radio Conecta",
+      "station": {
+        "id": "rep-conecta",
+        "name": "Radio Conecta",
+        "city": "Concepción",
+        "department": "Concepción",
+        "frequency": "92.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/conecta.jpg",
+        "website": "https://www.radiosenparaguay.com/conecta",
+        "source": "https://www.radiosenparaguay.com/conecta",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8138/;",
+            "source": "https://www.radiosenparaguay.com/conecta",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-perlafm",
+      "name": "Radio Perla",
+      "station": {
+        "id": "rep-perlafm",
+        "name": "Radio Perla",
+        "city": "Concepción",
+        "department": "Concepción",
+        "frequency": "97.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/perlafm.jpg",
+        "website": "https://www.radiosenparaguay.com/perlafm",
+        "source": "https://www.radiosenparaguay.com/perlafm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8258/;",
+            "source": "https://www.radiosenparaguay.com/perlafm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-primavera",
+      "name": "Radio Primavera",
+      "station": {
+        "id": "rep-primavera",
+        "name": "Radio Primavera",
+        "city": "Concepción",
+        "department": "Concepción",
+        "frequency": "91.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/primavera.jpg",
+        "website": "https://www.radiosenparaguay.com/primavera",
+        "source": "https://www.radiosenparaguay.com/primavera",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/9770/;",
+            "source": "https://www.radiosenparaguay.com/primavera",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-tropicana",
+      "name": "Radio Tropicana",
+      "station": {
+        "id": "rep-tropicana",
+        "name": "Radio Tropicana",
+        "city": "Concepción",
+        "department": "Concepción",
+        "frequency": "99.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/tropicana.jpg",
+        "website": "https://www.radiosenparaguay.com/tropicana",
+        "source": "https://www.radiosenparaguay.com/tropicana",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8116/;",
+            "source": "https://www.radiosenparaguay.com/tropicana",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-universofm",
+      "name": "Radio Universo",
+      "station": {
+        "id": "rep-universofm",
+        "name": "Radio Universo",
+        "city": "Concepción",
+        "department": "Concepción",
+        "frequency": "92.7",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/universofm.jpg",
+        "website": "https://www.radiosenparaguay.com/universofm",
+        "source": "https://www.radiosenparaguay.com/universofm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8012/;",
+            "source": "https://www.radiosenparaguay.com/universofm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-vibrafm",
+      "name": "Radio Vibra",
+      "station": {
+        "id": "rep-vibrafm",
+        "name": "Radio Vibra",
+        "city": "Concepción",
+        "department": "Concepción",
+        "frequency": "91.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/vibra.jpg",
+        "website": "https://www.radiosenparaguay.com/vibrafm",
+        "source": "https://www.radiosenparaguay.com/vibrafm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8050/;",
+            "source": "https://www.radiosenparaguay.com/vibrafm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-lamega",
+      "name": "Radio La Mega",
+      "station": {
+        "id": "rep-lamega",
+        "name": "Radio La Mega",
+        "city": "Coronel Oviedo",
+        "department": "Caaguazú",
+        "frequency": "107.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/elamega.jpg",
+        "website": "https://www.radiosenparaguay.com/lamega",
+        "source": "https://www.radiosenparaguay.com/lamega",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8294/;",
+            "source": "https://www.radiosenparaguay.com/lamega",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-popular",
+      "name": "Radio Popular",
+      "station": {
+        "id": "rep-popular",
+        "name": "Radio Popular",
+        "city": "Curuguaty",
+        "department": "Canindeyú",
+        "frequency": "95.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/9736.jpg",
+        "website": "https://www.radiosenparaguay.com/popular",
+        "source": "https://www.radiosenparaguay.com/popular",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8006/;",
+            "source": "https://www.radiosenparaguay.com/popular",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-amistad",
+      "name": "Radio Amistad",
+      "station": {
+        "id": "rep-amistad",
+        "name": "Radio Amistad",
+        "city": "General Elizardo Aquino",
+        "department": "San Pedro",
+        "frequency": "91.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/amistadgea.jpg",
+        "website": "https://www.radiosenparaguay.com/amistad",
+        "source": "https://www.radiosenparaguay.com/amistad",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/9130/;",
+            "source": "https://www.radiosenparaguay.com/amistad",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-radiosur",
+      "name": "Radio Sur",
+      "station": {
+        "id": "rep-radiosur",
+        "name": "Radio Sur",
+        "city": "Guarambaré",
+        "department": "Central",
+        "frequency": "101.7",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/9450.jpg",
+        "website": "https://www.radiosenparaguay.com/radiosur",
+        "source": "https://www.radiosenparaguay.com/radiosur",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/9450/;",
+            "source": "https://www.radiosenparaguay.com/radiosur",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-santalucia",
+      "name": "Radio Santa Lucía",
+      "station": {
+        "id": "rep-santalucia",
+        "name": "Radio Santa Lucía",
+        "city": "Itá",
+        "department": "Central",
+        "frequency": "107.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/santaluciafm.jpg",
+        "website": "https://www.radiosenparaguay.com/santalucia",
+        "source": "https://www.radiosenparaguay.com/santalucia",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8166/;",
+            "source": "https://www.radiosenparaguay.com/santalucia",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-katuete",
+      "name": "Radio Katueté",
+      "station": {
+        "id": "rep-katuete",
+        "name": "Radio Katueté",
+        "city": "Katueté",
+        "department": "Canindeyú",
+        "frequency": "88.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/8830.png",
+        "website": "https://www.radiosenparaguay.com/katuete",
+        "source": "https://www.radiosenparaguay.com/katuete",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8830/;",
+            "source": "https://www.radiosenparaguay.com/katuete",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-radio20",
+      "name": "Radio 20",
+      "station": {
+        "id": "rep-radio20",
+        "name": "Radio 20",
+        "city": "Liberación",
+        "department": "San Pedro",
+        "frequency": "96.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/r20fm.jpg",
+        "website": "https://www.radiosenparaguay.com/radio20",
+        "source": "https://www.radiosenparaguay.com/radio20",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/9354/;",
+            "source": "https://www.radiosenparaguay.com/radio20",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-ciudadanafm",
+      "name": "Radio Ciudadana",
+      "station": {
+        "id": "rep-ciudadanafm",
+        "name": "Radio Ciudadana",
+        "city": "Liberación",
+        "department": "San Pedro",
+        "frequency": "107.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/ciudadana.jpg",
+        "website": "https://www.radiosenparaguay.com/ciudadanafm",
+        "source": "https://www.radiosenparaguay.com/ciudadanafm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8484/;",
+            "source": "https://www.radiosenparaguay.com/ciudadanafm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-classic",
+      "name": "Radio Classic",
+      "station": {
+        "id": "rep-classic",
+        "name": "Radio Classic",
+        "city": "Loreto",
+        "department": "Concepción",
+        "frequency": "98.7",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/classic.jpg",
+        "website": "https://www.radiosenparaguay.com/classic",
+        "source": "https://www.radiosenparaguay.com/classic",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/9870/;",
+            "source": "https://www.radiosenparaguay.com/classic",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-arandupoty",
+      "name": "Radio Arandu Poty",
+      "station": {
+        "id": "rep-arandupoty",
+        "name": "Radio Arandu Poty",
+        "city": "Minga Guazú",
+        "department": "Alto Paraná",
+        "frequency": "87.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/arandu.jpg",
+        "website": "https://www.radiosenparaguay.com/arandupoty",
+        "source": "https://www.radiosenparaguay.com/arandupoty",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8092/;",
+            "source": "https://www.radiosenparaguay.com/arandupoty",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-original",
+      "name": "Radio Original",
+      "station": {
+        "id": "rep-original",
+        "name": "Radio Original",
+        "city": "Natalio",
+        "department": "Itapúa",
+        "frequency": "95.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/original.jpg",
+        "website": "https://www.radiosenparaguay.com/original",
+        "source": "https://www.radiosenparaguay.com/original",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8126/;",
+            "source": "https://www.radiosenparaguay.com/original",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-takuara",
+      "name": "Radio Takuara",
+      "station": {
+        "id": "rep-takuara",
+        "name": "Radio Takuara",
+        "city": "Nueva Esperanza",
+        "department": "Canindeyú",
+        "frequency": "100.7",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/9390.jpg",
+        "website": "https://www.radiosenparaguay.com/takuara",
+        "source": "https://www.radiosenparaguay.com/takuara",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/9390/;",
+            "source": "https://www.radiosenparaguay.com/takuara",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-nuevaitalia",
+      "name": "Radio Nueva Italia",
+      "station": {
+        "id": "rep-nuevaitalia",
+        "name": "Radio Nueva Italia",
+        "city": "Nueva Italia",
+        "department": "Central",
+        "frequency": "104.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/nuevaitaliafm.jpg",
+        "website": "https://www.radiosenparaguay.com/nuevaitalia",
+        "source": "https://www.radiosenparaguay.com/nuevaitalia",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8052/;",
+            "source": "https://www.radiosenparaguay.com/nuevaitalia",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-alientodevida",
+      "name": "Radio Aliento de Vida",
+      "station": {
+        "id": "rep-alientodevida",
+        "name": "Radio Aliento de Vida",
+        "city": "Paso Horqueta",
+        "department": "Concepción",
+        "frequency": "87.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/aliento.jpg",
+        "website": "https://www.radiosenparaguay.com/alientodevida",
+        "source": "https://www.radiosenparaguay.com/alientodevida",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8554/;",
+            "source": "https://www.radiosenparaguay.com/alientodevida",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-positiva",
+      "name": "Radio Positiva",
+      "station": {
+        "id": "rep-positiva",
+        "name": "Radio Positiva",
+        "city": "Paso Horqueta",
+        "department": "Concepción",
+        "frequency": "105.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/positiva.jpg",
+        "website": "https://www.radiosenparaguay.com/positiva",
+        "source": "https://www.radiosenparaguay.com/positiva",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8158/;",
+            "source": "https://www.radiosenparaguay.com/positiva",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-favorita",
+      "name": "Radio Favorita",
+      "station": {
+        "id": "rep-favorita",
+        "name": "Radio Favorita",
+        "city": "Pedro Juan Caballero",
+        "department": "Amambay",
+        "frequency": "93.7",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/favorita.jpg",
+        "website": "https://www.radiosenparaguay.com/favorita",
+        "source": "https://www.radiosenparaguay.com/favorita",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8290/;",
+            "source": "https://www.radiosenparaguay.com/favorita",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.936,
+        7.936
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-radioactivafm",
+      "name": "Radio Activa",
+      "station": {
+        "id": "rep-radioactivafm",
+        "name": "Radio Activa",
+        "city": "San Ignacio",
+        "department": "Misiones",
+        "frequency": "91.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/activasig.jpg",
+        "website": "https://www.radiosenparaguay.com/radioactivafm",
+        "source": "https://www.radiosenparaguay.com/radioactivafm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8394/;",
+            "source": "https://www.radiosenparaguay.com/radioactivafm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-fmdelsol",
+      "name": "Radio Del Sol",
+      "station": {
+        "id": "rep-fmdelsol",
+        "name": "Radio Del Sol",
+        "city": "San Pedro de Ycuamandyyú",
+        "department": "San Pedro",
+        "frequency": "90.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/delsolsp.jpg",
+        "website": "https://www.radiosenparaguay.com/fmdelsol",
+        "source": "https://www.radiosenparaguay.com/fmdelsol",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/9250/;",
+            "source": "https://www.radiosenparaguay.com/fmdelsol",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-vivafm",
+      "name": "Radio Viva",
+      "station": {
+        "id": "rep-vivafm",
+        "name": "Radio Viva",
+        "city": "Santa Rita",
+        "department": "Alto Paraná",
+        "frequency": "102.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/vivafm.jpg",
+        "website": "https://www.radiosenparaguay.com/vivafm",
+        "source": "https://www.radiosenparaguay.com/vivafm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8204/;",
+            "source": "https://www.radiosenparaguay.com/vivafm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.978667,
+        7.978667
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-celestialfm",
+      "name": "Radio Celestial",
+      "station": {
+        "id": "rep-celestialfm",
+        "name": "Radio Celestial",
+        "city": "Santa Rosa del Aguaray",
+        "department": "San Pedro",
+        "frequency": "107.7",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/celestialfm.jpg",
+        "website": "https://www.radiosenparaguay.com/celestialfm",
+        "source": "https://www.radiosenparaguay.com/celestialfm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8264/;",
+            "source": "https://www.radiosenparaguay.com/celestialfm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-digital",
+      "name": "Radio Digital Comunicaciones",
+      "station": {
+        "id": "rep-digital",
+        "name": "Radio Digital Comunicaciones",
+        "city": "Santa Rosa del Aguaray",
+        "department": "San Pedro",
+        "frequency": "96.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/digitalcfm.jpg",
+        "website": "https://www.radiosenparaguay.com/digital",
+        "source": "https://www.radiosenparaguay.com/digital",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8948/;",
+            "source": "https://www.radiosenparaguay.com/digital",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-sanjuan",
+      "name": "Radio San Juan",
+      "station": {
+        "id": "rep-sanjuan",
+        "name": "Radio San Juan",
+        "city": "Yasy Cañy",
+        "department": "Canindeyú",
+        "frequency": "97.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/sanjuanfm.jpg",
+        "website": "https://www.radiosenparaguay.com/sanjuan",
+        "source": "https://www.radiosenparaguay.com/sanjuan",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/9368/;",
+            "source": "https://www.radiosenparaguay.com/sanjuan",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-esperanza",
+      "name": "Radio Esperanza",
+      "station": {
+        "id": "rep-esperanza",
+        "name": "Radio Esperanza",
+        "city": "Yby Yaú",
+        "department": "Concepción",
+        "frequency": "104.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/esperanzafm.jpg",
+        "website": "https://www.radiosenparaguay.com/esperanza",
+        "source": "https://www.radiosenparaguay.com/esperanza",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8216/;",
+            "source": "https://www.radiosenparaguay.com/esperanza",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-kaagata",
+      "name": "Radio Kaagata",
+      "station": {
+        "id": "rep-kaagata",
+        "name": "Radio Kaagata",
+        "city": "Yby Yaú",
+        "department": "Concepción",
+        "frequency": "100.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/kaagata.jpg",
+        "website": "https://www.radiosenparaguay.com/kaagata",
+        "source": "https://www.radiosenparaguay.com/kaagata",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8218/;",
+            "source": "https://www.radiosenparaguay.com/kaagata",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-preferida",
+      "name": "Radio Preferida",
+      "station": {
+        "id": "rep-preferida",
+        "name": "Radio Preferida",
+        "city": "Yby Yaú",
+        "department": "Concepción",
+        "frequency": "93.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/preferida.jpg",
+        "website": "https://www.radiosenparaguay.com/preferida",
+        "source": "https://www.radiosenparaguay.com/preferida",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8154/;",
+            "source": "https://www.radiosenparaguay.com/preferida",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-adoracion",
+      "name": "Radio Adoración",
+      "station": {
+        "id": "rep-adoracion",
+        "name": "Radio Adoración",
+        "city": "Ypejhú",
+        "department": "Canindeyú",
+        "frequency": "96.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/adoracionyph.jpg",
+        "website": "https://www.radiosenparaguay.com/adoracion",
+        "source": "https://www.radiosenparaguay.com/adoracion",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/9418/;",
+            "source": "https://www.radiosenparaguay.com/adoracion",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-ypejhu",
+      "name": "Radio Ypejhú",
+      "station": {
+        "id": "rep-ypejhu",
+        "name": "Radio Ypejhú",
+        "city": "Ypejhú",
+        "department": "Canindeyú",
+        "frequency": "106.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/ypejhu.jpg",
+        "website": "https://www.radiosenparaguay.com/ypejhu",
+        "source": "https://www.radiosenparaguay.com/ypejhu",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8304/;",
+            "source": "https://www.radiosenparaguay.com/ypejhu",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-yutyfm",
+      "name": "Radio Yuty",
+      "station": {
+        "id": "rep-yutyfm",
+        "name": "Radio Yuty",
+        "city": "Yuty",
+        "department": "Caazapá",
+        "frequency": "94.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/yutyfm.jpg",
+        "website": "https://www.radiosenparaguay.com/yutyfm",
+        "source": "https://www.radiosenparaguay.com/yutyfm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8254/;",
+            "source": "https://www.radiosenparaguay.com/yutyfm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    }
+  ]
+}
