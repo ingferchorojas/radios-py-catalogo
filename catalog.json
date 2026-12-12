@@ -1768,9 +1768,8 @@
       "source": "https://www.desdeparaguay.com/caraguatay",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-12T09:18:59.318023+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-12T13:15:51.473771+00:00"
       }
     },
     {
@@ -3721,9 +3720,8 @@
       ],
       "verifiedAt": "2026-11-20",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-12T09:18:59.318023+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-12T13:15:51.473771+00:00"
       }
     },
     {
