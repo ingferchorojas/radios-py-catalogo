@@ -3913,6 +3913,94 @@
         }
       ],
       "verifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Radio Caacupé",
+      "department": "Cordillera",
+      "frequency": "87.9",
+      "band": "FM",
+      "logo": null,
+      "id": "rdp-caacupe-fm",
+      "city": "Caacupé",
+      "categories": [
+        "Radio"
+      ],
+      "website": "https://radiosdeparaguay.com.py/caacupe-fm/",
+      "source": "https://radiosdeparaguay.com.py/caacupe-fm/",
+      "streams": [
+        {
+          "url": "https://radio.host.com.py/8040/stream",
+          "format": "mp3",
+          "source": "https://radiosdeparaguay.com.py/caacupe-fm/"
+        }
+      ],
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Radio Caapucú",
+      "department": "Paraguarí",
+      "frequency": "91.7",
+      "band": "FM",
+      "logo": null,
+      "id": "rdp-caapucu-fm",
+      "city": "Caapucú",
+      "categories": [
+        "Radio"
+      ],
+      "website": "https://radiosdeparaguay.com.py/caapucu-fm/",
+      "source": "https://radiosdeparaguay.com.py/caapucu-fm/",
+      "streams": [
+        {
+          "url": "https://radio.host.com.py/9452/;",
+          "format": "mp3",
+          "source": "https://radiosdeparaguay.com.py/caapucu-fm/"
+        }
+      ],
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Radio Choré",
+      "department": "San Pedro",
+      "frequency": "88.3",
+      "band": "FM",
+      "logo": null,
+      "id": "rdp-chore-fm",
+      "city": "Choré",
+      "categories": [
+        "Radio"
+      ],
+      "website": "https://radiosdeparaguay.com.py/chore-fm/",
+      "source": "https://radiosdeparaguay.com.py/chore-fm/",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/9374/;",
+          "format": "mp3",
+          "source": "https://radiosdeparaguay.com.py/chore-fm/"
+        }
+      ],
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Radio FM del Sur",
+      "department": "Itapúa",
+      "frequency": "106.5",
+      "band": "FM",
+      "logo": null,
+      "id": "rdp-fmdelsur",
+      "city": "Encarnación",
+      "categories": [
+        "Radio"
+      ],
+      "website": "https://radiosdeparaguay.com.py/fmdelsur/",
+      "source": "https://radiosdeparaguay.com.py/fmdelsur/",
+      "streams": [
+        {
+          "url": "https://radio.host.com.py:7201/;",
+          "format": "mp3",
+          "source": "https://radiosdeparaguay.com.py/fmdelsur/"
+        }
+      ],
+      "verifiedAt": "2026-12-12"
     }
   ]
 }
