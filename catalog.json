@@ -2856,8 +2856,9 @@
       "source": "https://www.desdeparaguay.com/unasur",
       "verifiedAt": "2026-11-20",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T17:47:09.289566+00:00"
       }
     },
     {
@@ -5317,6 +5318,28 @@
         {
           "url": "https://stream.radiosenpy.net/8254/;",
           "source": "https://www.radiosenparaguay.com/yutyfm",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "id": "rep-radioamistadfm",
+      "name": "Radio Amistad",
+      "city": "Puerto Pinasco",
+      "department": "Presidente Hayes",
+      "frequency": "105.3",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/amistadpinasco.jpg",
+      "website": "https://www.radiosenparaguay.com/radioamistadfm",
+      "source": "https://www.radiosenparaguay.com/radioamistadfm",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8176/;",
+          "source": "https://www.radiosenparaguay.com/radioamistadfm",
           "format": "aac"
         }
       ],

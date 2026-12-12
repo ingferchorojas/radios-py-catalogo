@@ -1,0 +1,50 @@
+{
+  "baseCommit": "d3cb207aece14d239527f68d1de5fc0b38238855",
+  "createdAt": "2026-12-12T17:47:10.386884+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-radioamistadfm",
+      "name": "Radio Amistad",
+      "station": {
+        "id": "rep-radioamistadfm",
+        "name": "Radio Amistad",
+        "city": "Puerto Pinasco",
+        "department": "Presidente Hayes",
+        "frequency": "105.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/amistadpinasco.jpg",
+        "website": "https://www.radiosenparaguay.com/radioamistadfm",
+        "source": "https://www.radiosenparaguay.com/radioamistadfm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8176/;",
+            "source": "https://www.radiosenparaguay.com/radioamistadfm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-unasur",
+      "name": "Unasur",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T17:47:09.289566+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
