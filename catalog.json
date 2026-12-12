@@ -1698,9 +1698,8 @@
       "source": "https://www.desdeparaguay.com/serrania",
       "verifiedAt": "2026-12-10",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-12T09:18:59.318023+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-12T12:16:41.689758+00:00"
       }
     },
     {
@@ -2258,9 +2257,8 @@
       "source": "https://www.desdeparaguay.com/agr",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-12T09:18:59.318023+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-12T12:16:41.689758+00:00"
       }
     },
     {
