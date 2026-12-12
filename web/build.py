@@ -249,11 +249,11 @@ def render(root, catalog, raw):
     hero = f'''<section class="hero" aria-labelledby="hero-title">
 <picture aria-hidden="true"><source media="(max-width: 650px)" srcset="/assets/estudio-movil.webp"><img width="1500" height="1000" alt="" src="/assets/estudio.webp" fetchpriority="high"></picture>
 <div class="hero-content"><p class="kicker"><span aria-hidden="true"></span> RADIO EN VIVO</p>
-<h1 id="hero-title">Radios del Paraguay</h1>
+<h1 id="hero-title">Radios de Paraguay</h1>
 <p>Escuchá emisoras AM y FM de todo el país. Encontrá tu radio por nombre, ciudad o frecuencia.</p>
 <a href="#catalogo" class="listen">Explorar emisoras</a></div></section>'''
     home_schema = schema('WebSite', name=BRAND, url=ORIGIN, inLanguage='es-PY', description=DESCRIPTION)
-    write(root, '/', page('Radios del Paraguay en vivo | Radios Paraguayas', DESCRIPTION, '/',
+    write(root, '/', page('Radios de Paraguay en vivo | Radios Paraguayas', DESCRIPTION, '/',
                           hero + directory(stations, groups), (home_schema,), hero=True))
     dept_title = 'Radios por departamento'
     dept_desc = 'Explorá radios AM y FM en vivo de Paraguay por departamento y encontrá emisoras de tu ciudad.'
