@@ -4890,7 +4890,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T20:17:29.715058+00:00"
+      }
     },
     {
       "id": "rep-classic",

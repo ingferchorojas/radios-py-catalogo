@@ -1,0 +1,19 @@
+{
+  "baseCommit": "a5b8dd7a1877ba843074f5fe7ba9f9ab59764ea8",
+  "createdAt": "2026-12-12T20:17:30.685367+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-ciudadanafm",
+      "name": "Radio Ciudadana",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T20:17:29.715058+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
