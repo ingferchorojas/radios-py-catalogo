@@ -1683,19 +1683,19 @@
           "url": "https://www.desdeparaguay.com/serrania",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/serrania"
         },
         {
           "url": "https://www.desdeparaguay.com/serrania",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/serrania"
         }
       ],
       "source": "https://www.desdeparaguay.com/serrania",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-12T17:19:49.244032+00:00"
@@ -3528,9 +3528,8 @@
       "source": "https://www.desdeparaguay.com/centro",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-11T01:49:25.435098+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-12T18:17:40.938552+00:00"
       }
     },
     {
