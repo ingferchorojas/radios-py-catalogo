@@ -1,0 +1,62 @@
+{
+  "baseCommit": "b6cb7c433245cf8b63a7d7507a10b37e64f577a1",
+  "createdAt": "2026-12-12T22:47:06.240229+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-dagostinofm",
+      "name": "Radio Dagostino",
+      "station": {
+        "id": "rep-dagostinofm",
+        "name": "Radio Dagostino",
+        "city": "San José de los Arroyos",
+        "department": "Caaguazú",
+        "frequency": "87.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/dagostino.jpg",
+        "website": "https://www.radiosenparaguay.com/dagostinofm",
+        "source": "https://www.radiosenparaguay.com/dagostinofm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8350/;",
+            "source": "https://www.radiosenparaguay.com/dagostinofm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "rep-classic",
+      "name": "Radio Classic",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T22:47:05.234949+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-alquimia",
+      "name": "Radio Alquimia",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T22:47:05.234949+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}

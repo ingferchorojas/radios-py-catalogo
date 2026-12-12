@@ -4921,7 +4921,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T22:47:05.234949+00:00"
+      }
     },
     {
       "id": "rep-arandupoty",
@@ -5482,6 +5487,33 @@
         {
           "url": "https://stream.radiosenpy.net/8198/;",
           "source": "https://www.radiosenparaguay.com/alquimia",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T22:47:05.234949+00:00"
+      }
+    },
+    {
+      "id": "rep-dagostinofm",
+      "name": "Radio Dagostino",
+      "city": "San José de los Arroyos",
+      "department": "Caaguazú",
+      "frequency": "87.5",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/dagostino.jpg",
+      "website": "https://www.radiosenparaguay.com/dagostinofm",
+      "source": "https://www.radiosenparaguay.com/dagostinofm",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8350/;",
+          "source": "https://www.radiosenparaguay.com/dagostinofm",
           "format": "aac"
         }
       ],
