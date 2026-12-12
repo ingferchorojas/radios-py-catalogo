@@ -3868,7 +3868,12 @@
           "source": "https://radiosdeparaguay.com.py/edelira-fm/"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T23:47:35.021522+00:00"
+      }
     },
     {
       "id": "rdp-horizonte-fm",
@@ -5542,6 +5547,28 @@
         {
           "url": "https://stream.radiosenpy.net/9066/;",
           "source": "https://www.radiosenparaguay.com/emisoralider",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "id": "rep-fmmundoradio",
+      "name": "Mundo Radio",
+      "city": "Caaguazú",
+      "department": "Caaguazú",
+      "frequency": "87.5",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/fmmundoczu.jpg",
+      "website": "https://www.radiosenparaguay.com/fmmundoradio",
+      "source": "https://www.radiosenparaguay.com/fmmundoradio",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8236/;",
+          "source": "https://www.radiosenparaguay.com/fmmundoradio",
           "format": "aac"
         }
       ],

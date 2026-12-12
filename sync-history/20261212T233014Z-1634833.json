@@ -1,0 +1,50 @@
+{
+  "baseCommit": "c288097e206bfc037ca3dcafcf35c5d10acf5758",
+  "createdAt": "2026-12-12T23:47:36.186015+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-fmmundoradio",
+      "name": "Mundo Radio",
+      "station": {
+        "id": "rep-fmmundoradio",
+        "name": "Mundo Radio",
+        "city": "Caaguazú",
+        "department": "Caaguazú",
+        "frequency": "87.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/fmmundoczu.jpg",
+        "website": "https://www.radiosenparaguay.com/fmmundoradio",
+        "source": "https://www.radiosenparaguay.com/fmmundoradio",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8236/;",
+            "source": "https://www.radiosenparaguay.com/fmmundoradio",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "rdp-edelira-fm",
+      "name": "Radio Edelira",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-12T23:47:35.021522+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
