@@ -1,0 +1,18 @@
+{
+  "baseCommit": "aea5318e0b37f9957ac9c8dd78e1daca5bb95f5c",
+  "createdAt": "2026-12-12T10:47:00.801016+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-800",
+      "name": "La Unión",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-12T10:46:59.927492+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
