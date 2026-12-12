@@ -1,0 +1,597 @@
+{
+  "baseCommit": "120c82d9892037f1832641bc5aa61b1992f0b3b6",
+  "createdAt": "2026-12-12T16:12:47.778472+00:00",
+  "method": "Radios de Paraguay source pages, two fresh-page audio confirmations",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rdp-koejufm91-5",
+      "name": "Radio Ko’eju",
+      "station": {
+        "id": "rdp-koejufm91-5",
+        "name": "Radio Ko’eju",
+        "city": "Santa Rosa del Aguaray",
+        "department": "San Pedro",
+        "frequency": "91.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/06/KoeJU-FM-91.5.jpg",
+        "website": "https://radiosdeparaguay.com.py/koejufm91-5/",
+        "source": "https://radiosdeparaguay.com.py/koejufm91-5/",
+        "streams": [
+          {
+            "url": "https://radio.host.com.py/9310/;",
+            "format": "aac",
+            "source": "https://radiosdeparaguay.com.py/koejufm91-5/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-la-voz-de-la-cordillera",
+      "name": "Radio La Voz de la Cordillera",
+      "station": {
+        "id": "rdp-la-voz-de-la-cordillera",
+        "name": "Radio La Voz de la Cordillera",
+        "city": "Caacupé",
+        "department": "Cordillera",
+        "frequency": "860",
+        "band": "AM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2020/11/zp_28_La_voz.png",
+        "website": "https://radiosdeparaguay.com.py/la-voz-de-la-cordillera/",
+        "source": "https://radiosdeparaguay.com.py/la-voz-de-la-cordillera/",
+        "streams": [
+          {
+            "url": "https://streamsoymedios.com/8032/stream",
+            "format": "mp3",
+            "source": "https://radiosdeparaguay.com.py/la-voz-de-la-cordillera/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.993469,
+        7.993469
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-manantial-fm",
+      "name": "Radio Manantial",
+      "station": {
+        "id": "rdp-manantial-fm",
+        "name": "Radio Manantial",
+        "city": "Quiindy",
+        "department": "Paraguarí",
+        "frequency": "96.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2023/03/Radio-Manantial-FM-de-Quiindy.jpg",
+        "website": "https://radiosdeparaguay.com.py/manantial-fm/",
+        "source": "https://radiosdeparaguay.com.py/manantial-fm/",
+        "streams": [
+          {
+            "url": "https://streamsoymedios.com/8102/stream",
+            "format": "mp3",
+            "source": "https://radiosdeparaguay.com.py/manantial-fm/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.993469,
+        7.993469
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-maxima",
+      "name": "Radio Máxima",
+      "station": {
+        "id": "rdp-maxima",
+        "name": "Radio Máxima",
+        "city": "Santa Rita",
+        "department": "Alto Paraná",
+        "frequency": "99.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/11/Radio-Maxima-FM.jpg",
+        "website": "https://radiosdeparaguay.com.py/maxima/",
+        "source": "https://radiosdeparaguay.com.py/maxima/",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net:7017/;",
+            "format": "aac",
+            "source": "https://radiosdeparaguay.com.py/maxima/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-meridional-fm",
+      "name": "Radio Meridional",
+      "station": {
+        "id": "rdp-meridional-fm",
+        "name": "Radio Meridional",
+        "city": "San Alberto",
+        "department": "Alto Paraná",
+        "frequency": "102.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/07/Radio-Meridional-FM-102-9.jpg",
+        "website": "https://radiosdeparaguay.com.py/meridional-fm/",
+        "source": "https://radiosdeparaguay.com.py/meridional-fm/",
+        "streams": [
+          {
+            "url": "https://radio.host.com.py:7082/;",
+            "format": "aac",
+            "source": "https://radiosdeparaguay.com.py/meridional-fm/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-misiones-fm",
+      "name": "Radio Misiones",
+      "station": {
+        "id": "rdp-misiones-fm",
+        "name": "Radio Misiones",
+        "city": "San Juan Bautista",
+        "department": "Misiones",
+        "frequency": "91.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/07/Misiones-FM.jpg",
+        "website": "https://radiosdeparaguay.com.py/misiones-fm/",
+        "source": "https://radiosdeparaguay.com.py/misiones-fm/",
+        "streams": [
+          {
+            "url": "https://radio.host.com.py:7188/;",
+            "format": "aac",
+            "source": "https://radiosdeparaguay.com.py/misiones-fm/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.936,
+        7.936
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-nasaindy",
+      "name": "Radio Ñasaindy",
+      "station": {
+        "id": "rdp-nasaindy",
+        "name": "Radio Ñasaindy",
+        "city": "San Estanislao",
+        "department": "San Pedro",
+        "frequency": "620",
+        "band": "AM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/06/Nasaindy-AM-620.jpg",
+        "website": "https://radiosdeparaguay.com.py/nasaindy/",
+        "source": "https://radiosdeparaguay.com.py/nasaindy/",
+        "streams": [
+          {
+            "url": "https://streamsoymedios.com/8010/stream",
+            "format": "mp3",
+            "source": "https://radiosdeparaguay.com.py/nasaindy/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.993469,
+        7.993469
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-nativa-fm",
+      "name": "Radio Nativa",
+      "station": {
+        "id": "rdp-nativa-fm",
+        "name": "Radio Nativa",
+        "city": "Pilar",
+        "department": "Ñeembucú",
+        "frequency": "94.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/06/Radio-Nativa-FM-94-3.jpg",
+        "website": "https://radiosdeparaguay.com.py/nativa-fm/",
+        "source": "https://radiosdeparaguay.com.py/nativa-fm/",
+        "streams": [
+          {
+            "url": "https://radio.host.com.py:7031/;",
+            "format": "aac",
+            "source": "https://radiosdeparaguay.com.py/nativa-fm/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-neuland-fm",
+      "name": "Radio Neuland",
+      "station": {
+        "id": "rdp-neuland-fm",
+        "name": "Radio Neuland",
+        "city": "Neuland",
+        "department": "Boquerón",
+        "frequency": "91.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/06/Radio-Neuland-fm-.jpg",
+        "website": "https://radiosdeparaguay.com.py/neuland-fm/",
+        "source": "https://radiosdeparaguay.com.py/neuland-fm/",
+        "streams": [
+          {
+            "url": "https://radio.host.com.py/8058/;",
+            "format": "aac",
+            "source": "https://radiosdeparaguay.com.py/neuland-fm/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.968,
+        7.968
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-norte-comunicaciones",
+      "name": "Radio Norte Comunicaciones",
+      "station": {
+        "id": "rdp-norte-comunicaciones",
+        "name": "Radio Norte Comunicaciones",
+        "city": "Concepción",
+        "department": "Concepción",
+        "frequency": "94.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/10/Radio-Norte-Comunicaciones-94.5.jpg",
+        "website": "https://radiosdeparaguay.com.py/norte-comunicaciones/",
+        "source": "https://radiosdeparaguay.com.py/norte-comunicaciones/",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8048/;",
+            "format": "aac",
+            "source": "https://radiosdeparaguay.com.py/norte-comunicaciones/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-quiindy-fm",
+      "name": "Radio Quiindy",
+      "station": {
+        "id": "rdp-quiindy-fm",
+        "name": "Radio Quiindy",
+        "city": "Quiindy",
+        "department": "Paraguarí",
+        "frequency": "104.7",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2020/09/Quiindy_FM.png",
+        "website": "https://radiosdeparaguay.com.py/quiindy-fm/",
+        "source": "https://radiosdeparaguay.com.py/quiindy-fm/",
+        "streams": [
+          {
+            "url": "https://radio.host.com.py:7152/;",
+            "format": "aac",
+            "source": "https://radiosdeparaguay.com.py/quiindy-fm/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-radio-arandu-105-3",
+      "name": "Radio Arandu",
+      "station": {
+        "id": "rdp-radio-arandu-105-3",
+        "name": "Radio Arandu",
+        "city": "J. Eulogio Estigarribia",
+        "department": "Caaguazú",
+        "frequency": "105.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/11/Radio-Arandu-FM-105.3-de-J.-Eulogio-Estigarribia.jpg",
+        "website": "https://radiosdeparaguay.com.py/radio-arandu-105-3/",
+        "source": "https://radiosdeparaguay.com.py/radio-arandu-105-3/",
+        "streams": [
+          {
+            "url": "https://streaming2.locucionar.com/proxy/radioarandufm?mp=/stream",
+            "format": "aac",
+            "source": "https://radiosdeparaguay.com.py/radio-arandu-105-3/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-santanifm",
+      "name": "Radio Santani",
+      "station": {
+        "id": "rdp-santanifm",
+        "name": "Radio Santani",
+        "city": "San Estanislao",
+        "department": "San Pedro",
+        "frequency": "98.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/06/Radio-Santani-FM-.jpg",
+        "website": "https://radiosdeparaguay.com.py/santanifm/",
+        "source": "https://radiosdeparaguay.com.py/santanifm/",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net:7038/;",
+            "format": "aac",
+            "source": "https://radiosdeparaguay.com.py/santanifm/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.978667,
+        7.978667
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-vive-fm",
+      "name": "Radio Vive",
+      "station": {
+        "id": "rdp-vive-fm",
+        "name": "Radio Vive",
+        "city": "Coronel Oviedo",
+        "department": "Caaguazú",
+        "frequency": "104.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/06/FM-vive-104_3.jpg",
+        "website": "https://radiosdeparaguay.com.py/vive-fm/",
+        "source": "https://radiosdeparaguay.com.py/vive-fm/",
+        "streams": [
+          {
+            "url": "https://radio.host.com.py:7038/;",
+            "format": "aac",
+            "source": "https://radiosdeparaguay.com.py/vive-fm/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-yrenda-fm",
+      "name": "Radio Yrenda",
+      "station": {
+        "id": "rdp-yrenda-fm",
+        "name": "Radio Yrenda",
+        "city": "Santa Rosa del Aguaray",
+        "department": "San Pedro",
+        "frequency": "103.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/09/Radio-Yrenda-FM.jpg",
+        "website": "https://radiosdeparaguay.com.py/yrenda-fm/",
+        "source": "https://radiosdeparaguay.com.py/yrenda-fm/",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net:7027/;",
+            "format": "aac",
+            "source": "https://radiosdeparaguay.com.py/yrenda-fm/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        7.987664,
+        7.987664
+      ]
+    },
+    {
+      "action": "add_logo",
+      "id": "rdp-alboradafm",
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/07/Alborada-FM-90-1-1024x1024.jpg"
+    },
+    {
+      "action": "correct_stream_format",
+      "id": "rdp-alboradafm",
+      "url": "https://stream.radiosenpy.net:7002/;",
+      "previousFormat": "mp3",
+      "format": "aac"
+    },
+    {
+      "action": "add_logo",
+      "id": "rdp-carapeguafm",
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/06/FM-Carapegua.jpg"
+    },
+    {
+      "action": "correct_stream_format",
+      "id": "rdp-carapeguafm",
+      "url": "https://streamsoymedios.com/8012/stream",
+      "previousFormat": "mp3",
+      "format": "aac"
+    },
+    {
+      "action": "add_logo",
+      "id": "rdp-ciudad-fm-98-9",
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/06/Ciudad-FM-de-Piribebuy.jpg"
+    },
+    {
+      "action": "correct_stream_format",
+      "id": "rdp-ciudad-fm-98-9",
+      "url": "https://radio.host.com.py/9920/;",
+      "previousFormat": "mp3",
+      "format": "aac"
+    },
+    {
+      "action": "add_logo",
+      "id": "rdp-digital",
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/06/Radio-Digital-FM-90-3.jpg"
+    },
+    {
+      "action": "correct_stream_format",
+      "id": "rdp-digital",
+      "url": "https://stream.radiosenpy.net:7042/;",
+      "previousFormat": "mp3",
+      "format": "aac"
+    },
+    {
+      "action": "add_logo",
+      "id": "rdp-edelira-fm",
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/06/Radio-Edelira-FM.jpg"
+    },
+    {
+      "action": "correct_stream_format",
+      "id": "rdp-edelira-fm",
+      "url": "https://radio.host.com.py:7015/;",
+      "previousFormat": "mp3",
+      "format": "aac"
+    },
+    {
+      "action": "add_logo",
+      "id": "rdp-horizonte-fm",
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/06/Horizonte-FM-106-3.jpg"
+    },
+    {
+      "action": "correct_stream_format",
+      "id": "rdp-horizonte-fm",
+      "url": "https://stream.radiosenpy.net:7018/;",
+      "previousFormat": "mp3",
+      "format": "aac"
+    },
+    {
+      "action": "add_logo",
+      "id": "rdp-horqueta-fm",
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/07/Horqueta-FM-88-5.jpg"
+    },
+    {
+      "action": "correct_stream_format",
+      "id": "rdp-horqueta-fm",
+      "url": "https://stream.radiosenpy.net:7054/;",
+      "previousFormat": "mp3",
+      "format": "aac"
+    },
+    {
+      "action": "add_logo",
+      "id": "rdp-caacupe-fm",
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/11/Radio-Caacupe-fm-87.9.jpg"
+    },
+    {
+      "action": "correct_stream_format",
+      "id": "rdp-caacupe-fm",
+      "url": "https://radio.host.com.py/8040/stream",
+      "previousFormat": "mp3",
+      "format": "aac"
+    },
+    {
+      "action": "add_logo",
+      "id": "rdp-caapucu-fm",
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/07/Radio-Caapucu-FM.jpg"
+    },
+    {
+      "action": "correct_stream_format",
+      "id": "rdp-caapucu-fm",
+      "url": "https://radio.host.com.py/9452/;",
+      "previousFormat": "mp3",
+      "format": "aac"
+    },
+    {
+      "action": "add_logo",
+      "id": "rdp-chore-fm",
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/07/Radio-Chore-FM-.jpg"
+    },
+    {
+      "action": "correct_stream_format",
+      "id": "rdp-chore-fm",
+      "url": "https://stream.radiosenpy.net/9374/;",
+      "previousFormat": "mp3",
+      "format": "aac"
+    },
+    {
+      "action": "add_logo",
+      "id": "rdp-fmdelsur",
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/11/Radio-FM-del-SUR-106.5.jpg"
+    }
+  ]
+}
