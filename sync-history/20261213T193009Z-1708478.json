@@ -1,0 +1,109 @@
+{
+  "baseCommit": "74b5231d6830767a161c86772f95b1630fafdf5d",
+  "createdAt": "2026-12-13T19:45:03.070060+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-elangel",
+      "name": "El Ángel",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/elangel",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/movelangel/movelangel.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/elangel"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-13",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-iturbe",
+      "name": "Radio Iturbe",
+      "station": {
+        "id": "rep-iturbe",
+        "name": "Radio Iturbe",
+        "city": "Iturbe",
+        "department": "Guairá",
+        "frequency": "102.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/iturbefm.jpg",
+        "website": "https://www.radiosenparaguay.com/iturbe",
+        "source": "https://www.radiosenparaguay.com/iturbe",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8022/;",
+            "source": "https://www.radiosenparaguay.com/iturbe",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-jardin",
+      "name": "Radio Jardin",
+      "station": {
+        "id": "rep-jardin",
+        "name": "Radio Jardin",
+        "city": "Concepción",
+        "department": "Concepción",
+        "frequency": "88.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/jardin.jpg",
+        "website": "https://www.radiosenparaguay.com/jardin",
+        "source": "https://www.radiosenparaguay.com/jardin",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8922/;",
+            "source": "https://www.radiosenparaguay.com/jardin",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-elangel",
+      "name": "El Ángel",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T19:45:02.046098+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-radio20",
+      "name": "Radio 20",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T19:45:02.046098+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}

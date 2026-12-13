@@ -3259,23 +3259,22 @@
           "url": "https://www.desdeparaguay.com/elangel",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movelangel/movelangel.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movelangel/movelangel.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/elangel"
         },
         {
           "url": "https://www.desdeparaguay.com/elangel",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movelangel/movelangel.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movelangel/movelangel.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/elangel"
         }
       ],
       "source": "https://www.desdeparaguay.com/elangel",
-      "verifiedAt": "2026-11-21",
+      "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-12T22:17:25.240363+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T19:45:02.046098+00:00"
       }
     },
     {
@@ -4913,9 +4912,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T18:45:34.978245+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T19:45:02.046098+00:00"
       }
     },
     {
@@ -6050,6 +6048,50 @@
         {
           "url": "https://stream.radiosenpy.net/4088/;",
           "source": "https://www.radiosenparaguay.com/escobarfm",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-iturbe",
+      "name": "Radio Iturbe",
+      "city": "Iturbe",
+      "department": "Guairá",
+      "frequency": "102.5",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/iturbefm.jpg",
+      "website": "https://www.radiosenparaguay.com/iturbe",
+      "source": "https://www.radiosenparaguay.com/iturbe",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8022/;",
+          "source": "https://www.radiosenparaguay.com/iturbe",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-jardin",
+      "name": "Radio Jardin",
+      "city": "Concepción",
+      "department": "Concepción",
+      "frequency": "88.1",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/jardin.jpg",
+      "website": "https://www.radiosenparaguay.com/jardin",
+      "source": "https://www.radiosenparaguay.com/jardin",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8922/;",
+          "source": "https://www.radiosenparaguay.com/jardin",
           "format": "aac"
         }
       ],
