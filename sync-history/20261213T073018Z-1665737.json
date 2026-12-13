@@ -1,0 +1,18 @@
+{
+  "baseCommit": "4cb2e50f4c7c1a1956347d53a0fd6653197eb551",
+  "createdAt": "2026-12-13T07:49:33.909797+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-centro",
+      "name": "Centro",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T07:49:32.958185+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}

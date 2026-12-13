@@ -3536,9 +3536,8 @@
       "source": "https://www.desdeparaguay.com/centro",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T01:18:45.330788+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T07:49:32.958185+00:00"
       }
     },
     {
