@@ -1,0 +1,61 @@
+{
+  "baseCommit": "ee5d00c4dd5b2d0e5a1882788a9426e323241681",
+  "createdAt": "2026-12-13T14:45:21.754922+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-sanroque",
+      "name": "Radio San Roque",
+      "station": {
+        "id": "rep-sanroque",
+        "name": "Radio San Roque",
+        "city": "Yasy Cañy",
+        "department": "Canindeyú",
+        "frequency": "92.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/sanroque.jpg",
+        "website": "https://www.radiosenparaguay.com/sanroque",
+        "source": "https://www.radiosenparaguay.com/sanroque",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8038/;",
+            "source": "https://www.radiosenparaguay.com/sanroque",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-cfa",
+      "name": "CFA",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T14:45:20.751240+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-centralfm",
+      "name": "Radio Central",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T14:45:20.751240+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
