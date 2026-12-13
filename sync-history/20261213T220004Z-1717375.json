@@ -1,0 +1,50 @@
+{
+  "baseCommit": "ef31a97a4580d86373a94a1f8f1a5c0da8478d0a",
+  "createdAt": "2026-12-13T22:14:42.303337+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-progreso",
+      "name": "Radio Progreso",
+      "station": {
+        "id": "rep-progreso",
+        "name": "Radio Progreso",
+        "city": "Carapeguá",
+        "department": "Paraguarí",
+        "frequency": "87.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/caraprogreso.jpg",
+        "website": "https://www.radiosenparaguay.com/progreso",
+        "source": "https://www.radiosenparaguay.com/progreso",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8536/;",
+            "source": "https://www.radiosenparaguay.com/progreso",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "rep-centralfm",
+      "name": "Radio Central",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T22:14:41.292814+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}

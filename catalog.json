@@ -5748,8 +5748,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T15:16:21.231300+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T22:14:41.292814+00:00"
       }
     },
     {
@@ -6201,6 +6202,28 @@
           "url": "https://radio.host.com.py:7156/;",
           "format": "aac",
           "source": "https://radiosdeparaguay.com.py/panambi-vera/"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-progreso",
+      "name": "Radio Progreso",
+      "city": "Carapeguá",
+      "department": "Paraguarí",
+      "frequency": "87.9",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/caraprogreso.jpg",
+      "website": "https://www.radiosenparaguay.com/progreso",
+      "source": "https://www.radiosenparaguay.com/progreso",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8536/;",
+          "source": "https://www.radiosenparaguay.com/progreso",
+          "format": "aac"
         }
       ],
       "verifiedAt": "2026-12-13"
