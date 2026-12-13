@@ -3724,9 +3724,8 @@
       ],
       "verifiedAt": "2026-11-20",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-12T15:16:31.696867+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T09:18:12.759676+00:00"
       }
     },
     {
@@ -4020,9 +4019,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-12T21:17:23.486117+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T09:18:12.759676+00:00"
       }
     },
     {
@@ -4899,7 +4897,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T09:18:12.759676+00:00"
+      }
     },
     {
       "id": "rep-radio20",
@@ -5048,9 +5051,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T01:48:46.762811+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T09:18:12.759676+00:00"
       }
     },
     {
@@ -5486,9 +5488,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T01:18:45.330788+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T09:18:12.759676+00:00"
       }
     },
     {
@@ -5633,9 +5634,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-13T03:18:58.088930+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T09:18:12.759676+00:00"
       }
     },
     {
