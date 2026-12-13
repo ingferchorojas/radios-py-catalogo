@@ -3872,8 +3872,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T09:49:34.834699+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T18:14:29.731162+00:00"
       }
     },
     {
@@ -5337,7 +5338,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-13T18:14:29.731162+00:00"
+      }
     },
     {
       "id": "rep-preferida",
@@ -5758,7 +5764,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-13",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T18:14:29.731162+00:00"
+      }
     },
     {
       "id": "rep-poder",
