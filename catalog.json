@@ -706,8 +706,9 @@
       "source": "https://www.desdeparaguay.com/amor",
       "verifiedAt": "2026-11-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T08:49:49.289352+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T00:18:45.165748+00:00"
       }
     },
     {
@@ -1163,8 +1164,9 @@
       "source": "https://www.desdeparaguay.com/fernando",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T08:22:19.828864+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T00:18:45.165748+00:00"
       }
     },
     {
@@ -1410,8 +1412,9 @@
       "source": "https://www.desdeparaguay.com/883",
       "verifiedAt": "2026-11-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T08:22:19.828864+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T00:18:45.165748+00:00"
       }
     },
     {
@@ -1515,8 +1518,9 @@
       "source": "https://www.desdeparaguay.com/tropicalia",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T08:22:19.828864+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T00:18:45.165748+00:00"
       }
     },
     {
@@ -3961,7 +3965,12 @@
           "source": "https://radiosdeparaguay.com.py/caapucu-fm/"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T00:18:45.165748+00:00"
+      }
     },
     {
       "name": "Radio Choré",
