@@ -1058,8 +1058,9 @@
       "source": "https://www.desdeparaguay.com/emisoras",
       "verifiedAt": "2026-10-07",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-10T10:16:58.537659+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T02:49:42.425693+00:00"
       }
     },
     {
@@ -1802,8 +1803,9 @@
       "source": "https://www.desdeparaguay.com/altopy",
       "verifiedAt": "2026-12-10",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-13T02:49:42.425693+00:00"
       }
     },
     {
@@ -4815,7 +4817,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T02:49:42.425693+00:00"
+      }
     },
     {
       "id": "rep-radiosur",
