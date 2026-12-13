@@ -1,0 +1,40 @@
+{
+  "baseCommit": "7124e834d93e214b340aaf3120a4d8c98d839d9e",
+  "createdAt": "2026-12-13T11:16:53.181472+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-emisoras",
+      "name": "Emisoras Paraguay",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T11:16:52.238881+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-primavera",
+      "name": "Radio Primavera",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T11:16:52.238881+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-classic",
+      "name": "Radio Classic",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T11:16:52.238881+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}

@@ -1058,9 +1058,8 @@
       "source": "https://www.desdeparaguay.com/emisoras",
       "verifiedAt": "2026-10-07",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T02:49:42.425693+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T11:16:52.238881+00:00"
       }
     },
     {
@@ -4670,9 +4669,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T00:48:11.723976+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T11:16:52.238881+00:00"
       }
     },
     {
@@ -4968,9 +4966,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-12T22:47:05.234949+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T11:16:52.238881+00:00"
       }
     },
     {
