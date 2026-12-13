@@ -371,19 +371,19 @@
           "url": "https://www.desdeparaguay.com/680",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://www.desde-paraguay.com/trans680/trans680/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/trans680/trans680/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/680"
         },
         {
           "url": "https://www.desdeparaguay.com/680",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/trans680/trans680/playlist.m3u8",
+          "endpoint": "https://www.desde-paraguay.com/trans680/trans680/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/680"
         }
       ],
       "source": "https://www.desdeparaguay.com/680",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-10T09:16:52.080652+00:00"
@@ -1684,23 +1684,22 @@
           "url": "https://www.desdeparaguay.com/serrania",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/serrania"
         },
         {
           "url": "https://www.desdeparaguay.com/serrania",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/serrania"
         }
       ],
       "source": "https://www.desdeparaguay.com/serrania",
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T04:19:40.857823+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T08:18:47.925395+00:00"
       }
     },
     {
@@ -1892,23 +1891,22 @@
           "url": "https://www.desdeparaguay.com/660",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/mov660/mov660.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/mov660/mov660.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/660"
         },
         {
           "url": "https://www.desdeparaguay.com/660",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/mov660/mov660.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/mov660/mov660.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/660"
         }
       ],
       "source": "https://www.desdeparaguay.com/660",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-13T02:18:10.931120+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T08:18:47.925395+00:00"
       }
     },
     {
@@ -2261,9 +2259,8 @@
       "source": "https://www.desdeparaguay.com/agr",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T07:20:13.815098+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T08:18:47.925395+00:00"
       }
     },
     {
@@ -2685,9 +2682,8 @@
       "source": "https://www.desdeparaguay.com/piribebuy",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T04:19:40.857823+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T08:18:47.925395+00:00"
       }
     },
     {
@@ -3857,9 +3853,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-13T03:18:58.088930+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T08:18:47.925395+00:00"
       }
     },
     {
@@ -5282,9 +5277,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-13T03:18:58.088930+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T08:18:47.925395+00:00"
       }
     },
     {
@@ -5735,6 +5729,28 @@
         {
           "url": "https://stream.radiosenpy.net/6876/;",
           "source": "https://www.radiosenparaguay.com/tavaygua",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-centralfm",
+      "name": "Radio Central",
+      "city": "Nueva Alborada",
+      "department": "Itapúa",
+      "frequency": "87.5",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/central.jpg",
+      "website": "https://www.radiosenparaguay.com/centralfm",
+      "source": "https://www.radiosenparaguay.com/centralfm",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8162/;",
+          "source": "https://www.radiosenparaguay.com/centralfm",
           "format": "aac"
         }
       ],
