@@ -5989,6 +5989,28 @@
         }
       ],
       "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-cerroverde",
+      "name": "Radio Cerro Verde",
+      "city": "Ybyrarobana",
+      "department": "Canindeyú",
+      "frequency": "89.9",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/cerroverde.jpg",
+      "website": "https://www.radiosenparaguay.com/cerroverde",
+      "source": "https://www.radiosenparaguay.com/cerroverde",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/6202/;",
+          "source": "https://www.radiosenparaguay.com/cerroverde",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
     }
   ]
 }

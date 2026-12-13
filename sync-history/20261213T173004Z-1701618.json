@@ -1,0 +1,38 @@
+{
+  "baseCommit": "822808f967623ab01836d9a8a913dbdedfacd175",
+  "createdAt": "2026-12-13T17:46:48.145801+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-cerroverde",
+      "name": "Radio Cerro Verde",
+      "station": {
+        "id": "rep-cerroverde",
+        "name": "Radio Cerro Verde",
+        "city": "Ybyrarobana",
+        "department": "Canindeyú",
+        "frequency": "89.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/cerroverde.jpg",
+        "website": "https://www.radiosenparaguay.com/cerroverde",
+        "source": "https://www.radiosenparaguay.com/cerroverde",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/6202/;",
+            "source": "https://www.radiosenparaguay.com/cerroverde",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    }
+  ]
+}
