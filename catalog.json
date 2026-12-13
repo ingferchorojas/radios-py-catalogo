@@ -3853,7 +3853,12 @@
           "source": "https://radiosdeparaguay.com.py/digital/"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-13T03:18:58.088930+00:00"
+      }
     },
     {
       "id": "rdp-edelira-fm",
@@ -5273,7 +5278,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-13T03:18:58.088930+00:00"
+      }
     },
     {
       "id": "rep-sanjuan",
@@ -5623,7 +5633,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-13T03:18:58.088930+00:00"
+      }
     },
     {
       "id": "rep-fmmundoradio",
