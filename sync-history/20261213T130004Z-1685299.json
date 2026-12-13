@@ -1,0 +1,40 @@
+{
+  "baseCommit": "b5ca45cae5862ad058dff44a116722aa20ade6c9",
+  "createdAt": "2026-12-13T13:15:15.038385+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-yacyreta",
+      "name": "Yacyreta",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T13:15:14.120444+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-yariguaa",
+      "name": "Yarigua'a",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T13:15:14.120444+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-caapucu-fm",
+      "name": "Radio Caapucú",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T13:15:14.120444+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}

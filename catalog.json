@@ -2572,9 +2572,8 @@
       "source": "https://www.desdeparaguay.com/yacyreta",
       "verifiedAt": "2026-11-05",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T05:22:40.161700+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T13:15:14.120444+00:00"
       }
     },
     {
@@ -3618,9 +3617,8 @@
       ],
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T05:22:40.161700+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T13:15:14.120444+00:00"
       }
     },
     {
@@ -3963,9 +3961,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T00:18:45.165748+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T13:15:14.120444+00:00"
       }
     },
     {
