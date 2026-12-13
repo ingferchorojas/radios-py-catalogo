@@ -5577,8 +5577,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T10:17:18.213014+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T22:45:40.344258+00:00"
       }
     },
     {
@@ -6028,7 +6029,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-13",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T22:45:40.344258+00:00"
+      }
     },
     {
       "id": "rep-cerroverde",
