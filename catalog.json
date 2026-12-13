@@ -3689,8 +3689,9 @@
       ],
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T00:48:11.723976+00:00"
       }
     },
     {
@@ -4657,7 +4658,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T00:48:11.723976+00:00"
+      }
     },
     {
       "id": "rep-tropicana",
@@ -5579,6 +5585,28 @@
           "url": "https://stream.radiosenpy.net/8236/;",
           "source": "https://www.radiosenparaguay.com/fmmundoradio",
           "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "id": "rdp-jasy-fm",
+      "name": "Radio Jasy",
+      "city": "Humaitá",
+      "department": "Ñeembucú",
+      "frequency": "101.3",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/06/Radio-Jasy-FM-101-3.jpg",
+      "website": "https://radiosdeparaguay.com.py/jasy-fm/",
+      "source": "https://radiosdeparaguay.com.py/jasy-fm/",
+      "streams": [
+        {
+          "url": "https://radio.host.com.py:7072/;",
+          "format": "aac",
+          "source": "https://radiosdeparaguay.com.py/jasy-fm/"
         }
       ],
       "verifiedAt": "2026-12-12"

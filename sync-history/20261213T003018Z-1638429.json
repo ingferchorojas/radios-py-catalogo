@@ -1,0 +1,62 @@
+{
+  "baseCommit": "a966b3bd625dc7a7f7bab753497b4643efab5a21",
+  "createdAt": "2026-12-13T00:48:12.734314+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rdp-jasy-fm",
+      "name": "Radio Jasy",
+      "station": {
+        "id": "rdp-jasy-fm",
+        "name": "Radio Jasy",
+        "city": "Humaitá",
+        "department": "Ñeembucú",
+        "frequency": "101.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/06/Radio-Jasy-FM-101-3.jpg",
+        "website": "https://radiosdeparaguay.com.py/jasy-fm/",
+        "source": "https://radiosdeparaguay.com.py/jasy-fm/",
+        "streams": [
+          {
+            "url": "https://radio.host.com.py:7072/;",
+            "format": "aac",
+            "source": "https://radiosdeparaguay.com.py/jasy-fm/"
+          }
+        ],
+        "verifiedAt": "2026-12-12"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1200",
+      "name": "Libre",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T00:48:11.723976+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-primavera",
+      "name": "Radio Primavera",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T00:48:11.723976+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
