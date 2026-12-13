@@ -3521,8 +3521,9 @@
       "source": "https://www.desdeparaguay.com/centro",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T07:49:32.958185+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T16:45:07.437918+00:00"
       }
     },
     {
@@ -5868,7 +5869,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-13",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T16:45:07.437918+00:00"
+      }
     },
     {
       "id": "rep-sanroque",
@@ -5931,6 +5937,28 @@
         {
           "url": "https://stream.radiosenpy.net/8550/;",
           "source": "https://www.radiosenparaguay.com/6deenero",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-activa10",
+      "name": "Radio Activa10",
+      "city": "Capiibary",
+      "department": "San Pedro",
+      "frequency": "87.9",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/activa10.jpg",
+      "website": "https://www.radiosenparaguay.com/activa10",
+      "source": "https://www.radiosenparaguay.com/activa10",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8262/;",
+          "source": "https://www.radiosenparaguay.com/activa10",
           "format": "aac"
         }
       ],

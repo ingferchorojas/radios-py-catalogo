@@ -1,0 +1,62 @@
+{
+  "baseCommit": "9d184f04d0488e5edb179dc53ca4376bab2fa011",
+  "createdAt": "2026-12-13T16:45:08.444185+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-activa10",
+      "name": "Radio Activa10",
+      "station": {
+        "id": "rep-activa10",
+        "name": "Radio Activa10",
+        "city": "Capiibary",
+        "department": "San Pedro",
+        "frequency": "87.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/activa10.jpg",
+        "website": "https://www.radiosenparaguay.com/activa10",
+        "source": "https://www.radiosenparaguay.com/activa10",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8262/;",
+            "source": "https://www.radiosenparaguay.com/activa10",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-centro",
+      "name": "Centro",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T16:45:07.437918+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanjose",
+      "name": "Radio San José",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T16:45:07.437918+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
