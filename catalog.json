@@ -2746,9 +2746,8 @@
       "source": "https://www.desdeparaguay.com/saltosdelguaira",
       "verifiedAt": "2026-11-30",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-12T09:18:59.318023+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T14:15:38.581149+00:00"
       }
     },
     {
@@ -4412,9 +4411,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T02:18:10.931120+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T14:15:38.581149+00:00"
       }
     },
     {
@@ -5793,6 +5791,72 @@
         {
           "url": "https://stream.radiosenpy.net/8568/;",
           "source": "https://www.radiosenparaguay.com/recordfm",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-sanalfredo",
+      "name": "Radio San Alfredo",
+      "city": "San Alfredo",
+      "department": "Concepción",
+      "frequency": "102.7",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/sanalfredofm.jpg",
+      "website": "https://www.radiosenparaguay.com/sanalfredo",
+      "source": "https://www.radiosenparaguay.com/sanalfredo",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8358/;",
+          "source": "https://www.radiosenparaguay.com/sanalfredo",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-sanfrancisco",
+      "name": "Radio San Francisco",
+      "city": "Tacuatí",
+      "department": "San Pedro",
+      "frequency": "107.1",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/sanfranciscofm.jpg",
+      "website": "https://www.radiosenparaguay.com/sanfrancisco",
+      "source": "https://www.radiosenparaguay.com/sanfrancisco",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8234/;",
+          "source": "https://www.radiosenparaguay.com/sanfrancisco",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-sanjose",
+      "name": "Radio San José",
+      "city": "San José de los Arroyos",
+      "department": "Caaguazú",
+      "frequency": "88.1",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/sjsanjosefm.jpg",
+      "website": "https://www.radiosenparaguay.com/sanjose",
+      "source": "https://www.radiosenparaguay.com/sanjose",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8362/;",
+          "source": "https://www.radiosenparaguay.com/sanjose",
           "format": "aac"
         }
       ],

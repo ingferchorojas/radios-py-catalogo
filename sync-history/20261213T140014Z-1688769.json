@@ -1,0 +1,122 @@
+{
+  "baseCommit": "f752047d6fbde3e24812813fa08b9c1955ff98ba",
+  "createdAt": "2026-12-13T14:15:39.575573+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-sanalfredo",
+      "name": "Radio San Alfredo",
+      "station": {
+        "id": "rep-sanalfredo",
+        "name": "Radio San Alfredo",
+        "city": "San Alfredo",
+        "department": "Concepción",
+        "frequency": "102.7",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/sanalfredofm.jpg",
+        "website": "https://www.radiosenparaguay.com/sanalfredo",
+        "source": "https://www.radiosenparaguay.com/sanalfredo",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8358/;",
+            "source": "https://www.radiosenparaguay.com/sanalfredo",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-sanfrancisco",
+      "name": "Radio San Francisco",
+      "station": {
+        "id": "rep-sanfrancisco",
+        "name": "Radio San Francisco",
+        "city": "Tacuatí",
+        "department": "San Pedro",
+        "frequency": "107.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/sanfranciscofm.jpg",
+        "website": "https://www.radiosenparaguay.com/sanfrancisco",
+        "source": "https://www.radiosenparaguay.com/sanfrancisco",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8234/;",
+            "source": "https://www.radiosenparaguay.com/sanfrancisco",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-sanjose",
+      "name": "Radio San José",
+      "station": {
+        "id": "rep-sanjose",
+        "name": "Radio San José",
+        "city": "San José de los Arroyos",
+        "department": "Caaguazú",
+        "frequency": "88.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/sjsanjosefm.jpg",
+        "website": "https://www.radiosenparaguay.com/sanjose",
+        "source": "https://www.radiosenparaguay.com/sanjose",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8362/;",
+            "source": "https://www.radiosenparaguay.com/sanjose",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-saltosdelguaira",
+      "name": "Multi",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T14:15:38.581149+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-onondivepa",
+      "name": "Radio Oñondivepa",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T14:15:38.581149+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
