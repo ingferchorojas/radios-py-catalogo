@@ -1751,23 +1751,22 @@
           "url": "https://www.desdeparaguay.com/caraguatay",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movcaraguatay/movcaraguatay.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movcaraguatay/movcaraguatay.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/caraguatay"
         },
         {
           "url": "https://www.desdeparaguay.com/caraguatay",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movcaraguatay/movcaraguatay.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movcaraguatay/movcaraguatay.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/caraguatay"
         }
       ],
       "source": "https://www.desdeparaguay.com/caraguatay",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T15:16:21.231300+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T15:45:48.183358+00:00"
       }
     },
     {
@@ -2556,19 +2555,19 @@
           "url": "https://www.desdeparaguay.com/yacyreta",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movyacyreta/movyacyreta.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movyacyreta/movyacyreta.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/yacyreta"
         },
         {
           "url": "https://www.desdeparaguay.com/yacyreta",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movyacyreta/movyacyreta.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movyacyreta/movyacyreta.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/yacyreta"
         }
       ],
       "source": "https://www.desdeparaguay.com/yacyreta",
-      "verifiedAt": "2026-11-05",
+      "verifiedAt": "2026-12-13",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-13T13:15:14.120444+00:00"
@@ -2731,19 +2730,19 @@
           "url": "https://www.desdeparaguay.com/saltosdelguaira",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movsaltosdelguaira/movsaltosdelguaira.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movsaltosdelguaira/movsaltosdelguaira.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/saltosdelguaira"
         },
         {
           "url": "https://www.desdeparaguay.com/saltosdelguaira",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movsaltosdelguaira/movsaltosdelguaira.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movsaltosdelguaira/movsaltosdelguaira.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/saltosdelguaira"
         }
       ],
       "source": "https://www.desdeparaguay.com/saltosdelguaira",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-13",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-13T14:15:38.581149+00:00"
@@ -3607,11 +3606,18 @@
           "url": "https://www.desdeparaguay.com/yariguaa",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://rds3.desdeparaguay.net/movyariguaa/movyariguaa.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/yariguaa"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/yariguaa",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movyariguaa/movyariguaa.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/yariguaa"
         }
       ],
-      "verifiedAt": "2026-10-29",
+      "verifiedAt": "2026-12-13",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-13T13:15:14.120444+00:00"
