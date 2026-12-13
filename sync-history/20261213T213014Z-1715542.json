@@ -1,0 +1,128 @@
+{
+  "baseCommit": "5bb3905c6fd08d6cc64294acba859a27110f7779",
+  "createdAt": "2026-12-13T21:44:43.814698+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-paisaje",
+      "name": "Radio Paisaje",
+      "station": {
+        "id": "rep-paisaje",
+        "name": "Radio Paisaje",
+        "city": "San José de los Arroyos",
+        "department": "Caaguazú",
+        "frequency": "104.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/paisaje.jpg",
+        "website": "https://www.radiosenparaguay.com/paisaje",
+        "source": "https://www.radiosenparaguay.com/paisaje",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8378/;",
+            "source": "https://www.radiosenparaguay.com/paisaje",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-panambi-vera",
+      "name": "Radio Panambi Vera",
+      "station": {
+        "id": "rdp-panambi-vera",
+        "name": "Radio Panambi Vera",
+        "city": "Villarrica",
+        "department": "Guairá",
+        "frequency": "1260",
+        "band": "AM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/11/Radio-Panambi-vera-de-Villarrica-.jpg",
+        "website": "https://radiosdeparaguay.com.py/panambi-vera/",
+        "source": "https://radiosdeparaguay.com.py/panambi-vera/",
+        "streams": [
+          {
+            "url": "https://radio.host.com.py:7156/;",
+            "format": "aac",
+            "source": "https://radiosdeparaguay.com.py/panambi-vera/"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "rep-original",
+      "name": "Radio Original",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T21:44:42.794618+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sonadorfm",
+      "name": "Radio Soñador",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T21:44:42.794618+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanalfredo",
+      "name": "Radio San Alfredo",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T21:44:42.794618+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-6deenero",
+      "name": "Radio 6 de Enero",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T21:44:42.794618+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-activa10",
+      "name": "Radio Activa10",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T21:44:42.794618+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}

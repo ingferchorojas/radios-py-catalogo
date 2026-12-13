@@ -5019,9 +5019,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-12T23:18:07.424646+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T21:44:42.794618+00:00"
       }
     },
     {
@@ -5485,8 +5484,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T09:18:12.759676+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T21:44:42.794618+00:00"
       }
     },
     {
@@ -5853,7 +5853,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-13",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T21:44:42.794618+00:00"
+      }
     },
     {
       "id": "rep-sanfrancisco",
@@ -5968,7 +5973,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-13",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T21:44:42.794618+00:00"
+      }
     },
     {
       "id": "rep-activa10",
@@ -5990,7 +6000,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-13",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T21:44:42.794618+00:00"
+      }
     },
     {
       "id": "rep-bado",
@@ -6142,6 +6157,50 @@
           "url": "https://stream.radiosenpy.net/9324/;",
           "source": "https://www.radiosenparaguay.com/lavozdelaverdad",
           "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-paisaje",
+      "name": "Radio Paisaje",
+      "city": "San José de los Arroyos",
+      "department": "Caaguazú",
+      "frequency": "104.9",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/paisaje.jpg",
+      "website": "https://www.radiosenparaguay.com/paisaje",
+      "source": "https://www.radiosenparaguay.com/paisaje",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8378/;",
+          "source": "https://www.radiosenparaguay.com/paisaje",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rdp-panambi-vera",
+      "name": "Radio Panambi Vera",
+      "city": "Villarrica",
+      "department": "Guairá",
+      "frequency": "1260",
+      "band": "AM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/11/Radio-Panambi-vera-de-Villarrica-.jpg",
+      "website": "https://radiosdeparaguay.com.py/panambi-vera/",
+      "source": "https://radiosdeparaguay.com.py/panambi-vera/",
+      "streams": [
+        {
+          "url": "https://radio.host.com.py:7156/;",
+          "format": "aac",
+          "source": "https://radiosdeparaguay.com.py/panambi-vera/"
         }
       ],
       "verifiedAt": "2026-12-13"
