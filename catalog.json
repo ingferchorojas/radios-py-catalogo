@@ -2604,8 +2604,9 @@
       "source": "https://www.desdeparaguay.com/arapy",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T08:49:49.289352+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T23:46:44.852882+00:00"
       }
     },
     {
@@ -2639,8 +2640,9 @@
       "source": "https://www.desdeparaguay.com/1069",
       "verifiedAt": "2026-11-19",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-30T21:43:24.281130+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T23:46:44.852882+00:00"
       }
     },
     {
@@ -3413,9 +3415,8 @@
       "source": "https://www.desdeparaguay.com/700",
       "verifiedAt": "2026-12-11",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T02:18:10.931120+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T23:46:44.852882+00:00"
       }
     },
     {
@@ -3684,8 +3685,9 @@
       ],
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T09:49:34.834699+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T23:46:44.852882+00:00"
       }
     },
     {
@@ -6236,7 +6238,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-13",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T23:46:44.852882+00:00"
+      }
     }
   ]
 }
