@@ -1,0 +1,99 @@
+{
+  "baseCommit": "ba8c059633a96365aa51ed220bb309f2aff8dd75",
+  "createdAt": "2026-12-13T01:18:46.277642+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-amor",
+      "name": "Amor",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T01:18:45.330788+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-farra",
+      "name": "Farra",
+      "availability": {
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-13T01:18:45.330788+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-fernando",
+      "name": "Fernando de la Mora",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T01:18:45.330788+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-883",
+      "name": "Ñemby",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T01:18:45.330788+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-tropicalia",
+      "name": "Tropicalia",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T01:18:45.330788+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-centro",
+      "name": "Centro",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T01:18:45.330788+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-esperanza",
+      "name": "Radio Esperanza",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T01:18:45.330788+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-sonadorfm",
+      "name": "Radio Soñador",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T01:18:45.330788+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
