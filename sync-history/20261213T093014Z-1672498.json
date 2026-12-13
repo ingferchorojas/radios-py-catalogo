@@ -1,0 +1,40 @@
+{
+  "baseCommit": "4dd136b4b84e8f2d6369834f7a8fcfe84d425042",
+  "createdAt": "2026-12-13T09:49:35.765535+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-caraguatay",
+      "name": "Caraguatay",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T09:49:34.834699+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1200",
+      "name": "Libre",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T09:49:34.834699+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-edelira-fm",
+      "name": "Radio Edelira",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T09:49:34.834699+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
