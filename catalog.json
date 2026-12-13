@@ -2590,19 +2590,19 @@
           "url": "https://www.desdeparaguay.com/arapy",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movarapy/movarapy.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movarapy/movarapy.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/arapy"
         },
         {
           "url": "https://www.desdeparaguay.com/arapy",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movarapy/movarapy.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movarapy/movarapy.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/arapy"
         }
       ],
       "source": "https://www.desdeparaguay.com/arapy",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-13",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-09T08:49:49.289352+00:00"
@@ -4911,7 +4911,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T18:45:34.978245+00:00"
+      }
     },
     {
       "id": "rep-ciudadanafm",
@@ -6018,6 +6023,28 @@
         {
           "url": "https://stream.radiosenpy.net/6202/;",
           "source": "https://www.radiosenparaguay.com/cerroverde",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-escobarfm",
+      "name": "Radio Escobar",
+      "city": "Escobar",
+      "department": "Paraguarí",
+      "frequency": "87.7",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/escobarfm.jpg",
+      "website": "https://www.radiosenparaguay.com/escobarfm",
+      "source": "https://www.radiosenparaguay.com/escobarfm",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/4088/;",
+          "source": "https://www.radiosenparaguay.com/escobarfm",
           "format": "aac"
         }
       ],

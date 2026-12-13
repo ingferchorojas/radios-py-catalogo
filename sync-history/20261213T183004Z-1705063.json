@@ -1,0 +1,68 @@
+{
+  "baseCommit": "5ab3d9fec65dd37e4193507ecea9da2732aa2dbe",
+  "createdAt": "2026-12-13T18:45:36.065097+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-arapy",
+      "name": "Arapy",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/arapy",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/movarapy/movarapy.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/arapy"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-13",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-escobarfm",
+      "name": "Radio Escobar",
+      "station": {
+        "id": "rep-escobarfm",
+        "name": "Radio Escobar",
+        "city": "Escobar",
+        "department": "Paraguarí",
+        "frequency": "87.7",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/escobarfm.jpg",
+        "website": "https://www.radiosenparaguay.com/escobarfm",
+        "source": "https://www.radiosenparaguay.com/escobarfm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/4088/;",
+            "source": "https://www.radiosenparaguay.com/escobarfm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "rep-radio20",
+      "name": "Radio 20",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T18:45:34.978245+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
