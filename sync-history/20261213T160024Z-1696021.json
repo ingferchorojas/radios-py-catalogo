@@ -1,0 +1,69 @@
+{
+  "baseCommit": "cf5a91e3b1fbde77f1b8ac5f7ed3f97da2f61e4a",
+  "createdAt": "2026-12-13T16:15:16.763138+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-yrybucua",
+      "name": "Radio Yrybucuá",
+      "station": {
+        "id": "rep-yrybucua",
+        "name": "Radio Yrybucuá",
+        "city": "Yrybucuá",
+        "department": "San Pedro",
+        "frequency": "87.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/yrybucuafm.jpg",
+        "website": "https://www.radiosenparaguay.com/yrybucua",
+        "source": "https://www.radiosenparaguay.com/yrybucua",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8056/;",
+            "source": "https://www.radiosenparaguay.com/yrybucua",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-6deenero",
+      "name": "Radio 6 de Enero",
+      "station": {
+        "id": "rep-6deenero",
+        "name": "Radio 6 de Enero",
+        "city": "Villa del Rosario",
+        "department": "San Pedro",
+        "frequency": "92.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/10713.jpg",
+        "website": "https://www.radiosenparaguay.com/6deenero",
+        "source": "https://www.radiosenparaguay.com/6deenero",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8550/;",
+            "source": "https://www.radiosenparaguay.com/6deenero",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    }
+  ]
+}

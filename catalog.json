@@ -5891,6 +5891,50 @@
         }
       ],
       "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-yrybucua",
+      "name": "Radio Yrybucuá",
+      "city": "Yrybucuá",
+      "department": "San Pedro",
+      "frequency": "87.9",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/yrybucuafm.jpg",
+      "website": "https://www.radiosenparaguay.com/yrybucua",
+      "source": "https://www.radiosenparaguay.com/yrybucua",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8056/;",
+          "source": "https://www.radiosenparaguay.com/yrybucua",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-6deenero",
+      "name": "Radio 6 de Enero",
+      "city": "Villa del Rosario",
+      "department": "San Pedro",
+      "frequency": "92.1",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/10713.jpg",
+      "website": "https://www.radiosenparaguay.com/6deenero",
+      "source": "https://www.radiosenparaguay.com/6deenero",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8550/;",
+          "source": "https://www.radiosenparaguay.com/6deenero",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
     }
   ]
 }
