@@ -1,0 +1,49 @@
+{
+  "baseCommit": "ef54e35c4f201b12dc92552df30ad94c1f3c571b",
+  "createdAt": "2026-12-13T13:45:20.692060+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-recordfm",
+      "name": "Radio Record",
+      "station": {
+        "id": "rep-recordfm",
+        "name": "Radio Record",
+        "city": "Carapeguá",
+        "department": "Paraguarí",
+        "frequency": "87.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/recordfm.jpg",
+        "website": "https://www.radiosenparaguay.com/recordfm",
+        "source": "https://www.radiosenparaguay.com/recordfm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8568/;",
+            "source": "https://www.radiosenparaguay.com/recordfm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-capital",
+      "name": "Capital",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T13:45:19.631740+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}

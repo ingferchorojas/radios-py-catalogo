@@ -2116,9 +2116,8 @@
       "source": "https://www.desdeparaguay.com/capital",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-12T19:17:26.420112+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T13:45:19.631740+00:00"
       }
     },
     {
@@ -5772,6 +5771,28 @@
         {
           "url": "https://stream.radiosenpy.net/9004/;",
           "source": "https://www.radiosenparaguay.com/poder",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-recordfm",
+      "name": "Radio Record",
+      "city": "Carapeguá",
+      "department": "Paraguarí",
+      "frequency": "87.5",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/recordfm.jpg",
+      "website": "https://www.radiosenparaguay.com/recordfm",
+      "source": "https://www.radiosenparaguay.com/recordfm",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8568/;",
+          "source": "https://www.radiosenparaguay.com/recordfm",
           "format": "aac"
         }
       ],
