@@ -4862,9 +4862,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T02:18:10.931120+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T12:16:40.212923+00:00"
       }
     },
     {
@@ -5733,6 +5732,50 @@
         {
           "url": "https://stream.radiosenpy.net/8162/;",
           "source": "https://www.radiosenparaguay.com/centralfm",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-pasoyobai",
+      "name": "Radio Paso Yobai",
+      "city": "Paso Yobai",
+      "department": "Guairá",
+      "frequency": "98.7",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/pasoyobaifm.jpg",
+      "website": "https://www.radiosenparaguay.com/pasoyobai",
+      "source": "https://www.radiosenparaguay.com/pasoyobai",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8018/;",
+          "source": "https://www.radiosenparaguay.com/pasoyobai",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-poder",
+      "name": "Radio Poder",
+      "city": "Itacurubí del Rosario",
+      "department": "San Pedro",
+      "frequency": "100.3",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/9004.jpg",
+      "website": "https://www.radiosenparaguay.com/poder",
+      "source": "https://www.radiosenparaguay.com/poder",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/9004/;",
+          "source": "https://www.radiosenparaguay.com/poder",
           "format": "aac"
         }
       ],

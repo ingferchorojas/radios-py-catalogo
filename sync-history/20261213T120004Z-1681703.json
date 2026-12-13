@@ -1,0 +1,80 @@
+{
+  "baseCommit": "2002804ad9f612ec9a25145b34a95a6b86dd8709",
+  "createdAt": "2026-12-13T12:16:41.422719+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-pasoyobai",
+      "name": "Radio Paso Yobai",
+      "station": {
+        "id": "rep-pasoyobai",
+        "name": "Radio Paso Yobai",
+        "city": "Paso Yobai",
+        "department": "Guairá",
+        "frequency": "98.7",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/pasoyobaifm.jpg",
+        "website": "https://www.radiosenparaguay.com/pasoyobai",
+        "source": "https://www.radiosenparaguay.com/pasoyobai",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8018/;",
+            "source": "https://www.radiosenparaguay.com/pasoyobai",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-poder",
+      "name": "Radio Poder",
+      "station": {
+        "id": "rep-poder",
+        "name": "Radio Poder",
+        "city": "Itacurubí del Rosario",
+        "department": "San Pedro",
+        "frequency": "100.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/9004.jpg",
+        "website": "https://www.radiosenparaguay.com/poder",
+        "source": "https://www.radiosenparaguay.com/poder",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/9004/;",
+            "source": "https://www.radiosenparaguay.com/poder",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "rep-santalucia",
+      "name": "Radio Santa Lucía",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T12:16:40.212923+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
