@@ -1,0 +1,61 @@
+{
+  "baseCommit": "7aa67f08a0d28725f65a761b3bc3176918138446",
+  "createdAt": "2026-12-13T17:15:49.123908+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-bado",
+      "name": "Radio Capitán Bado",
+      "station": {
+        "id": "rep-bado",
+        "name": "Radio Capitán Bado",
+        "city": "Capitán Bado",
+        "department": "Amambay",
+        "frequency": "103.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/6450.jpg",
+        "website": "https://www.radiosenparaguay.com/bado",
+        "source": "https://www.radiosenparaguay.com/bado",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/6450/;",
+            "source": "https://www.radiosenparaguay.com/bado",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "rep-nuevaitalia",
+      "name": "Radio Nueva Italia",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T17:15:48.026871+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-recordfm",
+      "name": "Radio Record",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T17:15:48.026871+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}

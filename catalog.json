@@ -5063,9 +5063,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-12T20:46:56.753663+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T17:15:48.026871+00:00"
       }
     },
     {
@@ -5803,7 +5802,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-13",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T17:15:48.026871+00:00"
+      }
     },
     {
       "id": "rep-sanalfredo",
@@ -5959,6 +5963,28 @@
         {
           "url": "https://stream.radiosenpy.net/8262/;",
           "source": "https://www.radiosenparaguay.com/activa10",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-bado",
+      "name": "Radio Capitán Bado",
+      "city": "Capitán Bado",
+      "department": "Amambay",
+      "frequency": "103.5",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/6450.jpg",
+      "website": "https://www.radiosenparaguay.com/bado",
+      "source": "https://www.radiosenparaguay.com/bado",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/6450/;",
+          "source": "https://www.radiosenparaguay.com/bado",
           "format": "aac"
         }
       ],
