@@ -1,0 +1,68 @@
+{
+  "baseCommit": "33e431bf5f68f01f129b4fa2e3bf8b3200b75585",
+  "createdAt": "2026-12-13T05:49:22.039578+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-universocde",
+      "name": "Universo",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/universocde",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/universocde"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-13",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-tavaygua",
+      "name": "Radio Tavaygua",
+      "station": {
+        "id": "rep-tavaygua",
+        "name": "Radio Tavaygua",
+        "city": "Yataity del Norte",
+        "department": "San Pedro",
+        "frequency": "99.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/tavayguafm.jpg",
+        "website": "https://www.radiosenparaguay.com/tavaygua",
+        "source": "https://www.radiosenparaguay.com/tavaygua",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/6876/;",
+            "source": "https://www.radiosenparaguay.com/tavaygua",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "rep-radioamanecer",
+      "name": "Radio Amanecer",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T05:49:21.016144+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
