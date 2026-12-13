@@ -3871,9 +3871,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T18:14:29.731162+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-13T20:15:05.718608+00:00"
       }
     },
     {
@@ -6092,6 +6091,50 @@
         {
           "url": "https://stream.radiosenpy.net/8922/;",
           "source": "https://www.radiosenparaguay.com/jardin",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rdp-kokue-poty",
+      "name": "Radio Kokue Poty",
+      "city": "María Auxiliadora",
+      "department": "Itapúa",
+      "frequency": "97.9",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/06/Radio-Kokue-poty.jpg",
+      "website": "https://radiosdeparaguay.com.py/kokue-poty/",
+      "source": "https://radiosdeparaguay.com.py/kokue-poty/",
+      "streams": [
+        {
+          "url": "https://radio.host.com.py:7089/;",
+          "format": "aac",
+          "source": "https://radiosdeparaguay.com.py/kokue-poty/"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-lavozdelaverdad",
+      "name": "Radio La Voz de la Verdad",
+      "city": "Santa Rosa del Aguaray",
+      "department": "San Pedro",
+      "frequency": "101.1",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/lavozdelaverda.jpg",
+      "website": "https://www.radiosenparaguay.com/lavozdelaverdad",
+      "source": "https://www.radiosenparaguay.com/lavozdelaverdad",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/9324/;",
+          "source": "https://www.radiosenparaguay.com/lavozdelaverdad",
           "format": "aac"
         }
       ],
