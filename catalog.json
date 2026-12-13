@@ -1805,8 +1805,9 @@
       "source": "https://www.desdeparaguay.com/altopy",
       "verifiedAt": "2026-12-10",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T04:49:34.843686+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-13T06:19:28.569130+00:00"
       }
     },
     {
@@ -5613,7 +5614,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T06:19:28.569130+00:00"
+      }
     },
     {
       "id": "rep-emisoralider",
