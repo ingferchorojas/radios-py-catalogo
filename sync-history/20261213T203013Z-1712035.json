@@ -1,0 +1,19 @@
+{
+  "baseCommit": "0a568dddb0efe14644b9977dd2c53c2c5b233e72",
+  "createdAt": "2026-12-13T20:45:48.898119+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-magica",
+      "name": "Radio Magica",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T20:45:47.797749+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
