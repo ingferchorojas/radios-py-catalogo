@@ -1903,8 +1903,9 @@
       "source": "https://www.desdeparaguay.com/660",
       "verifiedAt": "2026-11-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-08T21:14:42.584011+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-13T02:18:10.931120+00:00"
       }
     },
     {
@@ -3422,8 +3423,9 @@
       "source": "https://www.desdeparaguay.com/700",
       "verifiedAt": "2026-12-11",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T02:18:10.931120+00:00"
       }
     },
     {
@@ -4040,7 +4042,12 @@
           "source": "https://radiosdeparaguay.com.py/koejufm91-5/"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T02:18:10.931120+00:00"
+      }
     },
     {
       "id": "rdp-la-voz-de-la-cordillera",
@@ -4414,7 +4421,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T02:18:10.931120+00:00"
+      }
     },
     {
       "id": "rep-mundoradio",
@@ -4732,7 +4744,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T02:18:10.931120+00:00"
+      }
     },
     {
       "id": "rep-lamega",
@@ -4849,8 +4866,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-12T20:46:56.753663+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T02:18:10.931120+00:00"
       }
     },
     {
@@ -5150,7 +5168,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T02:18:10.931120+00:00"
+      }
     },
     {
       "id": "rep-fmdelsol",
