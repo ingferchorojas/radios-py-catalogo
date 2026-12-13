@@ -1768,8 +1768,9 @@
       "source": "https://www.desdeparaguay.com/caraguatay",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-12T13:15:51.473771+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-13T03:48:39.373326+00:00"
       }
     },
     {
@@ -5683,6 +5684,28 @@
         }
       ],
       "verifiedAt": "2026-12-12"
+    },
+    {
+      "id": "rep-radioamanecer",
+      "name": "Radio Amanecer",
+      "city": "General Elizardo Aquino",
+      "department": "San Pedro",
+      "frequency": "99.5",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/amanecer.jpg",
+      "website": "https://www.radiosenparaguay.com/radioamanecer",
+      "source": "https://www.radiosenparaguay.com/radioamanecer",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8226/;",
+          "source": "https://www.radiosenparaguay.com/radioamanecer",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
     }
   ]
 }
