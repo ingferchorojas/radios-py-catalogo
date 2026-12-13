@@ -1,0 +1,40 @@
+{
+  "baseCommit": "520d3e0d7a061cac024b9f29847f417213f57f82",
+  "createdAt": "2026-12-13T11:47:30.014812+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-magica",
+      "name": "Radio Magica",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T11:47:28.997530+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-katuete",
+      "name": "Radio Katueté",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T11:47:28.997530+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-dagostinofm",
+      "name": "Radio Dagostino",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T11:47:28.997530+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
