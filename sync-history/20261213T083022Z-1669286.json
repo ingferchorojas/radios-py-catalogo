@@ -1,0 +1,40 @@
+{
+  "baseCommit": "9d61d04cb9bc7a7a7604f36acf66e95dd9ff7344",
+  "createdAt": "2026-12-13T08:48:35.095396+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-evolucion",
+      "name": "Evolución",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T08:48:34.145831+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-radioactivafm",
+      "name": "Radio Activa",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T08:48:34.145831+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanjuan",
+      "name": "Radio San Juan",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T08:48:34.145831+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
