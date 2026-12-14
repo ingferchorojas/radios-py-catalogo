@@ -3677,9 +3677,8 @@
       ],
       "verifiedAt": "2026-12-07",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T06:20:31.600753+00:00"
       }
     },
     {
