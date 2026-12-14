@@ -126,8 +126,9 @@
       "source": "https://mediosdelestado.gov.py/radios/",
       "verifiedAt": "2026-10-27",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-10T09:16:52.080652+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:18:04.205357+00:00"
       }
     },
     {
@@ -153,8 +154,9 @@
       "source": "https://mediosdelestado.gov.py/radios/",
       "verifiedAt": "2026-10-27",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-10T08:19:01.707032+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:18:04.205357+00:00"
       }
     },
     {
@@ -1902,8 +1904,9 @@
       "source": "https://www.desdeparaguay.com/660",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T08:18:47.925395+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-14T02:18:04.205357+00:00"
       }
     },
     {
@@ -2852,8 +2855,9 @@
       "source": "https://www.desdeparaguay.com/unasur",
       "verifiedAt": "2026-11-20",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T10:46:49.933854+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:18:04.205357+00:00"
       }
     },
     {
@@ -4018,8 +4022,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T09:18:12.759676+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:18:04.205357+00:00"
       }
     },
     {
@@ -4044,8 +4049,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T10:17:18.213014+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-14T02:18:04.205357+00:00"
       }
     },
     {
@@ -4478,7 +4484,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:18:04.205357+00:00"
+      }
     },
     {
       "id": "rep-caazapapoty",
@@ -5189,8 +5200,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T08:48:34.145831+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:18:04.205357+00:00"
       }
     },
     {
@@ -5477,7 +5489,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:18:04.205357+00:00"
+      }
     },
     {
       "id": "rep-sonadorfm",
@@ -5647,8 +5664,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T09:18:12.759676+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-14T02:18:04.205357+00:00"
       }
     },
     {
@@ -5824,8 +5842,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T23:16:24.816017+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:18:04.205357+00:00"
       }
     },
     {
@@ -6288,6 +6307,28 @@
         "reason": "connection",
         "checkedAt": "2026-12-13T23:46:44.852882+00:00"
       }
+    },
+    {
+      "id": "rep-carayao",
+      "name": "Radio Carayaó",
+      "city": "Carayaó",
+      "department": "Caaguazú",
+      "frequency": "87.9",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/carayao.jpg",
+      "website": "https://www.radiosenparaguay.com/carayao",
+      "source": "https://www.radiosenparaguay.com/carayao",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8396/;",
+          "source": "https://www.radiosenparaguay.com/carayao",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-13"
     }
   ]
 }
