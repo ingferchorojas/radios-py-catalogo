@@ -1695,8 +1695,9 @@
       "source": "https://www.desdeparaguay.com/serrania",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T08:18:47.925395+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T00:18:51.257105+00:00"
       }
     },
     {
