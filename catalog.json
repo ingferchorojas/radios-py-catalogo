@@ -2757,9 +2757,8 @@
       "source": "https://www.desdeparaguay.com/saltosdelguaira",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-14T04:21:20.170306+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T07:50:12.927446+00:00"
       }
     },
     {
@@ -5934,9 +5933,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T21:44:42.794618+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T07:50:12.927446+00:00"
       }
     },
     {
@@ -5961,9 +5959,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T23:16:24.816017+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T07:50:12.927446+00:00"
       }
     },
     {
