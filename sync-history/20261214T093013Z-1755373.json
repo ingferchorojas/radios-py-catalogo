@@ -1,0 +1,182 @@
+{
+  "baseCommit": "e8f61f633a6aa16e930f0a6f62973d249e17e385",
+  "createdAt": "2026-12-14T09:45:51.713101+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-yukeri",
+      "name": "Radio Yukeri",
+      "station": {
+        "id": "rep-yukeri",
+        "name": "Radio Yukeri",
+        "city": "Horqueta",
+        "department": "Concepción",
+        "frequency": "91.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/yukerifm.jpg",
+        "website": "https://www.radiosenparaguay.com/yukeri",
+        "source": "https://www.radiosenparaguay.com/yukeri",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8128/;",
+            "source": "https://www.radiosenparaguay.com/yukeri",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-14"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-3defebrero",
+      "name": "Radio 3 de Febrero",
+      "station": {
+        "id": "rep-3defebrero",
+        "name": "Radio 3 de Febrero",
+        "city": "3 de Febrero",
+        "department": "Caaguazú",
+        "frequency": "88.7",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/3defebrero.jpg",
+        "website": "https://www.radiosenparaguay.com/3defebrero",
+        "source": "https://www.radiosenparaguay.com/3defebrero",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8296/;",
+            "source": "https://www.radiosenparaguay.com/3defebrero",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-14"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-delsol",
+      "name": "Del Sol",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-700",
+      "name": "Carlos A. López",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rdp-misiones-fm",
+      "name": "Radio Misiones",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-amistad",
+      "name": "Radio Amistad",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-classic",
+      "name": "Radio Classic",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-esperanza",
+      "name": "Radio Esperanza",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-kaagata",
+      "name": "Radio Kaagata",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-tavaygua",
+      "name": "Radio Tavaygua",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-panambi-vera",
+      "name": "Radio Panambi Vera",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-carayao",
+      "name": "Radio Carayaó",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}

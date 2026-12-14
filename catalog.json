@@ -2149,9 +2149,8 @@
       "source": "https://www.desdeparaguay.com/delsol",
       "verifiedAt": "2026-11-30",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-14T02:48:53.956269+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
       }
     },
     {
@@ -3420,8 +3419,9 @@
       "source": "https://www.desdeparaguay.com/700",
       "verifiedAt": "2026-12-11",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-14T08:18:26.844247+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
       }
     },
     {
@@ -4159,7 +4159,12 @@
           "source": "https://radiosdeparaguay.com.py/misiones-fm/"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
+      }
     },
     {
       "id": "rdp-nasaindy",
@@ -4850,9 +4855,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-14T02:48:53.956269+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
       }
     },
     {
@@ -5010,9 +5014,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T15:16:21.231300+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
       }
     },
     {
@@ -5362,9 +5365,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-14T03:19:42.247493+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
       }
     },
     {
@@ -5389,9 +5391,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-13T18:14:29.731162+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
       }
     },
     {
@@ -5772,9 +5773,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-14T01:48:23.341991+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
       }
     },
     {
@@ -6283,9 +6283,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-14T01:16:15.462319+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
       }
     },
     {
@@ -6335,7 +6334,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-13",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
+      }
     },
     {
       "id": "rep-estrella",
@@ -6376,6 +6380,50 @@
         {
           "url": "https://stream.radiosenpy.net/8248/;",
           "source": "https://www.radiosenparaguay.com/radioprogreso",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "id": "rep-yukeri",
+      "name": "Radio Yukeri",
+      "city": "Horqueta",
+      "department": "Concepción",
+      "frequency": "91.1",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/yukerifm.jpg",
+      "website": "https://www.radiosenparaguay.com/yukeri",
+      "source": "https://www.radiosenparaguay.com/yukeri",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8128/;",
+          "source": "https://www.radiosenparaguay.com/yukeri",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "id": "rep-3defebrero",
+      "name": "Radio 3 de Febrero",
+      "city": "3 de Febrero",
+      "department": "Caaguazú",
+      "frequency": "88.7",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/3defebrero.jpg",
+      "website": "https://www.radiosenparaguay.com/3defebrero",
+      "source": "https://www.radiosenparaguay.com/3defebrero",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8296/;",
+          "source": "https://www.radiosenparaguay.com/3defebrero",
           "format": "aac"
         }
       ],
