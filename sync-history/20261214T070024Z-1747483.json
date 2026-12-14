@@ -1,0 +1,122 @@
+{
+  "baseCommit": "10661cd4432a18f8b2fbe3db99506242e6de9e76",
+  "createdAt": "2026-12-14T07:19:16.580842+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-evolucion",
+      "name": "Evolución",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/evolucion",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/evolucion"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-14",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-radioprogreso",
+      "name": "Radio Progreso",
+      "station": {
+        "id": "rep-radioprogreso",
+        "name": "Radio Progreso",
+        "city": "Ybypytá",
+        "department": "Canindeyú",
+        "frequency": "89.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/radioprogreso.jpg",
+        "website": "https://www.radiosenparaguay.com/radioprogreso",
+        "source": "https://www.radiosenparaguay.com/radioprogreso",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8248/;",
+            "source": "https://www.radiosenparaguay.com/radioprogreso",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-14"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-660",
+      "name": "Regional",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T07:19:15.477483+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-capital",
+      "name": "Capital",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T07:19:15.477483+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-evolucion",
+      "name": "Evolución",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T07:19:15.477483+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-centro",
+      "name": "Centro",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T07:19:15.477483+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-digital",
+      "name": "Radio Digital",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T07:19:15.477483+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanjuan",
+      "name": "Radio San Juan",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T07:19:15.477483+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}

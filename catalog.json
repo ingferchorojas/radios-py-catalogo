@@ -1906,9 +1906,8 @@
       "source": "https://www.desdeparaguay.com/660",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-14T02:18:04.205357+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T07:19:15.477483+00:00"
       }
     },
     {
@@ -2120,9 +2119,8 @@
       "source": "https://www.desdeparaguay.com/capital",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-14T03:19:42.247493+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T07:19:15.477483+00:00"
       }
     },
     {
@@ -2391,23 +2389,22 @@
           "url": "https://www.desdeparaguay.com/evolucion",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/evolucion"
         },
         {
           "url": "https://www.desdeparaguay.com/evolucion",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/evolucion"
         }
       ],
       "source": "https://www.desdeparaguay.com/evolucion",
-      "verifiedAt": "2026-12-13",
+      "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-14T04:50:29.431952+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T07:19:15.477483+00:00"
       }
     },
     {
@@ -3543,9 +3540,8 @@
       "source": "https://www.desdeparaguay.com/centro",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T16:45:07.437918+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T07:19:15.477483+00:00"
       }
     },
     {
@@ -3869,9 +3865,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-14T03:49:36.822216+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T07:19:15.477483+00:00"
       }
     },
     {
@@ -5365,9 +5360,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-14T01:48:23.341991+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T07:19:15.477483+00:00"
       }
     },
     {
@@ -6396,6 +6390,28 @@
         {
           "url": "https://stream.radiosenpy.net/9246/;",
           "source": "https://www.radiosenparaguay.com/estrella",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "id": "rep-radioprogreso",
+      "name": "Radio Progreso",
+      "city": "Ybypytá",
+      "department": "Canindeyú",
+      "frequency": "89.5",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/radioprogreso.jpg",
+      "website": "https://www.radiosenparaguay.com/radioprogreso",
+      "source": "https://www.radiosenparaguay.com/radioprogreso",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8248/;",
+          "source": "https://www.radiosenparaguay.com/radioprogreso",
           "format": "aac"
         }
       ],
