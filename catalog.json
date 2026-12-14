@@ -1856,19 +1856,19 @@
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         },
         {
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         }
       ],
       "source": "https://www.desdeparaguay.com/universocde",
-      "verifiedAt": "2026-12-13",
+      "verifiedAt": "2026-12-14",
       "availability": {
         "status": "available",
         "checkedAt": "2026-11-03T08:15:27.537203+00:00"
@@ -2263,8 +2263,9 @@
       "source": "https://www.desdeparaguay.com/agr",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T08:18:47.925395+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-14T03:49:36.822216+00:00"
       }
     },
     {
@@ -3285,8 +3286,9 @@
       "source": "https://www.desdeparaguay.com/elangel",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T19:45:02.046098+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T03:49:36.822216+00:00"
       }
     },
     {
@@ -3861,8 +3863,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T08:18:47.925395+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-14T03:49:36.822216+00:00"
       }
     },
     {
@@ -5313,8 +5316,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T08:18:47.925395+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-14T03:49:36.822216+00:00"
       }
     },
     {
@@ -6345,6 +6349,28 @@
         }
       ],
       "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "rep-estrella",
+      "name": "Radio Estrella",
+      "city": "Yrybucuá",
+      "department": "San Pedro",
+      "frequency": "99.3",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/estrellafm.jpg",
+      "website": "https://www.radiosenparaguay.com/estrella",
+      "source": "https://www.radiosenparaguay.com/estrella",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/9246/;",
+          "source": "https://www.radiosenparaguay.com/estrella",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-14"
     }
   ]
 }
