@@ -3416,8 +3416,9 @@
       "source": "https://www.desdeparaguay.com/700",
       "verifiedAt": "2026-12-11",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T23:46:44.852882+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T01:48:23.341991+00:00"
       }
     },
     {
@@ -5310,8 +5311,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T08:48:34.145831+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T01:48:23.341991+00:00"
       }
     },
     {
@@ -5740,7 +5742,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-13",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T01:48:23.341991+00:00"
+      }
     },
     {
       "id": "rep-centralfm",
@@ -5949,7 +5956,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-13",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T01:48:23.341991+00:00"
+      }
     },
     {
       "id": "rep-yrybucua",
@@ -6123,7 +6135,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-13",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T01:48:23.341991+00:00"
+      }
     },
     {
       "id": "rep-jardin",
