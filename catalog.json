@@ -2544,8 +2544,9 @@
       "source": "https://www.desdeparaguay.com/multiradio",
       "verifiedAt": "2026-11-05",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T12:46:33.584647+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T04:21:20.170306+00:00"
       }
     },
     {
@@ -2686,8 +2687,9 @@
       "source": "https://www.desdeparaguay.com/piribebuy",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T08:18:47.925395+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T04:21:20.170306+00:00"
       }
     },
     {
@@ -2756,8 +2758,9 @@
       "source": "https://www.desdeparaguay.com/saltosdelguaira",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T14:15:38.581149+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-14T04:21:20.170306+00:00"
       }
     },
     {
@@ -4592,7 +4595,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T04:21:20.170306+00:00"
+      }
     },
     {
       "id": "rep-conquista",
@@ -5685,8 +5693,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-14T02:48:53.956269+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-14T04:21:20.170306+00:00"
       }
     },
     {
