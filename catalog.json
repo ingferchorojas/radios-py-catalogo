@@ -1767,8 +1767,9 @@
       "source": "https://www.desdeparaguay.com/caraguatay",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T15:45:48.183358+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:48:53.956269+00:00"
       }
     },
     {
@@ -2153,8 +2154,9 @@
       "source": "https://www.desdeparaguay.com/delsol",
       "verifiedAt": "2026-11-30",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-01T11:41:37.027867+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:48:53.956269+00:00"
       }
     },
     {
@@ -2188,8 +2190,9 @@
       "source": "https://www.desdeparaguay.com/fiesta",
       "verifiedAt": "2026-11-30",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-01T11:41:37.027867+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:48:53.956269+00:00"
       }
     },
     {
@@ -2223,8 +2226,9 @@
       "source": "https://www.desdeparaguay.com/radiomas",
       "verifiedAt": "2026-11-06",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-01T11:41:37.027867+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:48:53.956269+00:00"
       }
     },
     {
@@ -3385,8 +3389,9 @@
       "source": "https://www.desdeparaguay.com/1420",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-11T17:44:02.799056+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:48:53.956269+00:00"
       }
     },
     {
@@ -4438,8 +4443,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T14:15:38.581149+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:48:53.956269+00:00"
       }
     },
     {
@@ -4555,7 +4561,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:48:53.956269+00:00"
+      }
     },
     {
       "id": "rep-hits",
@@ -4699,8 +4710,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T11:16:52.238881+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:48:53.956269+00:00"
       }
     },
     {
@@ -4839,8 +4851,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T10:17:18.213014+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:48:53.956269+00:00"
       }
     },
     {
@@ -4917,8 +4930,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T11:47:28.997530+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:48:53.956269+00:00"
       }
     },
     {
@@ -5045,8 +5059,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T21:44:42.794618+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T02:48:53.956269+00:00"
       }
     },
     {
@@ -5664,9 +5679,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-14T02:18:04.205357+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T02:48:53.956269+00:00"
       }
     },
     {
