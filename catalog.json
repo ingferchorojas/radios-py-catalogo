@@ -3419,9 +3419,8 @@
       "source": "https://www.desdeparaguay.com/700",
       "verifiedAt": "2026-12-11",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-14T09:45:50.651089+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T10:15:12.907057+00:00"
       }
     },
     {
@@ -3490,9 +3489,8 @@
       "source": "https://www.desdeparaguay.com/4dmasnoticias",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-08T00:14:34.892709+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T10:15:12.907057+00:00"
       }
     },
     {
@@ -4907,9 +4905,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-14T04:50:29.431952+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T10:15:12.907057+00:00"
       }
     },
     {
@@ -5878,9 +5875,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T17:15:48.026871+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-14T10:15:12.907057+00:00"
       }
     },
     {
@@ -5905,8 +5901,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-14T07:50:12.927446+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T10:15:12.907057+00:00"
       }
     },
     {
@@ -6424,6 +6421,72 @@
         {
           "url": "https://stream.radiosenpy.net/8296/;",
           "source": "https://www.radiosenparaguay.com/3defebrero",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "id": "rdp-agro-yguazu-fm",
+      "name": "Radio Agro Yguazú",
+      "city": "Nueva Toledo",
+      "department": "Caaguazú",
+      "frequency": "107.1",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/11/Radio-Agro-Yguazu-FM-107-1.jpg",
+      "website": "https://radiosdeparaguay.com.py/agro-yguazu-fm/",
+      "source": "https://radiosdeparaguay.com.py/agro-yguazu-fm/",
+      "streams": [
+        {
+          "url": "https://radio.host.com.py:7061/;",
+          "format": "aac",
+          "source": "https://radiosdeparaguay.com.py/agro-yguazu-fm/"
+        }
+      ],
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "id": "rep-alboradafm",
+      "name": "Radio Alborada",
+      "city": "San Vicente Pancholo",
+      "department": "San Pedro",
+      "frequency": "96.1",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/alboradasv.jpg",
+      "website": "https://www.radiosenparaguay.com/alboradafm",
+      "source": "https://www.radiosenparaguay.com/alboradafm",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8020/;",
+          "source": "https://www.radiosenparaguay.com/alboradafm",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "id": "rep-arafm",
+      "name": "Radio Ara",
+      "city": "Coronel Oviedo",
+      "department": "Caaguazú",
+      "frequency": "96.9",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/arafm.jpg",
+      "website": "https://www.radiosenparaguay.com/arafm",
+      "source": "https://www.radiosenparaguay.com/arafm",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8352/;",
+          "source": "https://www.radiosenparaguay.com/arafm",
           "format": "aac"
         }
       ],

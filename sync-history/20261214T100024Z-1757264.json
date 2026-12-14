@@ -1,0 +1,156 @@
+{
+  "baseCommit": "9e18ffe15f757d7039b4fc529812f19b3217ab7d",
+  "createdAt": "2026-12-14T10:15:14.008046+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rdp-agro-yguazu-fm",
+      "name": "Radio Agro Yguazú",
+      "station": {
+        "id": "rdp-agro-yguazu-fm",
+        "name": "Radio Agro Yguazú",
+        "city": "Nueva Toledo",
+        "department": "Caaguazú",
+        "frequency": "107.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/11/Radio-Agro-Yguazu-FM-107-1.jpg",
+        "website": "https://radiosdeparaguay.com.py/agro-yguazu-fm/",
+        "source": "https://radiosdeparaguay.com.py/agro-yguazu-fm/",
+        "streams": [
+          {
+            "url": "https://radio.host.com.py:7061/;",
+            "format": "aac",
+            "source": "https://radiosdeparaguay.com.py/agro-yguazu-fm/"
+          }
+        ],
+        "verifiedAt": "2026-12-14"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-alboradafm",
+      "name": "Radio Alborada",
+      "station": {
+        "id": "rep-alboradafm",
+        "name": "Radio Alborada",
+        "city": "San Vicente Pancholo",
+        "department": "San Pedro",
+        "frequency": "96.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/alboradasv.jpg",
+        "website": "https://www.radiosenparaguay.com/alboradafm",
+        "source": "https://www.radiosenparaguay.com/alboradafm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8020/;",
+            "source": "https://www.radiosenparaguay.com/alboradafm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-14"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-arafm",
+      "name": "Radio Ara",
+      "station": {
+        "id": "rep-arafm",
+        "name": "Radio Ara",
+        "city": "Coronel Oviedo",
+        "department": "Caaguazú",
+        "frequency": "96.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/arafm.jpg",
+        "website": "https://www.radiosenparaguay.com/arafm",
+        "source": "https://www.radiosenparaguay.com/arafm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8352/;",
+            "source": "https://www.radiosenparaguay.com/arafm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-14"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-700",
+      "name": "Carlos A. López",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T10:15:12.907057+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-4dmasnoticias",
+      "name": "4Dmás Noticias",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T10:15:12.907057+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-santalucia",
+      "name": "Radio Santa Lucía",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T10:15:12.907057+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-recordfm",
+      "name": "Radio Record",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-14T10:15:12.907057+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanalfredo",
+      "name": "Radio San Alfredo",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-14T10:15:12.907057+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
