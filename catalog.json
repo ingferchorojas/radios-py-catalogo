@@ -1972,8 +1972,9 @@
       "source": "https://www.desdeparaguay.com/concepcion",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-15T00:16:13.099351+00:00"
       }
     },
     {
@@ -3312,8 +3313,9 @@
       "source": "https://www.desdeparaguay.com/lareddelsol",
       "verifiedAt": "2026-11-06",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-14T09:16:00.949933+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-15T00:16:13.099351+00:00"
       }
     },
     {
@@ -3453,8 +3455,9 @@
       "source": "https://www.desdeparaguay.com/portaldelchaco",
       "verifiedAt": "2026-12-05",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-14T08:18:26.844247+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-15T00:16:13.099351+00:00"
       }
     },
     {
@@ -3688,8 +3691,9 @@
       ],
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-14T08:47:04.060791+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-15T00:16:13.099351+00:00"
       }
     },
     {
@@ -4844,9 +4848,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-14T22:16:38.923917+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-15T00:16:13.099351+00:00"
       }
     },
     {
