@@ -1,0 +1,674 @@
+{
+  "baseCommit": "95e6a43ac3fef715e40e57a52a9943b679751539",
+  "createdAt": "2026-12-16T07:44:08.832219+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-radioamistad",
+      "name": "Radio Amistad",
+      "station": {
+        "id": "rep-radioamistad",
+        "name": "Radio Amistad",
+        "city": "San Vicente Pancholo",
+        "department": "San Pedro",
+        "frequency": "107.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/amistadsv.jpg",
+        "website": "https://www.radiosenparaguay.com/radioamistad",
+        "source": "https://www.radiosenparaguay.com/radioamistad",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8340/;",
+            "source": "https://www.radiosenparaguay.com/radioamistad",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-16"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1140",
+      "name": "Central",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 13,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-radiodisney",
+      "name": "Disney",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 27
+    },
+    {
+      "action": "availability",
+      "id": "dsd-farra",
+      "name": "Farra",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 27,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-nihongakko",
+      "name": "Nihon Gakko",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 42
+    },
+    {
+      "action": "availability",
+      "id": "dsd-serrania",
+      "name": "Serranía",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 11,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-caraguatay",
+      "name": "Caraguatay",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 10,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-altopy",
+      "name": "Alto Paraguay",
+      "availability": {
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 5,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-concepcion",
+      "name": "Concepción",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 42
+    },
+    {
+      "action": "availability",
+      "id": "dsd-agr",
+      "name": "AGR",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 44
+    },
+    {
+      "action": "availability",
+      "id": "dsd-curuguaty",
+      "name": "Curuguaty",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 45
+    },
+    {
+      "action": "availability",
+      "id": "dsd-evolucion",
+      "name": "Evolución",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 21
+    },
+    {
+      "action": "availability",
+      "id": "dsd-losangeles",
+      "name": "Los Angeles",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 45
+    },
+    {
+      "action": "availability",
+      "id": "dsd-piribebuy",
+      "name": "Piribebuy",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 9,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-saltosdelguaira",
+      "name": "Multi",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 32
+    },
+    {
+      "action": "availability",
+      "id": "dsd-unasur",
+      "name": "Unasur",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 17,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-lareddelsol",
+      "name": "La Red del Sol",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 36
+    },
+    {
+      "action": "availability",
+      "id": "dsd-700",
+      "name": "Carlos A. López",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 14,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-centro",
+      "name": "Centro",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 2
+    },
+    {
+      "action": "availability",
+      "id": "rdp-carapeguafm",
+      "name": "Radio Carapeguá",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 62
+    },
+    {
+      "action": "availability",
+      "id": "rdp-digital",
+      "name": "Radio Digital",
+      "availability": {
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 14,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rdp-edelira-fm",
+      "name": "Radio Edelira",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 47
+    },
+    {
+      "action": "availability",
+      "id": "rdp-horqueta-fm",
+      "name": "Radio Horqueta",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 35
+    },
+    {
+      "action": "availability",
+      "id": "rdp-caacupe-fm",
+      "name": "Radio Caacupé",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 61
+    },
+    {
+      "action": "availability",
+      "id": "rdp-nativa-fm",
+      "name": "Radio Nativa",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 44
+    },
+    {
+      "action": "availability",
+      "id": "rdp-vive-fm",
+      "name": "Radio Vive",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 43
+    },
+    {
+      "action": "availability",
+      "id": "rep-mundoradio",
+      "name": "Mundo Radio",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 24
+    },
+    {
+      "action": "availability",
+      "id": "rep-magicafm",
+      "name": "Radio Mágica",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 27
+    },
+    {
+      "action": "availability",
+      "id": "rep-caazapapoty",
+      "name": "Radio Caazapá Poty",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 48
+    },
+    {
+      "action": "availability",
+      "id": "rep-conquista",
+      "name": "Radio Conquista",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 11,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-amistad",
+      "name": "Radio Amistad",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 34,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-radiosur",
+      "name": "Radio Sur",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 38
+    },
+    {
+      "action": "availability",
+      "id": "rep-santalucia",
+      "name": "Radio Santa Lucía",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 14,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-radio20",
+      "name": "Radio 20",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 24,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-ciudadanafm",
+      "name": "Radio Ciudadana",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 41
+    },
+    {
+      "action": "availability",
+      "id": "rep-takuara",
+      "name": "Radio Takuara",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 2
+    },
+    {
+      "action": "availability",
+      "id": "rep-digital",
+      "name": "Radio Digital Comunicaciones",
+      "availability": {
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 14,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanjuan",
+      "name": "Radio San Juan",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 2
+    },
+    {
+      "action": "availability",
+      "id": "rep-esperanza",
+      "name": "Radio Esperanza",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 10,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-kaagata",
+      "name": "Radio Kaagata",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 63,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-radioamistadfm",
+      "name": "Radio Amistad",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 63,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-studiofm",
+      "name": "Radio Studio",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 45
+    },
+    {
+      "action": "availability",
+      "id": "rep-dagostinofm",
+      "name": "Radio Dagostino",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 45
+    },
+    {
+      "action": "availability",
+      "id": "rep-emisoralider",
+      "name": "Radio Emisora Lider",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 15,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-tavaygua",
+      "name": "Radio Tavaygua",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 47
+    },
+    {
+      "action": "availability",
+      "id": "rep-pasoyobai",
+      "name": "Radio Paso Yobai",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 42
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanroque",
+      "name": "Radio San Roque",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 2
+    },
+    {
+      "action": "availability",
+      "id": "rep-yrybucua",
+      "name": "Radio Yrybucuá",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 12
+    },
+    {
+      "action": "availability",
+      "id": "rep-bado",
+      "name": "Radio Capitán Bado",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 17,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-cerroverde",
+      "name": "Radio Cerro Verde",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 11
+    },
+    {
+      "action": "availability",
+      "id": "rep-escobarfm",
+      "name": "Radio Escobar",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 13
+    },
+    {
+      "action": "availability",
+      "id": "rep-jardin",
+      "name": "Radio Jardin",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 36
+    },
+    {
+      "action": "availability",
+      "id": "rep-estrella",
+      "name": "Radio Estrella",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 35
+    },
+    {
+      "action": "availability",
+      "id": "rep-radioprogreso",
+      "name": "Radio Progreso",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 19
+    },
+    {
+      "action": "availability",
+      "id": "rep-yukeri",
+      "name": "Radio Yukeri",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-alboradafm",
+      "name": "Radio Alborada",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 2
+    },
+    {
+      "action": "availability",
+      "id": "rep-cafetalfm",
+      "name": "Radio Cafetal",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+      },
+      "consecutiveFailures": 12,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
