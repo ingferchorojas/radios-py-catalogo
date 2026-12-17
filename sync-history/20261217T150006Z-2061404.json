@@ -1,0 +1,104 @@
+{
+  "baseCommit": "c75f90b36ef40d7e6dcf1f8775d4ef67b282cce2",
+  "createdAt": "2026-12-17T15:11:57.554457+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-portal",
+      "name": "Radio Portal del Norte",
+      "station": {
+        "id": "rep-portal",
+        "name": "Radio Portal del Norte",
+        "city": "Yataity del Norte",
+        "department": "San Pedro",
+        "frequency": "90.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/portaldelnorte.jpg",
+        "website": "https://www.radiosenparaguay.com/portal",
+        "source": "https://www.radiosenparaguay.com/portal",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8108/;",
+            "source": "https://www.radiosenparaguay.com/portal",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-17"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "montecarlo",
+      "name": "Radio Montecarlo",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T15:11:56.466413+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "universo",
+      "name": "Universo 970",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T15:11:56.466413+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "corazon",
+      "name": "Radio Corazón",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T15:11:56.466413+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "popular",
+      "name": "Radio Popular",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T15:11:56.466413+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-radioamistadfm",
+      "name": "Radio Amistad",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T15:11:56.466413+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-3defebrero",
+      "name": "Radio 3 de Febrero",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T15:11:56.466413+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
