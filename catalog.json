@@ -1089,8 +1089,9 @@
       "source": "https://www.desdeparaguay.com/exclusiva",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T18:44:21.019195+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T06:47:19.483710+00:00"
       }
     },
     {
@@ -1763,8 +1764,9 @@
       "source": "https://www.desdeparaguay.com/caraguatay",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T08:13:14.688062+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T06:47:19.483710+00:00"
       }
     },
     {
@@ -1798,8 +1800,9 @@
       "source": "https://www.desdeparaguay.com/altopy",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T18:44:21.019195+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T06:47:19.483710+00:00"
       }
     },
     {
@@ -2672,8 +2675,9 @@
       "source": "https://www.desdeparaguay.com/piribebuy",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T08:13:14.688062+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T06:47:19.483710+00:00"
       }
     },
     {
@@ -3655,9 +3659,8 @@
       ],
       "verifiedAt": "2026-12-07",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-17T00:45:13.514314+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-17T06:47:19.483710+00:00"
       }
     },
     {
@@ -4173,8 +4176,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T18:44:21.019195+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T06:47:19.483710+00:00"
       }
     },
     {
@@ -5408,8 +5412,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T18:44:21.019195+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T06:47:19.483710+00:00"
       }
     },
     {
@@ -5434,8 +5439,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T00:45:13.514314+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-17T06:47:19.483710+00:00"
       }
     },
     {
@@ -6664,7 +6670,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-16"
+      "verifiedAt": "2026-12-16",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T06:47:19.483710+00:00"
+      }
     }
   ]
 }
