@@ -1801,9 +1801,8 @@
       "source": "https://www.desdeparaguay.com/altopy",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-17T06:47:19.483710+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-17T14:13:29.191286+00:00"
       }
     },
     {
@@ -1854,19 +1853,19 @@
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         },
         {
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         }
       ],
       "source": "https://www.desdeparaguay.com/universocde",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-17T13:16:34.164693+00:00"
@@ -5528,8 +5527,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T18:44:21.019195+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T14:13:29.191286+00:00"
       }
     },
     {
@@ -6419,8 +6419,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T14:13:29.191286+00:00"
       }
     },
     {
@@ -6645,6 +6646,28 @@
         {
           "url": "https://stream.radiosenpy.net/8202/;",
           "source": "https://www.radiosenparaguay.com/itauguena",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-17"
+    },
+    {
+      "id": "rep-nandutideoro",
+      "name": "Radio Ñandutí de Oro",
+      "city": "Itauguá",
+      "department": "Central",
+      "frequency": "88.1",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/nandutideoro.jpg",
+      "website": "https://www.radiosenparaguay.com/nandutideoro",
+      "source": "https://www.radiosenparaguay.com/nandutideoro",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8230/;",
+          "source": "https://www.radiosenparaguay.com/nandutideoro",
           "format": "aac"
         }
       ],
