@@ -1,0 +1,183 @@
+{
+  "baseCommit": "dea8fca613727ab4ad2434b68823f2eb79d14394",
+  "createdAt": "2026-12-17T22:13:49.563041+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "nacional-san-pedro",
+      "name": "Radio Nacional San Pedro",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+      },
+      "consecutiveFailures": 5,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-vibras",
+      "name": "Vibras",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-evolucion",
+      "name": "Evolución",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+      },
+      "consecutiveFailures": 5,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-ciudad",
+      "name": "Ciudad",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+      },
+      "consecutiveFailures": 14,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1059",
+      "name": "Nacional San Pedro",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+      },
+      "consecutiveFailures": 5,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rdp-chore-fm",
+      "name": "Radio Choré",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 8
+    },
+    {
+      "action": "availability",
+      "id": "rdp-radio-arandu-105-3",
+      "name": "Radio Arandu",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+      },
+      "consecutiveFailures": 11,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-onondivepa",
+      "name": "Radio Oñondivepa",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-nuevaitalia",
+      "name": "Radio Nueva Italia",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 13
+    },
+    {
+      "action": "availability",
+      "id": "rep-positiva",
+      "name": "Radio Positiva",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+      },
+      "consecutiveFailures": 12,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-radioamistadfm",
+      "name": "Radio Amistad",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+      },
+      "consecutiveFailures": 8,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-progreso",
+      "name": "Radio Progreso",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+      },
+      "consecutiveFailures": 7,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-radioprogreso",
+      "name": "Radio Progreso",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 5
+    },
+    {
+      "action": "availability",
+      "id": "rep-yukeri",
+      "name": "Radio Yukeri",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+      },
+      "consecutiveFailures": 10,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-alboradafm",
+      "name": "Radio Alborada",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+      },
+      "consecutiveFailures": 5,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
