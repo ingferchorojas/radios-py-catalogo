@@ -1,0 +1,18 @@
+{
+  "baseCommit": "220cbdfb690673b6d5b4dc367324a08b288c84c4",
+  "createdAt": "2026-12-17T23:13:57.518279+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-radio20",
+      "name": "Radio 20",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T23:13:56.503666+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}

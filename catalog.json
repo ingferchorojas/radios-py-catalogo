@@ -4978,9 +4978,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-17T22:44:13.000493+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-17T23:13:56.503666+00:00"
       }
     },
     {
