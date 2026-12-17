@@ -1,0 +1,103 @@
+{
+  "baseCommit": "cb7b63fc940b59b414f4dfcf3d5b4f061922c459",
+  "createdAt": "2026-12-17T22:44:14.016909+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-concierto",
+      "name": "Concierto",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/concierto",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/concierto"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-17",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rdp-pastoreo-fm",
+      "name": "Radio Pastoreo",
+      "station": {
+        "id": "rdp-pastoreo-fm",
+        "name": "Radio Pastoreo",
+        "city": "Juan Manuel Frutos",
+        "department": "Caaguazú",
+        "frequency": "107.7",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/07/Radio-Pastoreo-FM-.jpg",
+        "website": "https://radiosdeparaguay.com.py/pastoreo-fm/",
+        "source": "https://radiosdeparaguay.com.py/pastoreo-fm/",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/9372/;",
+            "format": "aac",
+            "source": "https://radiosdeparaguay.com.py/pastoreo-fm/"
+          }
+        ],
+        "verifiedAt": "2026-12-17"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-evolucion",
+      "name": "Evolución",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T22:44:13.000493+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-ycuamandyyu",
+      "name": "Ycuamandyyú",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T22:44:13.000493+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-radio20",
+      "name": "Radio 20",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T22:44:13.000493+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanalfredo",
+      "name": "Radio San Alfredo",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T22:44:13.000493+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
