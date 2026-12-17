@@ -1,0 +1,73 @@
+{
+  "baseCommit": "7520d70c94a0b9ea621638a114a062b19a52c562",
+  "createdAt": "2026-12-17T01:15:33.895828+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-tajypoty",
+      "name": "Radio Tajy Poty",
+      "station": {
+        "id": "rep-tajypoty",
+        "name": "Radio Tajy Poty",
+        "city": "Tavaí",
+        "department": "Caazapá",
+        "frequency": "103.9",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/tajypotytvi.jpg",
+        "website": "https://www.radiosenparaguay.com/tajypoty",
+        "source": "https://www.radiosenparaguay.com/tajypoty",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8332/;",
+            "source": "https://www.radiosenparaguay.com/tajypoty",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-16"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1080",
+      "name": "Monumental",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T01:15:32.822223+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-4dmasnoticias",
+      "name": "4Dmás Noticias",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T01:15:32.822223+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-activa10",
+      "name": "Radio Activa10",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T01:15:32.822223+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}

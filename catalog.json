@@ -634,9 +634,8 @@
       "source": "https://www.desdeparaguay.com/1080",
       "verifiedAt": "2026-11-02",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-17T00:45:13.514314+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-17T01:15:32.822223+00:00"
       }
     },
     {
@@ -3480,8 +3479,9 @@
       "source": "https://www.desdeparaguay.com/4dmasnoticias",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T18:44:21.019195+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T01:15:32.822223+00:00"
       }
     },
     {
@@ -6086,8 +6086,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T18:44:21.019195+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-17T01:15:32.822223+00:00"
       }
     },
     {
@@ -6600,6 +6601,28 @@
         {
           "url": "https://stream.radiosenpy.net/8340/;",
           "source": "https://www.radiosenparaguay.com/radioamistad",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "id": "rep-tajypoty",
+      "name": "Radio Tajy Poty",
+      "city": "Tavaí",
+      "department": "Caazapá",
+      "frequency": "103.9",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/tajypotytvi.jpg",
+      "website": "https://www.radiosenparaguay.com/tajypoty",
+      "source": "https://www.radiosenparaguay.com/tajypoty",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8332/;",
+          "source": "https://www.radiosenparaguay.com/tajypoty",
           "format": "aac"
         }
       ],
