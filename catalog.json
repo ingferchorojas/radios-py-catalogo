@@ -1300,9 +1300,8 @@
       "source": "https://www.desdeparaguay.com/memories",
       "verifiedAt": "2026-11-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T14:42:18.505516+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T15:11:09.549623+00:00"
       }
     },
     {
@@ -6530,8 +6529,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T12:12:07.038956+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T15:11:09.549623+00:00"
       }
     },
     {
