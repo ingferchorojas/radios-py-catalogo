@@ -2597,8 +2597,9 @@
       "source": "https://www.desdeparaguay.com/arapy",
       "verifiedAt": "2026-12-17",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-14T22:16:38.923917+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T18:45:22.045171+00:00"
       }
     },
     {
@@ -2632,8 +2633,9 @@
       "source": "https://www.desdeparaguay.com/1069",
       "verifiedAt": "2026-12-17",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-14T22:16:38.923917+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T18:45:22.045171+00:00"
       }
     },
     {
@@ -2737,8 +2739,9 @@
       "source": "https://www.desdeparaguay.com/saltosdelguaira",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T07:44:18.080873+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T18:45:22.045171+00:00"
       }
     },
     {
@@ -5829,9 +5832,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T15:41:34.675557+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T18:45:22.045171+00:00"
       }
     },
     {
@@ -6460,8 +6462,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T07:44:18.080873+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T18:45:22.045171+00:00"
       }
     },
     {
@@ -6617,8 +6620,9 @@
       ],
       "verifiedAt": "2026-12-16",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T12:12:07.038956+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T18:45:22.045171+00:00"
       }
     },
     {
