@@ -1,0 +1,164 @@
+{
+  "baseCommit": "114e580978eb07a461bcf4b1998d2a928755e9ba",
+  "createdAt": "2026-12-18T11:15:25.531826+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-1420",
+      "name": "Guyrá Campana",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/1420",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/mov1420/mov1420.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/1420"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-18",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-4dmasnoticias",
+      "name": "4Dmás Noticias",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/4dmasnoticias",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/mov4dmasnoticias/mov4dmasnoticias.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/4dmasnoticias"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-18",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-yariguaa",
+      "name": "Yarigua'a",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/yariguaa",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/movyariguaa/movyariguaa.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/yariguaa"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-18",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-mdq",
+      "name": "MDQ",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/mdq",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/movmdq/movmdq.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/mdq"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-18",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-dinamica",
+      "name": "Radio Dinamica",
+      "station": {
+        "id": "rep-dinamica",
+        "name": "Radio Dinamica",
+        "city": "Pirayú",
+        "department": "Paraguarí",
+        "frequency": "93.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/dinamica.jpg",
+        "website": "https://www.radiosenparaguay.com/dinamica",
+        "source": "https://www.radiosenparaguay.com/dinamica",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8058/;",
+            "source": "https://www.radiosenparaguay.com/dinamica",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-18"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-dosdeoro",
+      "name": "Radio Dos de Oro",
+      "station": {
+        "id": "rep-dosdeoro",
+        "name": "Radio Dos de Oro",
+        "city": "Capiibary",
+        "department": "San Pedro",
+        "frequency": "92.1",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/7922.png",
+        "website": "https://www.radiosenparaguay.com/dosdeoro",
+        "source": "https://www.radiosenparaguay.com/dosdeoro",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/9386/;",
+            "source": "https://www.radiosenparaguay.com/dosdeoro",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-18"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "rep-radioamanecer",
+      "name": "Radio Amanecer",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T11:15:24.234204+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rdp-kokue-poty",
+      "name": "Radio Kokue Poty",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T11:15:24.234204+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
