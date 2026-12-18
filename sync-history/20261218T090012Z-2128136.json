@@ -1,0 +1,140 @@
+{
+  "baseCommit": "c5d7bd516a3844590dbceec4f71de0081cb69a94",
+  "createdAt": "2026-12-18T09:14:30.121317+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-1000",
+      "name": "Mil",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T09:14:29.020711+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-lacosta",
+      "name": "La Costa",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T09:14:29.020711+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-unasur",
+      "name": "Unasur",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T09:14:29.020711+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-koejufm91-5",
+      "name": "Radio Ko’eju",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T09:14:29.020711+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-radio-arandu-105-3",
+      "name": "Radio Arandu",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T09:14:29.020711+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-santafe",
+      "name": "Radio Santa Fe",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T09:14:29.020711+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-magica",
+      "name": "Radio Magica",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T09:14:29.020711+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-classic",
+      "name": "Radio Classic",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T09:14:29.020711+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-emisoralider",
+      "name": "Radio Emisora Lider",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T09:14:29.020711+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-recordfm",
+      "name": "Radio Record",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T09:14:29.020711+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-activa10",
+      "name": "Radio Activa10",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T09:14:29.020711+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-escobarfm",
+      "name": "Radio Escobar",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T09:14:29.020711+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
