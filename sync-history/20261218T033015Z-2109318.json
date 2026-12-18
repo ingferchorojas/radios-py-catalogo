@@ -1,0 +1,73 @@
+{
+  "baseCommit": "9dd0879e1e49097c720d15f677422a9039f55c97",
+  "createdAt": "2026-12-18T03:48:19.697770+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-estacioncordillera",
+      "name": "Estación Cordillera",
+      "station": {
+        "id": "rep-estacioncordillera",
+        "name": "Estación Cordillera",
+        "city": "Caacupé",
+        "department": "Cordillera",
+        "frequency": "87.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/estacioncordillera.jpg",
+        "website": "https://www.radiosenparaguay.com/estacioncordillera",
+        "source": "https://www.radiosenparaguay.com/estacioncordillera",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8160/;",
+            "source": "https://www.radiosenparaguay.com/estacioncordillera",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-18"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-anr",
+      "name": "ANR",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T03:48:18.748891+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-serrania",
+      "name": "Serranía",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T03:48:18.748891+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-itapora",
+      "name": "Ita Pora",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T03:48:18.748891+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
