@@ -1,0 +1,29 @@
+{
+  "baseCommit": "824b5374a87377c9cbe32bf2f593840e29308994",
+  "createdAt": "2026-12-18T10:44:02.112958+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-ciudad",
+      "name": "Ciudad",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T10:44:00.998535+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanjose",
+      "name": "Radio San José",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T10:44:00.998535+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
