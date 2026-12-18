@@ -1899,8 +1899,9 @@
       "source": "https://www.desdeparaguay.com/660",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T13:16:34.164693+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
       }
     },
     {
@@ -2566,8 +2567,9 @@
       "source": "https://www.desdeparaguay.com/yacyreta",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T13:15:14.120444+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
       }
     },
     {
@@ -2671,8 +2673,9 @@
       "source": "https://www.desdeparaguay.com/piribebuy",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T13:16:34.164693+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
       }
     },
     {
@@ -2741,8 +2744,9 @@
       "source": "https://www.desdeparaguay.com/saltosdelguaira",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T00:45:13.514314+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
       }
     },
     {
@@ -3621,8 +3625,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-13T13:15:14.120444+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
       }
     },
     {
@@ -4036,8 +4041,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T13:16:34.164693+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
       }
     },
     {
@@ -4743,8 +4749,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T13:16:34.164693+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
       }
     },
     {
@@ -4840,8 +4847,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T13:16:34.164693+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
       }
     },
     {
@@ -4888,8 +4896,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T13:16:34.164693+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
       }
     },
     {
@@ -6035,8 +6044,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T13:16:34.164693+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
       }
     },
     {
@@ -6220,8 +6230,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T13:16:34.164693+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
       }
     },
     {
@@ -6617,8 +6628,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T13:16:34.164693+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
       }
     },
     {
