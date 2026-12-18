@@ -207,8 +207,9 @@
       "source": "https://www.lanacion.com.py/medios/",
       "verifiedAt": "2026-10-27",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T06:17:27.840756+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T11:42:12.091593+00:00"
       }
     },
     {
@@ -234,8 +235,9 @@
       "source": "https://www.lanacion.com.py/medios/",
       "verifiedAt": "2026-10-27",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T15:11:56.466413+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T11:42:12.091593+00:00"
       }
     },
     {
@@ -287,8 +289,9 @@
       "source": "https://www.lanacion.com.py/medios/",
       "verifiedAt": "2026-10-27",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T15:11:56.466413+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T11:42:12.091593+00:00"
       }
     },
     {
@@ -371,19 +374,19 @@
           "url": "https://www.desdeparaguay.com/680",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://www.desde-paraguay.com/trans680/trans680/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/trans680/trans680/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/680"
         },
         {
           "url": "https://www.desdeparaguay.com/680",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/trans680/trans680/playlist.m3u8",
+          "endpoint": "https://www.desde-paraguay.com/trans680/trans680/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/680"
         }
       ],
       "source": "https://www.desdeparaguay.com/680",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-18",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-10T09:16:52.080652+00:00"
@@ -866,19 +869,19 @@
           "url": "https://www.desdeparaguay.com/cardinalromance",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/transabcfm/transabcfm/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/transabcfm/transabcfm/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/cardinalromance"
         },
         {
           "url": "https://www.desdeparaguay.com/cardinalromance",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/transabcfm/transabcfm/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/transabcfm/transabcfm/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/cardinalromance"
         }
       ],
       "source": "https://www.desdeparaguay.com/cardinalromance",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-18",
       "availability": {
         "status": "available",
         "checkedAt": "2026-10-30T10:15:20.438376+00:00"
@@ -1816,19 +1819,19 @@
           "url": "https://www.desdeparaguay.com/abc",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/trans730/trans730cde/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/trans730/trans730cde/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/abc"
         },
         {
           "url": "https://www.desdeparaguay.com/abc",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/trans730/trans730cde/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/trans730/trans730cde/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/abc"
         }
       ],
       "source": "https://www.desdeparaguay.com/abc",
-      "verifiedAt": "2026-12-17"
+      "verifiedAt": "2026-12-18"
     },
     {
       "id": "dsd-universocde",
@@ -4825,9 +4828,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T11:42:12.091593+00:00"
       }
     },
     {
@@ -5528,9 +5530,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T11:42:12.091593+00:00"
       }
     },
     {
@@ -5773,9 +5774,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T11:15:24.234204+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T11:42:12.091593+00:00"
       }
     },
     {
@@ -6297,9 +6297,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T02:18:15.238953+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T11:42:12.091593+00:00"
       }
     },
     {
