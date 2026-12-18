@@ -1,0 +1,107 @@
+{
+  "baseCommit": "0882902f95e686767a5d907f6d44908c78bfe079",
+  "createdAt": "2026-12-18T17:49:07.666208+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "add_station",
+      "id": "rep-digitalfm",
+      "name": "Radio Digital",
+      "station": {
+        "id": "rep-digitalfm",
+        "name": "Radio Digital",
+        "city": "Choré",
+        "department": "San Pedro",
+        "frequency": "96.3",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://radiosenpy.com/apk/imagenes/digitalchore.jpg",
+        "website": "https://www.radiosenparaguay.com/digitalfm",
+        "source": "https://www.radiosenparaguay.com/digitalfm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8010/;",
+            "source": "https://www.radiosenparaguay.com/digitalfm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-18"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1200",
+      "name": "Libre",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T17:49:06.594529+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rdp-caapucu-fm",
+      "name": "Radio Caapucú",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T17:49:06.594529+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-takuara",
+      "name": "Radio Takuara",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T17:49:06.594529+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-positiva",
+      "name": "Radio Positiva",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T17:49:06.594529+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanroque",
+      "name": "Radio San Roque",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T17:49:06.594529+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-cerroverde",
+      "name": "Radio Cerro Verde",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T17:49:06.594529+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}

@@ -3672,8 +3672,9 @@
       ],
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T08:45:56.300275+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T17:49:06.594529+00:00"
       }
     },
     {
@@ -3968,9 +3969,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T17:14:48.153202+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T17:49:06.594529+00:00"
       }
     },
     {
@@ -5105,8 +5105,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T07:17:43.036255+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T17:49:06.594529+00:00"
       }
     },
     {
@@ -5183,9 +5184,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T16:10:45.405390+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T17:49:06.594529+00:00"
       }
     },
     {
@@ -6009,9 +6009,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T17:49:06.594529+00:00"
       }
     },
     {
@@ -6140,8 +6139,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T13:16:34.164693+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T17:49:06.594529+00:00"
       }
     },
     {
@@ -6886,6 +6886,28 @@
         {
           "url": "https://stream.radiosenpy.net/8514/;",
           "source": "https://www.radiosenparaguay.com/ybypyta",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "rep-digitalfm",
+      "name": "Radio Digital",
+      "city": "Choré",
+      "department": "San Pedro",
+      "frequency": "96.3",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://radiosenpy.com/apk/imagenes/digitalchore.jpg",
+      "website": "https://www.radiosenparaguay.com/digitalfm",
+      "source": "https://www.radiosenparaguay.com/digitalfm",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8010/;",
+          "source": "https://www.radiosenparaguay.com/digitalfm",
           "format": "aac"
         }
       ],
