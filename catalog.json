@@ -1301,9 +1301,8 @@
       "source": "https://www.desdeparaguay.com/memories",
       "verifiedAt": "2026-11-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T06:45:24.999935+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:45:56.300275+00:00"
       }
     },
     {
@@ -2990,9 +2989,8 @@
       "source": "https://www.desdeparaguay.com/itapora",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T03:48:18.748891+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:45:56.300275+00:00"
       }
     },
     {
@@ -3260,19 +3258,19 @@
           "url": "https://www.desdeparaguay.com/elangel",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movelangel/movelangel.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movelangel/movelangel.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/elangel"
         },
         {
           "url": "https://www.desdeparaguay.com/elangel",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movelangel/movelangel.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movelangel/movelangel.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/elangel"
         }
       ],
       "source": "https://www.desdeparaguay.com/elangel",
-      "verifiedAt": "2026-12-13",
+      "verifiedAt": "2026-12-18",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-14T22:16:38.923917+00:00"
@@ -3379,9 +3377,8 @@
       "source": "https://www.desdeparaguay.com/1420",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T01:46:31.180662+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:45:56.300275+00:00"
       }
     },
     {
@@ -3684,9 +3681,8 @@
       ],
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T01:46:31.180662+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:45:56.300275+00:00"
       }
     },
     {
@@ -3743,14 +3739,14 @@
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         },
         {
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         }
       ],
@@ -4034,9 +4030,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:45:56.300275+00:00"
       }
     },
     {
@@ -4646,9 +4641,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T04:19:26.786492+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:45:56.300275+00:00"
       }
     },
     {
@@ -4744,9 +4738,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:45:56.300275+00:00"
       }
     },
     {
@@ -5255,9 +5248,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T02:18:15.238953+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:45:56.300275+00:00"
       }
     },
     {
@@ -5577,9 +5569,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T01:46:31.180662+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:45:56.300275+00:00"
       }
     },
     {
@@ -5849,9 +5840,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T04:49:04.625284+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:45:56.300275+00:00"
       }
     },
     {
@@ -6087,9 +6077,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T01:46:31.180662+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:45:56.300275+00:00"
       }
     },
     {
@@ -6538,9 +6527,8 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T04:49:04.625284+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:45:56.300275+00:00"
       }
     },
     {
@@ -6769,9 +6757,8 @@
       ],
       "verifiedAt": "2026-12-17",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T01:46:31.180662+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:45:56.300275+00:00"
       }
     },
     {
