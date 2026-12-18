@@ -1795,9 +1795,8 @@
       "source": "https://www.desdeparaguay.com/altopy",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T12:42:33.328495+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T19:42:24.989008+00:00"
       }
     },
     {
@@ -5189,8 +5188,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T17:49:06.594529+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T19:42:24.989008+00:00"
       }
     },
     {
@@ -6541,9 +6541,8 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T15:11:09.549623+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T19:42:24.989008+00:00"
       }
     },
     {
@@ -6594,8 +6593,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T09:46:53.793660+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T19:42:24.989008+00:00"
       }
     },
     {
