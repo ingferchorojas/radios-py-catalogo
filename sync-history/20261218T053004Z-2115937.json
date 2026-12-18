@@ -1,0 +1,18 @@
+{
+  "baseCommit": "3d8442e03937fb09fa1d6ab3e3c9fee22c5803ed",
+  "createdAt": "2026-12-18T05:47:10.346912+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rdp-kokue-poty",
+      "name": "Radio Kokue Poty",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T05:47:09.146546+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
