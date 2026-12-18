@@ -1,0 +1,79 @@
+{
+  "baseCommit": "161b995816374f7dfa01a00aaf3b0069886ac6ff",
+  "createdAt": "2026-12-18T16:41:14.998998+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-1059",
+      "name": "Nacional San Pedro",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/1059",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/transsanpedro/transsanpedro/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/1059"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-18",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-ybypyta",
+      "name": "Radio Ybypytã",
+      "station": {
+        "id": "rep-ybypyta",
+        "name": "Radio Ybypytã",
+        "city": "Ybypytá",
+        "department": "Canindeyú",
+        "frequency": "97.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/ybypytafm.jpg",
+        "website": "https://www.radiosenparaguay.com/ybypyta",
+        "source": "https://www.radiosenparaguay.com/ybypyta",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8514/;",
+            "source": "https://www.radiosenparaguay.com/ybypyta",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-18"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1059",
+      "name": "Nacional San Pedro",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T16:41:13.888120+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanjose",
+      "name": "Radio San José",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T16:41:13.888120+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
