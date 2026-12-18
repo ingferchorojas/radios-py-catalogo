@@ -1678,23 +1678,22 @@
           "url": "https://www.desdeparaguay.com/serrania",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/serrania"
         },
         {
           "url": "https://www.desdeparaguay.com/serrania",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/serrania"
         }
       ],
       "source": "https://www.desdeparaguay.com/serrania",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T03:48:18.748891+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:13:30.896477+00:00"
       }
     },
     {
@@ -2673,9 +2672,8 @@
       "source": "https://www.desdeparaguay.com/piribebuy",
       "verifiedAt": "2026-12-09",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:13:30.896477+00:00"
       }
     },
     {
@@ -3453,9 +3451,8 @@
       "source": "https://www.desdeparaguay.com/portaldelchaco",
       "verifiedAt": "2026-12-05",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T01:46:31.180662+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:13:30.896477+00:00"
       }
     },
     {
@@ -3746,14 +3743,14 @@
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         },
         {
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         }
       ],
@@ -3855,9 +3852,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-18T02:48:47.852680+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:13:30.896477+00:00"
       }
     },
     {
@@ -5180,9 +5176,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T01:46:31.180662+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:13:30.896477+00:00"
       }
     },
     {
@@ -5361,9 +5356,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-18T02:48:47.852680+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:13:30.896477+00:00"
       }
     },
     {
@@ -5680,9 +5674,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T01:46:31.180662+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:13:30.896477+00:00"
       }
     },
     {
@@ -5909,9 +5902,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T02:18:15.238953+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:13:30.896477+00:00"
       }
     },
     {
@@ -5989,9 +5981,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T02:18:15.238953+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:13:30.896477+00:00"
       }
     },
     {
@@ -6150,9 +6141,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T01:46:31.180662+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T08:13:30.896477+00:00"
       }
     },
     {
@@ -6824,6 +6814,28 @@
           "url": "https://radio.host.com.py/9944/;",
           "format": "aac",
           "source": "https://radiosdeparaguay.com.py/sanjosefm/"
+        }
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "rdp-santo-tomas-fm",
+      "name": "Radio Santo Tomás",
+      "city": "Paraguarí",
+      "department": "Paraguarí",
+      "frequency": "107.9",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/10/Radio-Santo-Tomas-FM-107.9-de-Paraguari.jpg",
+      "website": "https://radiosdeparaguay.com.py/santo-tomas-fm/",
+      "source": "https://radiosdeparaguay.com.py/santo-tomas-fm/",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net:7030/;",
+          "format": "aac",
+          "source": "https://radiosdeparaguay.com.py/santo-tomas-fm/"
         }
       ],
       "verifiedAt": "2026-12-18"
