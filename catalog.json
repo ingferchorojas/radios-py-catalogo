@@ -1761,8 +1761,9 @@
       "source": "https://www.desdeparaguay.com/caraguatay",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T13:16:34.164693+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T02:48:47.852680+00:00"
       }
     },
     {
@@ -2389,8 +2390,9 @@
       "source": "https://www.desdeparaguay.com/evolucion",
       "verifiedAt": "2026-12-16",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T22:44:13.000493+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T02:48:47.852680+00:00"
       }
     },
     {
@@ -3851,8 +3853,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T13:16:34.164693+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-18T02:48:47.852680+00:00"
       }
     },
     {
@@ -4937,8 +4940,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T13:16:34.164693+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-18T02:48:47.852680+00:00"
       }
     },
     {
@@ -5350,8 +5354,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T13:16:34.164693+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-18T02:48:47.852680+00:00"
       }
     },
     {
@@ -5720,8 +5725,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T13:16:34.164693+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-18T02:48:47.852680+00:00"
       }
     },
     {
@@ -6584,8 +6590,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T13:16:34.164693+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T02:48:47.852680+00:00"
       }
     },
     {
@@ -6634,7 +6641,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-16"
+      "verifiedAt": "2026-12-16",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T02:48:47.852680+00:00"
+      }
     },
     {
       "id": "rep-tajypoty",
