@@ -1,0 +1,78 @@
+{
+  "baseCommit": "70ceec224fba879348744154852159d99e7d0e50",
+  "createdAt": "2026-12-18T12:12:08.167987+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-medano",
+      "name": "Medano",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/medano",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/movmedano/movmedano.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/medano"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-18",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-interactivafm",
+      "name": "Radio Interactiva",
+      "station": {
+        "id": "rep-interactivafm",
+        "name": "Radio Interactiva",
+        "city": "25 de Diciembre",
+        "department": "San Pedro",
+        "frequency": "104.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/interactiva.jpg",
+        "website": "https://www.radiosenparaguay.com/interactivafm",
+        "source": "https://www.radiosenparaguay.com/interactivafm",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8268/;",
+            "source": "https://www.radiosenparaguay.com/interactivafm",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-18"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "rep-alboradafm",
+      "name": "Radio Alborada",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T12:12:07.038956+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-radioamistad",
+      "name": "Radio Amistad",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-18T12:12:07.038956+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}

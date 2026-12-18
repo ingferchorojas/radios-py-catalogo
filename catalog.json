@@ -2410,19 +2410,19 @@
           "url": "https://www.desdeparaguay.com/medano",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movmedano/movmedano.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movmedano/movmedano.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/medano"
         },
         {
           "url": "https://www.desdeparaguay.com/medano",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movmedano/movmedano.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movmedano/movmedano.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/medano"
         }
       ],
       "source": "https://www.desdeparaguay.com/medano",
-      "verifiedAt": "2026-12-13",
+      "verifiedAt": "2026-12-18",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-08T21:14:42.584011+00:00"
@@ -6532,9 +6532,8 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T12:12:07.038956+00:00"
       }
     },
     {
@@ -6611,9 +6610,8 @@
       ],
       "verifiedAt": "2026-12-16",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T02:48:47.852680+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T12:12:07.038956+00:00"
       }
     },
     {
@@ -6843,6 +6841,28 @@
         {
           "url": "https://stream.radiosenpy.net/9386/;",
           "source": "https://www.radiosenparaguay.com/dosdeoro",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "rep-interactivafm",
+      "name": "Radio Interactiva",
+      "city": "25 de Diciembre",
+      "department": "San Pedro",
+      "frequency": "104.5",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/interactiva.jpg",
+      "website": "https://www.radiosenparaguay.com/interactivafm",
+      "source": "https://www.radiosenparaguay.com/interactivafm",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8268/;",
+          "source": "https://www.radiosenparaguay.com/interactivafm",
           "format": "aac"
         }
       ],
