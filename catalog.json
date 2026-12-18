@@ -1852,14 +1852,14 @@
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         },
         {
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         }
       ],
@@ -2568,9 +2568,8 @@
       "source": "https://www.desdeparaguay.com/yacyreta",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T07:44:18.080873+00:00"
       }
     },
     {
@@ -2745,9 +2744,8 @@
       "source": "https://www.desdeparaguay.com/saltosdelguaira",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T07:44:18.080873+00:00"
       }
     },
     {
@@ -3613,22 +3611,21 @@
           "url": "https://www.desdeparaguay.com/yariguaa",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movyariguaa/movyariguaa.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movyariguaa/movyariguaa.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/yariguaa"
         },
         {
           "url": "https://www.desdeparaguay.com/yariguaa",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movyariguaa/movyariguaa.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movyariguaa/movyariguaa.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/yariguaa"
         }
       ],
-      "verifiedAt": "2026-12-13",
+      "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T03:19:24.457150+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T07:44:18.080873+00:00"
       }
     },
     {
@@ -6499,9 +6496,8 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T07:44:18.080873+00:00"
       }
     },
     {
@@ -6806,6 +6802,28 @@
           "url": "https://stream.radiosenpy.net/8160/;",
           "source": "https://www.radiosenparaguay.com/estacioncordillera",
           "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
+      "id": "rdp-sanjosefm",
+      "name": "Radio San José",
+      "city": "San José Obrero",
+      "department": "Cordillera",
+      "frequency": "101.1",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://radiosdeparaguay.com.py/wp-content/uploads/2021/07/Radio-San-Jose-101-1.jpg",
+      "website": "https://radiosdeparaguay.com.py/sanjosefm/",
+      "source": "https://radiosdeparaguay.com.py/sanjosefm/",
+      "streams": [
+        {
+          "url": "https://radio.host.com.py/9944/;",
+          "format": "aac",
+          "source": "https://radiosdeparaguay.com.py/sanjosefm/"
         }
       ],
       "verifiedAt": "2026-12-18"
