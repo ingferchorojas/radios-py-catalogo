@@ -1,0 +1,19 @@
+{
+  "baseCommit": "1f9d71e9682730909c3d64129de443b233e00b19",
+  "createdAt": "2026-12-18T15:41:35.666099+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-centralfm",
+      "name": "Radio Central",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T15:41:34.675557+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
