@@ -2896,9 +2896,8 @@
       "source": "https://www.desdeparaguay.com/pueblo",
       "verifiedAt": "2026-12-03",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-08T02:45:19.996051+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T22:44:49.790784+00:00"
       }
     },
     {
@@ -3537,8 +3536,9 @@
       "source": "https://www.desdeparaguay.com/centro",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T07:17:43.036255+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T22:44:49.790784+00:00"
       }
     },
     {
@@ -3734,8 +3734,9 @@
       ],
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T10:13:45.711612+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T22:44:49.790784+00:00"
       }
     },
     {
@@ -4955,9 +4956,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-18T22:14:37.924864+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-18T22:44:49.790784+00:00"
       }
     },
     {
@@ -4982,8 +4982,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T18:44:21.019195+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-18T22:44:49.790784+00:00"
       }
     },
     {
@@ -5135,8 +5136,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T19:12:33.037208+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T22:44:49.790784+00:00"
       }
     },
     {
@@ -5716,8 +5718,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T22:44:49.790784+00:00"
       }
     },
     {
@@ -6336,8 +6339,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T11:42:12.091593+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T22:44:49.790784+00:00"
       }
     },
     {
@@ -6599,8 +6603,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T09:46:53.793660+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T22:44:49.790784+00:00"
       }
     },
     {
@@ -6724,7 +6729,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-17"
+      "verifiedAt": "2026-12-17",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T22:44:49.790784+00:00"
+      }
     },
     {
       "id": "rep-portal",
@@ -6820,7 +6830,12 @@
           "source": "https://radiosdeparaguay.com.py/sanjosefm/"
         }
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-18T22:44:49.790784+00:00"
+      }
     },
     {
       "id": "rdp-santo-tomas-fm",
