@@ -1,0 +1,40 @@
+{
+  "baseCommit": "39c143eeff2aa8e591b202f1cfff142fc2a49ce4",
+  "createdAt": "2026-12-19T23:15:40.793197+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rdp-horizonte-fm",
+      "name": "Radio Horizonte",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-19T23:15:39.732713+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-celestialfm",
+      "name": "Radio Celestial",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-19T23:15:39.732713+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-preferida",
+      "name": "Radio Preferida",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-19T23:15:39.732713+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
