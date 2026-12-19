@@ -1812,8 +1812,9 @@
       "source": "https://www.desdeparaguay.com/altopy",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-19T13:52:16.418234+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-19T21:14:31.296886+00:00"
       }
     },
     {
@@ -2020,8 +2021,9 @@
       "source": "https://www.desdeparaguay.com/lacosta",
       "verifiedAt": "2026-12-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-19T06:20:34.824367+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-19T21:14:31.296886+00:00"
       }
     },
     {
@@ -2479,8 +2481,9 @@
       "source": "https://www.desdeparaguay.com/continental",
       "verifiedAt": "2026-12-02",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-05T09:13:48.536463+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-19T21:14:31.296886+00:00"
       }
     },
     {
@@ -2514,8 +2517,9 @@
       "source": "https://www.desdeparaguay.com/losangeles",
       "verifiedAt": "2026-11-19",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-19T18:13:59.787179+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-19T21:14:31.296886+00:00"
       }
     },
     {
@@ -6175,8 +6179,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-19T19:44:20.700110+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-19T21:14:31.296886+00:00"
       }
     },
     {
