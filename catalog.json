@@ -1921,9 +1921,8 @@
       "source": "https://www.desdeparaguay.com/660",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-19T03:49:58.594758+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-19T07:20:17.818750+00:00"
       }
     },
     {
@@ -2631,9 +2630,8 @@
       "source": "https://www.desdeparaguay.com/arapy",
       "verifiedAt": "2026-12-17",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T18:45:22.045171+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-19T07:20:17.818750+00:00"
       }
     },
     {
@@ -2667,9 +2665,8 @@
       "source": "https://www.desdeparaguay.com/1069",
       "verifiedAt": "2026-12-17",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T18:45:22.045171+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-19T07:20:17.818750+00:00"
       }
     },
     {
@@ -2989,9 +2986,8 @@
       "source": "https://www.desdeparaguay.com/sanguri",
       "verifiedAt": "2026-12-05",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-19T02:19:07.543138+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-19T07:20:17.818750+00:00"
       }
     },
     {
@@ -3898,8 +3894,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-19T05:50:58.460232+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-19T07:20:17.818750+00:00"
       }
     },
     {
@@ -3951,8 +3948,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-19T05:21:20.027746+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-19T07:20:17.818750+00:00"
       }
     },
     {
@@ -5409,8 +5407,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-19T05:21:20.027746+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-19T07:20:17.818750+00:00"
       }
     },
     {
