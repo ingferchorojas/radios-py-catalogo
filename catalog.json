@@ -3761,14 +3761,14 @@
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         },
         {
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         }
       ],
@@ -5041,9 +5041,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T16:10:45.405390+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-19T19:44:20.700110+00:00"
       }
     },
     {
@@ -6176,9 +6175,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-19T00:47:42.357774+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-19T19:44:20.700110+00:00"
       }
     },
     {
@@ -7057,6 +7055,28 @@
         "reason": "connection",
         "checkedAt": "2026-12-18T23:16:15.080553+00:00"
       }
+    },
+    {
+      "id": "rep-yvypoty",
+      "name": "Radio Yvy Poty",
+      "city": "Ybytymí",
+      "department": "Paraguarí",
+      "frequency": "89.7",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/yvypoty.jpg",
+      "website": "https://www.radiosenparaguay.com/yvypoty",
+      "source": "https://www.radiosenparaguay.com/yvypoty",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/6742/;",
+          "source": "https://www.radiosenparaguay.com/yvypoty",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-19"
     }
   ]
 }

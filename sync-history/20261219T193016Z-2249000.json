@@ -1,0 +1,78 @@
+{
+  "baseCommit": "76a67c08782618f8b07cbd09b3e9f58c3a5fde22",
+  "createdAt": "2026-12-19T19:44:21.998905+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-concierto",
+      "name": "Concierto",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/concierto",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/concierto"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-19",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-yvypoty",
+      "name": "Radio Yvy Poty",
+      "station": {
+        "id": "rep-yvypoty",
+        "name": "Radio Yvy Poty",
+        "city": "Ybytymí",
+        "department": "Paraguarí",
+        "frequency": "89.7",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/yvypoty.jpg",
+        "website": "https://www.radiosenparaguay.com/yvypoty",
+        "source": "https://www.radiosenparaguay.com/yvypoty",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/6742/;",
+            "source": "https://www.radiosenparaguay.com/yvypoty",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-19"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "rep-radio20",
+      "name": "Radio 20",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-19T19:44:20.700110+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-activa10",
+      "name": "Radio Activa10",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-19T19:44:20.700110+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
