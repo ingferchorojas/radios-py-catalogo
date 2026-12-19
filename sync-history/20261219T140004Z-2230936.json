@@ -1,0 +1,18 @@
+{
+  "baseCommit": "cb9ff1ea8dcdd519e25a8c155647231324bb6d37",
+  "createdAt": "2026-12-19T14:17:59.457495+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-3defebrero",
+      "name": "Radio 3 de Febrero",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-19T14:17:58.464135+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
