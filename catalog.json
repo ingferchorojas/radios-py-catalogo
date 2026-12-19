@@ -2948,8 +2948,9 @@
       "source": "https://www.desdeparaguay.com/metro",
       "verifiedAt": "2026-12-16",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-10-31T11:42:25.893711+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-19T03:20:56.608589+00:00"
       }
     },
     {
@@ -4103,8 +4104,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T09:14:29.020711+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-19T03:20:56.608589+00:00"
       }
     },
     {
@@ -4804,8 +4806,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T08:45:56.300275+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-19T03:20:56.608589+00:00"
       }
     },
     {
@@ -6718,8 +6721,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T23:16:15.080553+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-19T03:20:56.608589+00:00"
       }
     },
     {
@@ -7033,7 +7037,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-18"
+      "verifiedAt": "2026-12-18",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-19T03:20:56.608589+00:00"
+      }
     },
     {
       "id": "rep-ybypyta",
