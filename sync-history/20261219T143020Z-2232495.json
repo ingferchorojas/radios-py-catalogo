@@ -1,0 +1,78 @@
+{
+  "baseCommit": "da43859bdc39ac84baa9629b4235dbc17a6e962b",
+  "createdAt": "2026-12-19T14:49:39.003651+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-curuguaty",
+      "name": "Curuguaty",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/curuguaty",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/movcuruguaty/movcuruguaty.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/curuguaty"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-19",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-concierto",
+      "name": "Concierto",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/concierto",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/concierto"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-19",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1330",
+      "name": "Chaco Boreal",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-19T14:49:37.936450+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-norte-comunicaciones",
+      "name": "Radio Norte Comunicaciones",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-19T14:49:37.936450+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-tropicana",
+      "name": "Radio Tropicana",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-19T14:49:37.936450+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
