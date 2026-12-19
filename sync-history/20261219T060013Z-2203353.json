@@ -1,0 +1,58 @@
+{
+  "baseCommit": "eb471967d4ef15a927747fb89891b6b87b289299",
+  "createdAt": "2026-12-19T06:20:35.921129+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-concierto",
+      "name": "Concierto",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/concierto",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/concierto"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-19",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-lacosta",
+      "name": "La Costa",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-19T06:20:34.824367+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-perlafm",
+      "name": "Radio Perla",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-19T06:20:34.824367+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-universofm",
+      "name": "Radio Universo",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-19T06:20:34.824367+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
