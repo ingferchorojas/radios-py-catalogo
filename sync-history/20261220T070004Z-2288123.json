@@ -1,0 +1,18 @@
+{
+  "baseCommit": "48a41d2ec0701d23f1d5f6309a27d7ca1736c037",
+  "createdAt": "2026-12-20T07:15:43.212830+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-660",
+      "name": "Regional",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T07:15:42.161564+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
