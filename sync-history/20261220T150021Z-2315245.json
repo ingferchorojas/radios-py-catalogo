@@ -1,0 +1,351 @@
+{
+  "baseCommit": "3d932523899c219ce01d4a2911c981435e73043f",
+  "createdAt": "2026-12-20T15:13:20.200348+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "itapua",
+      "name": "Itapúa FM",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 10
+    },
+    {
+      "action": "availability",
+      "id": "dsd-serrania",
+      "name": "Serranía",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 11
+    },
+    {
+      "action": "availability",
+      "id": "dsd-concepcion",
+      "name": "Concepción",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 6
+    },
+    {
+      "action": "availability",
+      "id": "dsd-kaaguazu",
+      "name": "Kaaguazú",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 6
+    },
+    {
+      "action": "availability",
+      "id": "dsd-700",
+      "name": "Carlos A. López",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-portaldelchaco",
+      "name": "Portal del Chaco",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 11
+    },
+    {
+      "action": "availability",
+      "id": "dsd-mdq",
+      "name": "MDQ",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 2
+    },
+    {
+      "action": "availability",
+      "id": "rdp-horqueta-fm",
+      "name": "Radio Horqueta",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 10
+    },
+    {
+      "action": "availability",
+      "id": "rdp-caapucu-fm",
+      "name": "Radio Caapucú",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 2
+    },
+    {
+      "action": "availability",
+      "id": "rdp-fmdelsur",
+      "name": "Radio FM del Sur",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 10
+    },
+    {
+      "action": "availability",
+      "id": "rdp-koejufm91-5",
+      "name": "Radio Ko’eju",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 7
+    },
+    {
+      "action": "availability",
+      "id": "rep-caazapapoty",
+      "name": "Radio Caazapá Poty",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 5,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-katuete",
+      "name": "Radio Katueté",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 6
+    },
+    {
+      "action": "availability",
+      "id": "rep-classic",
+      "name": "Radio Classic",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 9
+    },
+    {
+      "action": "availability",
+      "id": "rep-kaagata",
+      "name": "Radio Kaagata",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 11
+    },
+    {
+      "action": "availability",
+      "id": "rep-preferida",
+      "name": "Radio Preferida",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 10
+    },
+    {
+      "action": "availability",
+      "id": "rep-tavaygua",
+      "name": "Radio Tavaygua",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 11,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-centralfm",
+      "name": "Radio Central",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 2
+    },
+    {
+      "action": "availability",
+      "id": "rep-recordfm",
+      "name": "Radio Record",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 9
+    },
+    {
+      "action": "availability",
+      "id": "rep-yrybucua",
+      "name": "Radio Yrybucuá",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 11
+    },
+    {
+      "action": "availability",
+      "id": "rep-cerroverde",
+      "name": "Radio Cerro Verde",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 8
+    },
+    {
+      "action": "availability",
+      "id": "rep-escobarfm",
+      "name": "Radio Escobar",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 8
+    },
+    {
+      "action": "availability",
+      "id": "rep-iturbe",
+      "name": "Radio Iturbe",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 8
+    },
+    {
+      "action": "availability",
+      "id": "rep-jardin",
+      "name": "Radio Jardin",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 9
+    },
+    {
+      "action": "availability",
+      "id": "rdp-kokue-poty",
+      "name": "Radio Kokue Poty",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 11
+    },
+    {
+      "action": "availability",
+      "id": "rep-paisaje",
+      "name": "Radio Paisaje",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 8
+    },
+    {
+      "action": "availability",
+      "id": "rep-estrella",
+      "name": "Radio Estrella",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 2
+    },
+    {
+      "action": "availability",
+      "id": "rep-3defebrero",
+      "name": "Radio 3 de Febrero",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 4,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rdp-agro-yguazu-fm",
+      "name": "Radio Agro Yguazú",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 9
+    },
+    {
+      "action": "availability",
+      "id": "rep-cafetalfm",
+      "name": "Radio Cafetal",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 3
+    },
+    {
+      "action": "availability",
+      "id": "rep-yvypoty",
+      "name": "Radio Yvy Poty",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 9
+    }
+  ]
+}
