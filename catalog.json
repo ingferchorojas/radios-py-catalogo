@@ -2476,8 +2476,9 @@
       "source": "https://www.desdeparaguay.com/continental",
       "verifiedAt": "2026-12-02",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T03:15:54.241209+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-20T21:12:29.404240+00:00"
       }
     },
     {
@@ -5348,9 +5349,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-19T02:19:07.543138+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-20T21:12:29.404240+00:00"
       }
     },
     {
