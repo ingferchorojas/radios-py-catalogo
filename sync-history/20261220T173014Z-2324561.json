@@ -1,0 +1,41 @@
+{
+  "baseCommit": "52c6d07ecba364a55cb87d6381d268bb9bfb28fc",
+  "createdAt": "2026-12-20T17:42:56.492889+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-esperanza",
+      "name": "Radio Esperanza",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T17:42:55.446921+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-kaagata",
+      "name": "Radio Kaagata",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-20T17:42:55.446921+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-tavaygua",
+      "name": "Radio Tavaygua",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T17:42:55.446921+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
