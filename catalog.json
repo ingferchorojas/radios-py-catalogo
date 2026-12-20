@@ -1103,8 +1103,9 @@
       "source": "https://www.desdeparaguay.com/exclusiva",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T03:15:54.241209+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-20T04:45:20.584852+00:00"
       }
     },
     {

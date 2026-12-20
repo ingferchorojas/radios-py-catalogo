@@ -1,0 +1,19 @@
+{
+  "baseCommit": "f3cc972a84358bbf7e55a59c940e87ed1b48f9c0",
+  "createdAt": "2026-12-20T04:45:21.784465+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-exclusiva",
+      "name": "Exclusiva",
+      "availability": {
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-20T04:45:20.584852+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
