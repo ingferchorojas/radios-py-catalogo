@@ -1,0 +1,19 @@
+{
+  "baseCommit": "fe4784e64a217c90abacea8091059be5bb65a4ac",
+  "createdAt": "2026-12-20T18:14:38.568578+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-classic",
+      "name": "Radio Classic",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-20T18:14:37.468251+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
