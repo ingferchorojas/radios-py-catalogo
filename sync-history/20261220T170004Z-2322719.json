@@ -1,0 +1,19 @@
+{
+  "baseCommit": "1e994c606097cbc9e78f5db192de191e06e454d2",
+  "createdAt": "2026-12-20T17:12:46.057423+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-cerroverde",
+      "name": "Radio Cerro Verde",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-20T17:12:45.102509+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
