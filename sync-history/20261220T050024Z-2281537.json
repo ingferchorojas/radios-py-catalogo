@@ -1,0 +1,30 @@
+{
+  "baseCommit": "16e85c294b090219ff436d98644b6dbabdfa09cc",
+  "createdAt": "2026-12-20T05:17:20.198281+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-katuete",
+      "name": "Radio Katueté",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T05:17:19.173615+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-agro-yguazu-fm",
+      "name": "Radio Agro Yguazú",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-20T05:17:19.173615+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
