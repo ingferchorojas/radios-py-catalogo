@@ -1,0 +1,18 @@
+{
+  "baseCommit": "534e3c51f8b1f5c0d4e2860237516dda7aba056e",
+  "createdAt": "2026-12-20T19:12:25.349290+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-poder",
+      "name": "Radio Poder",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-20T19:12:24.306500+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
