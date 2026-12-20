@@ -1,0 +1,19 @@
+{
+  "baseCommit": "0df1ce4931722f034ca5c9e99a7a0f1186182be6",
+  "createdAt": "2026-12-20T02:47:13.087681+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-arafm",
+      "name": "Radio Ara",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-20T02:47:11.995803+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
