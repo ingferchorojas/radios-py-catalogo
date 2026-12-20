@@ -3467,8 +3467,9 @@
       "source": "https://www.desdeparaguay.com/portaldelchaco",
       "verifiedAt": "2026-12-05",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-20T22:12:17.389394+00:00"
       }
     },
     {
@@ -5165,8 +5166,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T09:17:05.502265+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-20T22:12:17.389394+00:00"
       }
     },
     {
