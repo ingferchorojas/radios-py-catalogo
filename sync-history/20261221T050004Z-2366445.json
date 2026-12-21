@@ -1,0 +1,25 @@
+{
+  "baseCommit": "b9570ba492828592aae99c967f07ac4284dccc6c",
+  "createdAt": "2026-12-21T05:15:53.878781+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-concierto",
+      "name": "Concierto",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/concierto",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/concierto"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-21",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    }
+  ]
+}
