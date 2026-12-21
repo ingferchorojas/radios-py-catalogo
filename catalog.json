@@ -2984,19 +2984,19 @@
           "url": "https://www.desdeparaguay.com/itapora",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movitapora/movitapora.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movitapora/movitapora.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/itapora"
         },
         {
           "url": "https://www.desdeparaguay.com/itapora",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movitapora/movitapora.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movitapora/movitapora.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/itapora"
         }
       ],
       "source": "https://www.desdeparaguay.com/itapora",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-21",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-18T08:45:56.300275+00:00"
@@ -4565,9 +4565,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-21T18:39:26.580614+00:00"
       }
     },
     {
@@ -5241,8 +5240,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-21T10:14:38.286880+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-21T18:39:26.580614+00:00"
       }
     },
     {
@@ -6518,8 +6518,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-21T08:14:27.905485+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-21T18:39:26.580614+00:00"
       }
     },
     {
@@ -6596,8 +6597,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-21T07:44:43.903128+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-21T18:39:26.580614+00:00"
       }
     },
     {
