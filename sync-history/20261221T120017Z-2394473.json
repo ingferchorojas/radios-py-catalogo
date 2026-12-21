@@ -1,0 +1,18 @@
+{
+  "baseCommit": "b260955a083f6d5954176f06614d0962c8f23247",
+  "createdAt": "2026-12-21T12:14:28.866579+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-interactivafm",
+      "name": "Radio Interactiva",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-21T12:14:27.851596+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
