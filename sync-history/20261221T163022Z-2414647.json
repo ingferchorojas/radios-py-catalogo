@@ -1,0 +1,43 @@
+{
+  "baseCommit": "28005ad1e4a4cb631dd783d5423e5fd045e641df",
+  "createdAt": "2026-12-21T16:40:48.261549+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-radiodisney",
+      "name": "Disney",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/radiodisney",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/transradiodisney/transradiodisney/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/radiodisney"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-21",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-concierto",
+      "name": "Concierto",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/concierto",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/concierto"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-21",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    }
+  ]
+}
