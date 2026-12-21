@@ -1,0 +1,18 @@
+{
+  "baseCommit": "a68eaa92cc72417a146dc9e735a1f59b0e9d3555",
+  "createdAt": "2026-12-21T17:39:24.684274+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-lavozdelaverdad",
+      "name": "Radio La Voz de la Verdad",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-21T17:39:23.711632+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 2
+    }
+  ]
+}
