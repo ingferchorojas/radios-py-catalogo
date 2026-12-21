@@ -99,8 +99,9 @@
       "source": "https://itapuafm.com.py/",
       "verifiedAt": "2026-10-27",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-21T00:13:38.401015+00:00"
       }
     },
     {
@@ -1970,14 +1971,14 @@
           "url": "https://www.desdeparaguay.com/concepcion",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movconcepcion/movconcepcion.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movconcepcion/movconcepcion.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concepcion"
         },
         {
           "url": "https://www.desdeparaguay.com/concepcion",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movconcepcion/movconcepcion.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movconcepcion/movconcepcion.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concepcion"
         }
       ],
@@ -3703,8 +3704,9 @@
       ],
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T09:48:06.386414+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-21T00:13:38.401015+00:00"
       }
     },
     {
@@ -3738,8 +3740,9 @@
       ],
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-21T00:13:38.401015+00:00"
       }
     },
     {
@@ -6436,9 +6439,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-20T15:43:48.685869+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-21T00:13:38.401015+00:00"
       }
     },
     {
@@ -7074,8 +7076,9 @@
       ],
       "verifiedAt": "2026-12-19",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T15:13:19.027221+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-21T00:13:38.401015+00:00"
       }
     }
   ]
