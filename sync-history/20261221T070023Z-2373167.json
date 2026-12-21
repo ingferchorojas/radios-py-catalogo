@@ -1,0 +1,73 @@
+{
+  "baseCommit": "7514dfcf5af945f3c78b93008ca87c8483bb34e1",
+  "createdAt": "2026-12-21T07:17:33.047046+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-capital",
+      "name": "Capital",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-21T07:17:31.662965+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-centro",
+      "name": "Centro",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-21T07:17:31.662965+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanjuan",
+      "name": "Radio San Juan",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-21T07:17:31.662965+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanroque",
+      "name": "Radio San Roque",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-21T07:17:31.662965+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-radioprogreso",
+      "name": "Radio Progreso",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-21T07:17:31.662965+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-portal",
+      "name": "Radio Portal del Norte",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-21T07:17:31.662965+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
