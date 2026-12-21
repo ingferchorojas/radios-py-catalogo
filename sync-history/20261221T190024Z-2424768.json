@@ -1,0 +1,42 @@
+{
+  "baseCommit": "0a1810a13f82c12e6772419c3b1de07d139c920e",
+  "createdAt": "2026-12-21T19:11:21.206762+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "nacional-fm",
+      "name": "Radio Nacional del Paraguay FM",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-21T19:11:20.126208+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-vibrafm",
+      "name": "Radio Vibra",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-21T19:11:20.126208+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-katuete",
+      "name": "Radio Katueté",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-21T19:11:20.126208+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
