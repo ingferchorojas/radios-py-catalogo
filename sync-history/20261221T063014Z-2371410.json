@@ -1,0 +1,19 @@
+{
+  "baseCommit": "5583e65cc2117420ffebedd998edd9b9beede2e9",
+  "createdAt": "2026-12-21T06:45:19.649809+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-pasoyobai",
+      "name": "Radio Paso Yobai",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-21T06:45:18.580887+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
