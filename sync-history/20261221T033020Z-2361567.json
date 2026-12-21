@@ -1,0 +1,18 @@
+{
+  "baseCommit": "ef2630849e54cd8f646081e5a9f7c589da22f769",
+  "createdAt": "2026-12-21T03:46:17.054649+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rdp-misiones-fm",
+      "name": "Radio Misiones",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-21T03:46:15.953639+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
