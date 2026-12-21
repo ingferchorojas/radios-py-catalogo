@@ -3484,19 +3484,19 @@
           "url": "https://www.desdeparaguay.com/4dmasnoticias",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/mov4dmasnoticias/mov4dmasnoticias.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/mov4dmasnoticias/mov4dmasnoticias.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/4dmasnoticias"
         },
         {
           "url": "https://www.desdeparaguay.com/4dmasnoticias",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/mov4dmasnoticias/mov4dmasnoticias.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/mov4dmasnoticias/mov4dmasnoticias.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/4dmasnoticias"
         }
       ],
       "source": "https://www.desdeparaguay.com/4dmasnoticias",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-21",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-21T10:14:38.286880+00:00"
@@ -4722,9 +4722,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-21T01:14:15.057998+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-21T16:09:22.906240+00:00"
       }
     },
     {
