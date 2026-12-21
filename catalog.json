@@ -1865,14 +1865,14 @@
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         },
         {
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         }
       ],
@@ -3155,20 +3155,20 @@
       "website": "https://www.desdeparaguay.com/palma",
       "streams": [
         {
-          "url": "https://mdstrm.com/audio/62d81d48f5ef320830c8becf/icecast.audio",
-          "format": "aac",
-          "source": "https://www.desdeparaguay.com/palma"
-        },
-        {
           "url": "https://www.desdeparaguay.com/palma",
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/transpalma/transpalma/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/palma"
+        },
+        {
+          "url": "https://mdstrm.com/audio/62d81d48f5ef320830c8becf/icecast.audio",
+          "format": "aac",
+          "source": "https://www.desdeparaguay.com/palma"
         }
       ],
       "source": "https://www.desdeparaguay.com/palma",
-      "verifiedAt": "2026-11-06"
+      "verifiedAt": "2026-12-20"
     },
     {
       "id": "dsd-urbana",
@@ -3398,8 +3398,9 @@
       "source": "https://www.desdeparaguay.com/1420",
       "verifiedAt": "2026-12-19",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T08:45:56.300275+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-21T01:44:06.336598+00:00"
       }
     },
     {
@@ -5436,8 +5437,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T07:45:58.407819+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-21T01:44:06.336598+00:00"
       }
     },
     {
