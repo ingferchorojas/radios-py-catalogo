@@ -1,0 +1,18 @@
+{
+  "baseCommit": "bef9e252526375c8cbb0f9e797cd910db9224a3d",
+  "createdAt": "2026-12-21T14:10:29.228237+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-latina",
+      "name": "Latina",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-21T14:10:28.122118+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
