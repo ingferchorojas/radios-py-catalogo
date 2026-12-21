@@ -1,0 +1,19 @@
+{
+  "baseCommit": "d6e573c55c4c8fd5810cf696c378f32884cd3a41",
+  "createdAt": "2026-12-21T03:15:44.343774+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rdp-fmdelsur",
+      "name": "Radio FM del Sur",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-21T03:15:43.244587+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
