@@ -1,0 +1,19 @@
+{
+  "baseCommit": "5151d51091e29478ec2d7ba0bad50929864fe7d8",
+  "createdAt": "2026-12-22T05:14:13.188486+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-piribebuy",
+      "name": "Piribebuy",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-22T05:14:12.223382+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
