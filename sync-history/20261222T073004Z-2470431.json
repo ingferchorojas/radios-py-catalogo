@@ -1,0 +1,40 @@
+{
+  "baseCommit": "c32fa7feb1c400bd1bbc3e686e5ecbae45fc677b",
+  "createdAt": "2026-12-22T07:43:34.045858+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-takuara",
+      "name": "Radio Takuara",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-22T07:43:32.979015+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanjuan",
+      "name": "Radio San Juan",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-22T07:43:32.979015+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sonadorfm",
+      "name": "Radio Soñador",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-22T07:43:32.979015+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
