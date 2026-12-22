@@ -1707,8 +1707,9 @@
       "source": "https://www.desdeparaguay.com/serrania",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-21T09:46:41.629700+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-22T03:43:37.703266+00:00"
       }
     },
     {
@@ -4687,8 +4688,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-21T08:45:19.466672+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-22T03:43:37.703266+00:00"
       }
     },
     {
@@ -4899,8 +4901,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-19T13:52:16.418234+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-22T03:43:37.703266+00:00"
       }
     },
     {
