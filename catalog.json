@@ -1812,9 +1812,8 @@
       "source": "https://www.desdeparaguay.com/altopy",
       "verifiedAt": "2026-12-21",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-22T02:15:25.605599+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T08:40:47.435601+00:00"
       }
     },
     {
@@ -2111,23 +2110,22 @@
           "url": "https://www.desdeparaguay.com/capital",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movcapital/movcapital.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movcapital/movcapital.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/capital"
         },
         {
           "url": "https://www.desdeparaguay.com/capital",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movcapital/movcapital.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movcapital/movcapital.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/capital"
         }
       ],
       "source": "https://www.desdeparaguay.com/capital",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-22",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T03:18:57.100648+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T08:40:47.435601+00:00"
       }
     },
     {
@@ -3435,9 +3433,8 @@
       "source": "https://www.desdeparaguay.com/700",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T02:15:25.605599+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T08:40:47.435601+00:00"
       }
     },
     {
@@ -3471,9 +3468,8 @@
       "source": "https://www.desdeparaguay.com/portaldelchaco",
       "verifiedAt": "2026-12-05",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T00:11:20.745940+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T08:40:47.435601+00:00"
       }
     },
     {
@@ -3706,9 +3702,8 @@
       ],
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T00:11:20.745940+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T08:40:47.435601+00:00"
       }
     },
     {
@@ -3742,9 +3737,8 @@
       ],
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T00:11:20.745940+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T08:40:47.435601+00:00"
       }
     },
     {
@@ -5311,9 +5305,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T02:15:25.605599+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T08:40:47.435601+00:00"
       }
     },
     {
@@ -5733,9 +5726,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T00:11:20.745940+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T08:40:47.435601+00:00"
       }
     },
     {
@@ -6206,9 +6198,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T01:13:03.286975+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T08:40:47.435601+00:00"
       }
     },
     {
@@ -6838,9 +6829,8 @@
       ],
       "verifiedAt": "2026-12-17",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T01:13:03.286975+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T08:40:47.435601+00:00"
       }
     },
     {
@@ -7027,9 +7017,8 @@
       ],
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T00:11:20.745940+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T08:40:47.435601+00:00"
       }
     },
     {
