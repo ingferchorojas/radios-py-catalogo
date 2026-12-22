@@ -2809,14 +2809,14 @@
           "url": "https://www.desdeparaguay.com/tapiracuai",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movtapiracuai/movtapiracuai.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movtapiracuai/movtapiracuai.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/tapiracuai"
         },
         {
           "url": "https://www.desdeparaguay.com/tapiracuai",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movtapiracuai/movtapiracuai.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movtapiracuai/movtapiracuai.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/tapiracuai"
         }
       ],
@@ -4591,9 +4591,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-22T18:39:05.624595+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T21:10:18.014026+00:00"
       }
     },
     {
@@ -5843,8 +5842,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-22T09:40:43.965463+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-22T21:10:18.014026+00:00"
       }
     },
     {
@@ -6657,9 +6657,8 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T18:39:05.624595+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T21:10:18.014026+00:00"
       }
     },
     {
