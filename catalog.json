@@ -788,9 +788,8 @@
       "source": "https://www.desdeparaguay.com/aranduka",
       "verifiedAt": "2026-11-05",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T21:44:20.424662+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T10:09:56.687886+00:00"
       }
     },
     {
@@ -3502,9 +3501,8 @@
       "source": "https://www.desdeparaguay.com/4dmasnoticias",
       "verifiedAt": "2026-12-21",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T01:13:03.286975+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T10:09:56.687886+00:00"
       }
     },
     {
@@ -4934,9 +4932,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T02:44:35.744271+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T10:09:56.687886+00:00"
       }
     },
     {
@@ -5976,9 +5973,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T00:11:20.745940+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T10:09:56.687886+00:00"
       }
     },
     {
@@ -6893,9 +6889,8 @@
       ],
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T08:12:18.550816+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T10:09:56.687886+00:00"
       }
     },
     {
