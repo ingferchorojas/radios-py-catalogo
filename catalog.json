@@ -2508,9 +2508,8 @@
       "source": "https://www.desdeparaguay.com/losangeles",
       "verifiedAt": "2026-12-20",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T00:41:41.362045+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T11:10:32.107678+00:00"
       }
     },
     {
@@ -3756,14 +3755,14 @@
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         },
         {
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         }
       ],
@@ -5009,9 +5008,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-21T19:11:20.126208+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T11:10:32.107678+00:00"
       }
     },
     {
@@ -5036,9 +5034,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-21T10:14:38.286880+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T11:10:32.107678+00:00"
       }
     },
     {
@@ -6050,9 +6047,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T00:11:20.745940+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T11:10:32.107678+00:00"
       }
     },
     {
