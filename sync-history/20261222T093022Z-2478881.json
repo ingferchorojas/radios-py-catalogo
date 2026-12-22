@@ -1,0 +1,118 @@
+{
+  "baseCommit": "8df992ba7f1f3e9d0a2f64f8b8c70abe1a23e22a",
+  "createdAt": "2026-12-22T09:40:45.061478+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rdp-misiones-fm",
+      "name": "Radio Misiones",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-22T09:40:43.965463+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-magica",
+      "name": "Radio Magica",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-22T09:40:43.965463+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-lamega",
+      "name": "Radio La Mega",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-22T09:40:43.965463+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-santalucia",
+      "name": "Radio Santa Lucía",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-22T09:40:43.965463+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-emisoralider",
+      "name": "Radio Emisora Lider",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-22T09:40:43.965463+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-radioamanecer",
+      "name": "Radio Amanecer",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-22T09:40:43.965463+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-panambi-vera",
+      "name": "Radio Panambi Vera",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-22T09:40:43.965463+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-yukeri",
+      "name": "Radio Yukeri",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-22T09:40:43.965463+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-cafetalfm",
+      "name": "Radio Cafetal",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-22T09:40:43.965463+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-dosdeoro",
+      "name": "Radio Dos de Oro",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-22T09:40:43.965463+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
