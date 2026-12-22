@@ -1916,9 +1916,8 @@
       "source": "https://www.desdeparaguay.com/660",
       "verifiedAt": "2026-12-21",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-22T03:18:57.100648+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T07:14:21.751152+00:00"
       }
     },
     {
@@ -3548,9 +3547,8 @@
       "source": "https://www.desdeparaguay.com/centro",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T01:43:09.045158+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T07:14:21.751152+00:00"
       }
     },
     {
@@ -6648,9 +6646,8 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-21T18:39:26.580614+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T07:14:21.751152+00:00"
       }
     },
     {
@@ -6830,9 +6827,8 @@
       ],
       "verifiedAt": "2026-12-17",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T00:41:41.362045+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-22T07:14:21.751152+00:00"
       }
     },
     {
