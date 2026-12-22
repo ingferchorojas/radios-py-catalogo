@@ -1,0 +1,19 @@
+{
+  "baseCommit": "233b92da27bd5e04e2e332a82023374eda72e58d",
+  "createdAt": "2026-12-22T12:41:12.058400+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-arandupoty",
+      "name": "Radio Arandu Poty",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-22T12:41:10.982376+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}

@@ -5114,7 +5114,12 @@
           "format": "aac"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-22T12:41:10.982376+00:00"
+      }
     },
     {
       "id": "rep-original",
