@@ -2412,9 +2412,8 @@
       "source": "https://www.desdeparaguay.com/evolucion",
       "verifiedAt": "2026-12-22",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T06:46:06.334244+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-23T13:40:27.127620+00:00"
       }
     },
     {
@@ -6347,9 +6346,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T03:45:22.471979+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-23T13:40:27.127620+00:00"
       }
     },
     {

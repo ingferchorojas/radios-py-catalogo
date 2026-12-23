@@ -1,0 +1,29 @@
+{
+  "baseCommit": "32b958bb57cc2b2825ce6133249d76e6afb1c975",
+  "createdAt": "2026-12-23T13:40:28.195635+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-evolucion",
+      "name": "Evolución",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-23T13:40:27.127620+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-lavozdelaverdad",
+      "name": "Radio La Voz de la Verdad",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-23T13:40:27.127620+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
