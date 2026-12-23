@@ -795,9 +795,8 @@
       "source": "https://www.desdeparaguay.com/aranduka",
       "verifiedAt": "2026-11-05",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T20:12:22.524780+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-23T22:10:27.076130+00:00"
       }
     },
     {
@@ -3529,19 +3528,19 @@
           "url": "https://www.desdeparaguay.com/centro",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movcentro/movcentro.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movcentro/movcentro.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/centro"
         },
         {
           "url": "https://www.desdeparaguay.com/centro",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movcentro/movcentro.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movcentro/movcentro.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/centro"
         }
       ],
       "source": "https://www.desdeparaguay.com/centro",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-23",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-23T07:44:43.985120+00:00"
@@ -3629,18 +3628,18 @@
           "url": "https://www.desdeparaguay.com/yariguaa",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movyariguaa/movyariguaa.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movyariguaa/movyariguaa.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/yariguaa"
         },
         {
           "url": "https://www.desdeparaguay.com/yariguaa",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movyariguaa/movyariguaa.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movyariguaa/movyariguaa.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/yariguaa"
         }
       ],
-      "verifiedAt": "2026-12-22",
+      "verifiedAt": "2026-12-23",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-23T21:11:42.358586+00:00"
@@ -3728,18 +3727,18 @@
           "url": "https://www.desdeparaguay.com/mdq",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movmdq/movmdq.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movmdq/movmdq.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/mdq"
         },
         {
           "url": "https://www.desdeparaguay.com/mdq",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movmdq/movmdq.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movmdq/movmdq.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/mdq"
         }
       ],
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-23",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-23T11:12:20.158003+00:00"
@@ -3763,14 +3762,14 @@
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         },
         {
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         }
       ],
@@ -4991,9 +4990,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-23T20:12:22.524780+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-23T22:10:27.076130+00:00"
       }
     },
     {
@@ -5854,9 +5852,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T19:13:15.625979+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-23T22:10:27.076130+00:00"
       }
     },
     {
