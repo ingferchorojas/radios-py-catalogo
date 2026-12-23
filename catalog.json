@@ -3505,8 +3505,9 @@
       "source": "https://www.desdeparaguay.com/4dmasnoticias",
       "verifiedAt": "2026-12-21",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T12:41:00.399972+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-23T15:40:06.433357+00:00"
       }
     },
     {
@@ -4650,9 +4651,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-23T11:12:20.158003+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-23T15:40:06.433357+00:00"
       }
     },
     {

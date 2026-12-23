@@ -1,0 +1,30 @@
+{
+  "baseCommit": "ba1c4743c853822a0feb5fa255fe46a247e05892",
+  "createdAt": "2026-12-23T15:40:07.457173+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-4dmasnoticias",
+      "name": "4Dmás Noticias",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-23T15:40:06.433357+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-hits",
+      "name": "Radio Hits",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-23T15:40:06.433357+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
