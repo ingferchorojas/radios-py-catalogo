@@ -72,9 +72,8 @@
       "source": "https://www.radioaspen.com.py/",
       "verifiedAt": "2026-11-04",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T20:41:38.565262+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-23T21:11:42.358586+00:00"
       }
     },
     {
@@ -1570,9 +1569,8 @@
       "source": "https://www.desdeparaguay.com/venus",
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T20:41:38.565262+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-23T21:11:42.358586+00:00"
       }
     },
     {
@@ -2589,9 +2587,8 @@
       "source": "https://www.desdeparaguay.com/yacyreta",
       "verifiedAt": "2026-12-22",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T20:12:22.524780+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-23T21:11:42.358586+00:00"
       }
     },
     {
@@ -2765,9 +2762,8 @@
       "source": "https://www.desdeparaguay.com/saltosdelguaira",
       "verifiedAt": "2026-12-22",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-23T20:12:22.524780+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-23T21:11:42.358586+00:00"
       }
     },
     {
@@ -3646,9 +3642,8 @@
       ],
       "verifiedAt": "2026-12-22",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-23T20:12:22.524780+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-23T21:11:42.358586+00:00"
       }
     },
     {
@@ -6174,8 +6169,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T11:12:20.158003+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-23T21:11:42.358586+00:00"
       }
     },
     {
@@ -6677,8 +6673,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T11:12:20.158003+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-23T21:11:42.358586+00:00"
       }
     },
     {
@@ -6988,9 +6985,8 @@
       ],
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T20:12:22.524780+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-23T21:11:42.358586+00:00"
       }
     },
     {
