@@ -1,0 +1,60 @@
+{
+  "baseCommit": "48b45cef6e827735c4eaa56fd7945a37d40d06a6",
+  "createdAt": "2026-12-23T19:43:05.430513+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-1069",
+      "name": "Pilar Pilar",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/1069",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/mov1069/mov1069.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/1069"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-23",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-4dmasnoticias",
+      "name": "4Dmás Noticias",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-23T19:43:04.317347+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanalfredo",
+      "name": "Radio San Alfredo",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-23T19:43:04.317347+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-alboradafm",
+      "name": "Radio Alborada",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-23T19:43:04.317347+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
