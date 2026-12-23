@@ -679,10 +679,17 @@
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/mov1020/mov1020.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/1020"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/1020",
+          "format": "hls",
+          "resolver": "desdeparaguay",
+          "endpoint": "https://rds3.desdeparaguay.net/trans730/trans730/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/1020"
         }
       ],
       "source": "https://www.desdeparaguay.com/1020",
-      "verifiedAt": "2026-10-29",
+      "verifiedAt": "2026-12-23",
       "availability": {
         "status": "available",
         "checkedAt": "2026-11-25T19:42:00.430168+00:00"
@@ -2130,8 +2137,9 @@
       "source": "https://www.desdeparaguay.com/capital",
       "verifiedAt": "2026-12-22",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-22T08:40:47.435601+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-23T05:45:52.461983+00:00"
       }
     },
     {
