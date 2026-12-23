@@ -670,6 +670,13 @@
           "url": "https://www.desdeparaguay.com/1020",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://rds3.desdeparaguay.net/trans730/trans730/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/1020"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/1020",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/mov1020/mov1020.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/1020"
         },
@@ -678,13 +685,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/mov1020/mov1020.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/1020"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/1020",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/trans730/trans730/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/1020"
         }
       ],
@@ -1874,19 +1874,19 @@
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         },
         {
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         }
       ],
       "source": "https://www.desdeparaguay.com/universocde",
-      "verifiedAt": "2026-12-22",
+      "verifiedAt": "2026-12-23",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-17T13:16:34.164693+00:00"
@@ -5226,8 +5226,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-22T01:13:03.286975+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-23T06:15:51.112102+00:00"
       }
     },
     {
@@ -6313,8 +6314,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-22T10:40:59.789194+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-23T06:15:51.112102+00:00"
       }
     },
     {
