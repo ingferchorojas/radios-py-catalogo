@@ -3329,14 +3329,14 @@
           "url": "https://www.desdeparaguay.com/lareddelsol",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movsol/movsol.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movsol/movsol.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/lareddelsol"
         },
         {
           "url": "https://www.desdeparaguay.com/lareddelsol",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movsol/movsol.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movsol/movsol.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/lareddelsol"
         }
       ],
@@ -3557,9 +3557,8 @@
       "source": "https://www.desdeparaguay.com/centro",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T00:12:48.267565+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-23T07:44:43.985120+00:00"
       }
     },
     {
@@ -5225,9 +5224,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-23T06:15:51.112102+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-23T07:44:43.985120+00:00"
       }
     },
     {
@@ -6232,9 +6230,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T03:45:22.471979+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-23T07:44:43.985120+00:00"
       }
     },
     {
@@ -6658,9 +6655,8 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-22T18:39:05.624595+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-23T07:44:43.985120+00:00"
       }
     },
     {
