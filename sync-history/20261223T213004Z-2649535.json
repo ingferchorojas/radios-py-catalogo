@@ -1,0 +1,29 @@
+{
+  "baseCommit": "58453c86d1bff0921e27bf0392e38c8a957bd6e0",
+  "createdAt": "2026-12-23T21:40:22.498265+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-progreso",
+      "name": "Radio Progreso",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-23T21:40:21.415989+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-estrella",
+      "name": "Radio Estrella",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-23T21:40:21.415989+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
