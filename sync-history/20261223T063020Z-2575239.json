@@ -1,0 +1,37 @@
+{
+  "baseCommit": "b5bb32329ac8a57c6dfe5f99806a7e1c960766e7",
+  "createdAt": "2026-12-23T06:46:07.441211+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-lareddelsol",
+      "name": "La Red del Sol",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/lareddelsol",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/movsol/movsol.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/lareddelsol"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-23",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-evolucion",
+      "name": "Evolución",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-23T06:46:06.334244+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
