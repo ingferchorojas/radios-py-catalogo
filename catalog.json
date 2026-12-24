@@ -1772,23 +1772,22 @@
           "url": "https://www.desdeparaguay.com/caraguatay",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movcaraguatay/movcaraguatay.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movcaraguatay/movcaraguatay.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/caraguatay"
         },
         {
           "url": "https://www.desdeparaguay.com/caraguatay",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movcaraguatay/movcaraguatay.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movcaraguatay/movcaraguatay.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/caraguatay"
         }
       ],
       "source": "https://www.desdeparaguay.com/caraguatay",
       "verifiedAt": "2026-12-24",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T19:41:50.999884+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T20:40:17.015378+00:00"
       }
     },
     {
@@ -4992,8 +4991,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-24T20:40:17.015378+00:00"
       }
     },
     {
@@ -7056,9 +7056,8 @@
       ],
       "verifiedAt": "2026-12-19",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T02:13:08.194391+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T20:40:17.015378+00:00"
       }
     },
     {
