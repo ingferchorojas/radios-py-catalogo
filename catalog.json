@@ -3315,19 +3315,19 @@
           "url": "https://www.desdeparaguay.com/lareddelsol",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movsol/movsol.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movsol/movsol.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/lareddelsol"
         },
         {
           "url": "https://www.desdeparaguay.com/lareddelsol",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movsol/movsol.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movsol/movsol.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/lareddelsol"
         }
       ],
       "source": "https://www.desdeparaguay.com/lareddelsol",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-23T20:41:38.565262+00:00"
@@ -3760,14 +3760,14 @@
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         },
         {
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         }
       ],
@@ -5064,9 +5064,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T20:12:22.524780+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T18:40:55.909171+00:00"
       }
     },
     {
@@ -5774,9 +5773,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T17:10:05.596744+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T18:40:55.909171+00:00"
       }
     },
     {
@@ -6058,8 +6056,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T10:40:24.061589+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T18:40:55.909171+00:00"
       }
     },
     {
@@ -6372,8 +6371,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T18:40:55.909171+00:00"
       }
     },
     {
@@ -6917,8 +6917,9 @@
       ],
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T11:39:09.351228+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T18:40:55.909171+00:00"
       }
     },
     {
