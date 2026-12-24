@@ -16,6 +16,11 @@
       "website": "https://www.abc.com.py/730am/",
       "streams": [
         {
+          "url": "https://ny1.radio.primcast.com/8342/stream",
+          "format": "mp3",
+          "source": "https://www.desdeparaguay.com/730"
+        },
+        {
           "url": "https://www.desdeparaguay.com/730",
           "format": "hls",
           "resolver": "desdeparaguay",
@@ -36,7 +41,7 @@
         }
       ],
       "source": "https://www.abc.com.py/730am/",
-      "verifiedAt": "2026-10-29",
+      "verifiedAt": "2026-12-24",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-24T10:12:26.434875+00:00"
@@ -1870,14 +1875,14 @@
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         },
         {
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         }
       ],
@@ -2900,8 +2905,9 @@
       "source": "https://www.desdeparaguay.com/pueblo",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T11:09:26.087331+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T19:10:47.343861+00:00"
       }
     },
     {
@@ -7081,6 +7087,28 @@
         "reason": "connection",
         "checkedAt": "2026-12-24T18:11:44.450813+00:00"
       }
+    },
+    {
+      "id": "rep-arapy",
+      "name": "Radio Arapy",
+      "city": "Santa Rosa del Mbutuy",
+      "department": "Caaguazú",
+      "frequency": "107.5",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/8570.jpg",
+      "website": "https://www.radiosenparaguay.com/arapy",
+      "source": "https://www.radiosenparaguay.com/arapy",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8570/;",
+          "source": "https://www.radiosenparaguay.com/arapy",
+          "format": "mp3"
+        }
+      ],
+      "verifiedAt": "2026-12-24"
     }
   ]
 }

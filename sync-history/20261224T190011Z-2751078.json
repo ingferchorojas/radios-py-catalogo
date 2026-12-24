@@ -1,0 +1,84 @@
+{
+  "baseCommit": "fa647ae12815cf9c87b77cdc4953c00f17b0cb44",
+  "createdAt": "2026-12-24T19:10:48.549597+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-universocde",
+      "name": "Universo",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/universocde",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/universocde"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-24",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "abc-cardinal",
+      "name": "ABC Cardinal",
+      "stream": {
+        "url": "https://ny1.radio.primcast.com/8342/stream",
+        "format": "mp3",
+        "source": "https://www.desdeparaguay.com/730"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-24",
+      "confirmations": [
+        8.034104,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-arapy",
+      "name": "Radio Arapy",
+      "station": {
+        "id": "rep-arapy",
+        "name": "Radio Arapy",
+        "city": "Santa Rosa del Mbutuy",
+        "department": "Caaguazú",
+        "frequency": "107.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/8570.jpg",
+        "website": "https://www.radiosenparaguay.com/arapy",
+        "source": "https://www.radiosenparaguay.com/arapy",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8570/;",
+            "source": "https://www.radiosenparaguay.com/arapy",
+            "format": "mp3"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-pueblo",
+      "name": "Pueblo",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T19:10:47.343861+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
