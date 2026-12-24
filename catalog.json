@@ -390,8 +390,9 @@
       "source": "https://www.desdeparaguay.com/680",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T10:40:24.061589+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
       }
     },
     {
@@ -542,8 +543,9 @@
       "source": "https://www.desdeparaguay.com/650",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T21:44:20.424662+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
       }
     },
     {
@@ -584,8 +586,9 @@
       "source": "https://www.desdeparaguay.com/1120",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T21:44:20.424662+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
       }
     },
     {
@@ -764,8 +767,9 @@
       "source": "https://www.desdeparaguay.com/anr",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T10:40:24.061589+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
       }
     },
     {
@@ -834,8 +838,9 @@
       "source": "https://www.desdeparaguay.com/camara",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T19:47:24.530343+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
       }
     },
     {
@@ -904,8 +909,9 @@
       "source": "https://www.desdeparaguay.com/cardinalromance",
       "verifiedAt": "2026-12-22",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-10-30T10:15:20.438376+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
       }
     },
     {
@@ -1842,19 +1848,19 @@
           "url": "https://www.desdeparaguay.com/abc",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/trans730/trans730cde/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/trans730/trans730cde/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/abc"
         },
         {
           "url": "https://www.desdeparaguay.com/abc",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/trans730/trans730cde/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/trans730/trans730cde/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/abc"
         }
       ],
       "source": "https://www.desdeparaguay.com/abc",
-      "verifiedAt": "2026-12-19"
+      "verifiedAt": "2026-12-24"
     },
     {
       "id": "dsd-universocde",
@@ -1873,14 +1879,14 @@
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         },
         {
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         }
       ],
@@ -3236,8 +3242,9 @@
       "source": "https://www.desdeparaguay.com/villaoliva",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
       }
     },
     {
@@ -3439,8 +3446,9 @@
       "source": "https://www.desdeparaguay.com/700",
       "verifiedAt": "2026-12-24",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T10:40:24.061589+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
       }
     },
     {
@@ -5907,8 +5915,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T09:14:32.329231+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
       }
     },
     {
@@ -6614,8 +6623,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T17:10:05.596744+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
       }
     },
     {
