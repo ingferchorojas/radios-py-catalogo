@@ -1,0 +1,221 @@
+{
+  "baseCommit": "176ef54267a1d1874c7713f56d68726fc1a9b7ce",
+  "createdAt": "2026-12-24T10:12:27.460247+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-4dmasnoticias",
+      "name": "4Dmás Noticias",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/4dmasnoticias",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/mov4dmasnoticias/mov4dmasnoticias.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/4dmasnoticias"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-24",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-ycuamandyyu",
+      "name": "Ycuamandyyú",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/ycuamandyyu",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/movycuamandyyu/movycuamandyyu.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/ycuamandyyu"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-24",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "abc-cardinal",
+      "name": "ABC Cardinal",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-680",
+      "name": "Cáritas",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-anr",
+      "name": "ANR",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-villaoliva",
+      "name": "Villa Oliva",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-portaldelchaco",
+      "name": "Portal del Chaco",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-4dmasnoticias",
+      "name": "4Dmás Noticias",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-ycuamandyyu",
+      "name": "Ycuamandyyú",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-lamega",
+      "name": "Radio La Mega",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-santalucia",
+      "name": "Radio Santa Lucía",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-positiva",
+      "name": "Radio Positiva",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-preferida",
+      "name": "Radio Preferida",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-jardin",
+      "name": "Radio Jardin",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-paisaje",
+      "name": "Radio Paisaje",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-agro-yguazu-fm",
+      "name": "Radio Agro Yguazú",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-arafm",
+      "name": "Radio Ara",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-ybypyta",
+      "name": "Radio Ybypytã",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}

@@ -38,9 +38,8 @@
       "source": "https://www.abc.com.py/730am/",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T09:44:18.925083+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
       }
     },
     {
@@ -386,8 +385,9 @@
       "source": "https://www.desdeparaguay.com/680",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T11:12:20.158003+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
       }
     },
     {
@@ -761,8 +761,9 @@
       "source": "https://www.desdeparaguay.com/anr",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T03:48:18.748891+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
       }
     },
     {
@@ -3238,9 +3239,8 @@
       "source": "https://www.desdeparaguay.com/villaoliva",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T09:44:18.925083+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
       }
     },
     {
@@ -3477,9 +3477,8 @@
       "source": "https://www.desdeparaguay.com/portaldelchaco",
       "verifiedAt": "2026-12-05",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T23:11:25.222507+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
       }
     },
     {
@@ -3499,23 +3498,22 @@
           "url": "https://www.desdeparaguay.com/4dmasnoticias",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/mov4dmasnoticias/mov4dmasnoticias.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/mov4dmasnoticias/mov4dmasnoticias.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/4dmasnoticias"
         },
         {
           "url": "https://www.desdeparaguay.com/4dmasnoticias",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/mov4dmasnoticias/mov4dmasnoticias.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/mov4dmasnoticias/mov4dmasnoticias.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/4dmasnoticias"
         }
       ],
       "source": "https://www.desdeparaguay.com/4dmasnoticias",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-24",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T19:43:04.317347+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
       }
     },
     {
@@ -3670,22 +3668,21 @@
           "url": "https://www.desdeparaguay.com/ycuamandyyu",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movycuamandyyu/movycuamandyyu.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movycuamandyyu/movycuamandyyu.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/ycuamandyyu"
         },
         {
           "url": "https://www.desdeparaguay.com/ycuamandyyu",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movycuamandyyu/movycuamandyyu.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movycuamandyyu/movycuamandyyu.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/ycuamandyyu"
         }
       ],
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-24",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-18T22:14:37.924864+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
       }
     },
     {
@@ -4896,9 +4893,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T03:45:25.992311+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
       }
     },
     {
@@ -4998,9 +4994,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-24T02:43:55.843255+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
       }
     },
     {
@@ -5262,9 +5257,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T17:11:04.943425+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
       }
     },
     {
@@ -5519,9 +5513,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-24T09:14:32.329231+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
       }
     },
     {
@@ -6306,9 +6299,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T20:12:22.524780+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
       }
     },
     {
@@ -6386,9 +6378,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T01:12:20.291036+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
       }
     },
     {
@@ -6596,9 +6587,8 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T18:40:32.217185+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
       }
     },
     {
@@ -6650,9 +6640,8 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T01:12:20.291036+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
       }
     },
     {
@@ -7015,9 +7004,8 @@
       ],
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T00:13:45.280375+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T10:12:26.434875+00:00"
       }
     },
     {
