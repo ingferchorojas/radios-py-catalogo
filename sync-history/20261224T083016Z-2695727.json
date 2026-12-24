@@ -1,0 +1,73 @@
+{
+  "baseCommit": "23728db3b71515d95ebbe810493815668c84fd68",
+  "createdAt": "2026-12-24T08:42:49.343002+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-1420",
+      "name": "Guyrá Campana",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T08:42:48.315261+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-dagostinofm",
+      "name": "Radio Dagostino",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T08:42:48.315261+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-activa10",
+      "name": "Radio Activa10",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T08:42:48.315261+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-bado",
+      "name": "Radio Capitán Bado",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T08:42:48.315261+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-3defebrero",
+      "name": "Radio 3 de Febrero",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T08:42:48.315261+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-pastoreo-fm",
+      "name": "Radio Pastoreo",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T08:42:48.315261+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}

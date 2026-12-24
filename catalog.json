@@ -3403,9 +3403,8 @@
       "source": "https://www.desdeparaguay.com/1420",
       "verifiedAt": "2026-12-21",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T02:13:08.194391+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:42:48.315261+00:00"
       }
     },
     {
@@ -5768,9 +5767,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T07:13:36.410727+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:42:48.315261+00:00"
       }
     },
     {
@@ -6186,9 +6184,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T21:11:42.358586+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:42:48.315261+00:00"
       }
     },
     {
@@ -6213,9 +6210,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T02:13:08.194391+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:42:48.315261+00:00"
       }
     },
     {
@@ -6585,9 +6581,8 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T02:13:08.194391+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:42:48.315261+00:00"
       }
     },
     {
@@ -6847,9 +6842,8 @@
       ],
       "verifiedAt": "2026-12-17",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T00:42:36.326609+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:42:48.315261+00:00"
       }
     },
     {
