@@ -2868,8 +2868,9 @@
       "source": "https://www.desdeparaguay.com/unasur",
       "verifiedAt": "2026-11-20",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T11:12:20.158003+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T02:43:55.843255+00:00"
       }
     },
     {
@@ -3879,8 +3880,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T11:12:20.158003+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-24T02:43:55.843255+00:00"
       }
     },
     {
@@ -4061,8 +4063,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T11:12:20.158003+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T02:43:55.843255+00:00"
       }
     },
     {
@@ -4999,8 +5002,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T22:10:27.076130+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-24T02:43:55.843255+00:00"
       }
     },
     {
@@ -5025,8 +5029,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-22T11:10:32.107678+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-24T02:43:55.843255+00:00"
       }
     },
     {
@@ -5417,8 +5422,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T11:12:20.158003+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-24T02:43:55.843255+00:00"
       }
     },
     {
@@ -6025,8 +6031,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T19:43:04.317347+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T02:43:55.843255+00:00"
       }
     },
     {
