@@ -1,0 +1,56 @@
+{
+  "baseCommit": "ddb10b333be9ad7f1a2b5b3eb8ae68ea47e01852",
+  "createdAt": "2026-12-24T12:11:38.762327+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-universocde",
+      "name": "Universo",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/universocde",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/universocde"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-24",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "add_station",
+      "id": "rep-alternativa",
+      "name": "Radio Alternativa",
+      "station": {
+        "id": "rep-alternativa",
+        "name": "Radio Alternativa",
+        "city": "Loma Plata",
+        "department": "Boquerón",
+        "frequency": "95.5",
+        "band": "FM",
+        "categories": [
+          "Radio"
+        ],
+        "logo": "https://www.radiosenpy.com/apk/imagenes/alternativa.jpg",
+        "website": "https://www.radiosenparaguay.com/alternativa",
+        "source": "https://www.radiosenparaguay.com/alternativa",
+        "streams": [
+          {
+            "url": "https://stream.radiosenpy.net/8356/;",
+            "source": "https://www.radiosenparaguay.com/alternativa",
+            "format": "aac"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    }
+  ]
+}

@@ -1869,14 +1869,14 @@
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         },
         {
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         }
       ],
@@ -7046,6 +7046,28 @@
         "reason": "connection",
         "checkedAt": "2026-12-24T02:13:08.194391+00:00"
       }
+    },
+    {
+      "id": "rep-alternativa",
+      "name": "Radio Alternativa",
+      "city": "Loma Plata",
+      "department": "Boquerón",
+      "frequency": "95.5",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/alternativa.jpg",
+      "website": "https://www.radiosenparaguay.com/alternativa",
+      "source": "https://www.radiosenparaguay.com/alternativa",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8356/;",
+          "source": "https://www.radiosenparaguay.com/alternativa",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-24"
     }
   ]
 }
