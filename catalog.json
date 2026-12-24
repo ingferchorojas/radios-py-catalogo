@@ -2902,8 +2902,9 @@
       "source": "https://www.desdeparaguay.com/pueblo",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T22:41:12.548772+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T01:12:20.291036+00:00"
       }
     },
     {
@@ -5730,8 +5731,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T11:12:20.158003+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-24T01:12:20.291036+00:00"
       }
     },
     {
@@ -6384,8 +6386,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T11:12:20.158003+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T01:12:20.291036+00:00"
       }
     },
     {
@@ -6648,8 +6651,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T11:12:20.158003+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T01:12:20.291036+00:00"
       }
     },
     {
@@ -6801,8 +6805,9 @@
       ],
       "verifiedAt": "2026-12-17",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T07:17:09.928057+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-24T01:12:20.291036+00:00"
       }
     },
     {
