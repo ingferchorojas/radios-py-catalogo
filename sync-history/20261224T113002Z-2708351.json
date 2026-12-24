@@ -1,0 +1,18 @@
+{
+  "baseCommit": "ef99a0d09a71e1c8329e3c0982af8c66fa8ed51c",
+  "createdAt": "2026-12-24T11:39:10.426221+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-dinamica",
+      "name": "Radio Dinamica",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T11:39:09.351228+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
