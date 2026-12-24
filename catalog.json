@@ -1700,23 +1700,22 @@
           "url": "https://www.desdeparaguay.com/serrania",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/serrania"
         },
         {
           "url": "https://www.desdeparaguay.com/serrania",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/serrania"
         }
       ],
       "source": "https://www.desdeparaguay.com/serrania",
-      "verifiedAt": "2026-12-22",
+      "verifiedAt": "2026-12-24",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T03:45:25.992311+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:12:35.450824+00:00"
       }
     },
     {
@@ -1785,9 +1784,8 @@
       "source": "https://www.desdeparaguay.com/caraguatay",
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T04:44:04.607865+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:12:35.450824+00:00"
       }
     },
     {
@@ -1807,23 +1805,22 @@
           "url": "https://www.desdeparaguay.com/altopy",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movaltopy/movaltopy.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movaltopy/movaltopy.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/altopy"
         },
         {
           "url": "https://www.desdeparaguay.com/altopy",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movaltopy/movaltopy.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movaltopy/movaltopy.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/altopy"
         }
       ],
       "source": "https://www.desdeparaguay.com/altopy",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-24T02:13:08.194391+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:12:35.450824+00:00"
       }
     },
     {
@@ -2695,9 +2692,8 @@
       "source": "https://www.desdeparaguay.com/piribebuy",
       "verifiedAt": "2026-12-22",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T04:44:04.607865+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:12:35.450824+00:00"
       }
     },
     {
@@ -3429,23 +3425,22 @@
           "url": "https://www.desdeparaguay.com/700",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/trans700/trans700/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/trans700/trans700/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/700"
         },
         {
           "url": "https://www.desdeparaguay.com/700",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/trans700/trans700/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/trans700/trans700/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/700"
         }
       ],
       "source": "https://www.desdeparaguay.com/700",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T02:13:08.194391+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:12:35.450824+00:00"
       }
     },
     {
@@ -3882,9 +3877,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-24T02:43:55.843255+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:12:35.450824+00:00"
       }
     },
     {
@@ -5426,9 +5420,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-24T02:43:55.843255+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:12:35.450824+00:00"
       }
     },
     {
@@ -5749,9 +5742,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-24T01:12:20.291036+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:12:35.450824+00:00"
       }
     },
     {
@@ -5983,9 +5975,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T02:13:08.194391+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:12:35.450824+00:00"
       }
     },
     {
@@ -6063,9 +6054,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T16:10:29.479963+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:12:35.450824+00:00"
       }
     },
     {
@@ -6170,9 +6160,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T19:13:15.625979+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:12:35.450824+00:00"
       }
     },
     {
@@ -6278,9 +6267,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T03:45:25.992311+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-24T08:12:35.450824+00:00"
       }
     },
     {
