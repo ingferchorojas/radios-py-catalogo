@@ -1,0 +1,18 @@
+{
+  "baseCommit": "8a6e4145ed169b744f6460e8c8a05cc1d641441e",
+  "createdAt": "2026-12-24T22:44:18.535460+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-sanjose",
+      "name": "Radio San José",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-24T22:44:17.466046+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
