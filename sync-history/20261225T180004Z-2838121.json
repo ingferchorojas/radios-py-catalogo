@@ -1,0 +1,54 @@
+{
+  "baseCommit": "b3d75af409e8917a99b738a1db848206c15fe6af",
+  "createdAt": "2026-12-25T18:11:09.447525+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rdp-horqueta-fm",
+      "name": "Radio Horqueta",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T18:11:08.190124+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-centralfm",
+      "name": "Radio Central",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-25T18:11:08.190124+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-jardin",
+      "name": "Radio Jardin",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T18:11:08.190124+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-3defebrero",
+      "name": "Radio 3 de Febrero",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T18:11:08.190124+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
