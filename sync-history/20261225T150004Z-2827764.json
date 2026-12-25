@@ -1,0 +1,94 @@
+{
+  "baseCommit": "6e541a1a31439399ca8ba65b117c960ddc44aa11",
+  "createdAt": "2026-12-25T15:11:18.079461+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "id": "dsd-universocde",
+      "name": "Universo",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/universocde",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/universocde"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-25",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "rdp-santanifm",
+      "name": "Radio Santani",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-25T15:11:16.880478+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-magicafm",
+      "name": "Radio Mágica",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-25T15:11:16.880478+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-arandupoty",
+      "name": "Radio Arandu Poty",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T15:11:16.880478+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-preferida",
+      "name": "Radio Preferida",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T15:11:16.880478+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-studiofm",
+      "name": "Radio Studio",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T15:11:16.880478+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-radioamanecer",
+      "name": "Radio Amanecer",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-25T15:11:16.880478+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
