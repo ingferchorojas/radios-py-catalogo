@@ -1,0 +1,19 @@
+{
+  "baseCommit": "ab63f78846d73f9a08f8517af24b95ab69af0000",
+  "createdAt": "2026-12-25T06:42:53.601661+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-cafetalfm",
+      "name": "Radio Cafetal",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T06:42:52.556757+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
