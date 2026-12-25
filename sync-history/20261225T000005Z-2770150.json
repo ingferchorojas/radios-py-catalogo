@@ -1,0 +1,155 @@
+{
+  "baseCommit": "f987fbb7bbdd725f61bdb8f58f892682312e6228",
+  "createdAt": "2026-12-25T00:12:21.052421+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-680",
+      "name": "Cáritas",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-650",
+      "name": "La Tribu",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1120",
+      "name": "La Tribu Deport",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1080",
+      "name": "Monumental",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-anr",
+      "name": "ANR",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-camara",
+      "name": "Cámara",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-cardinalromance",
+      "name": "Cardinal Romance",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-villaoliva",
+      "name": "Villa Oliva",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-magica",
+      "name": "Radio Magica",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-radio20",
+      "name": "Radio 20",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-centralfm",
+      "name": "Radio Central",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanroque",
+      "name": "Radio San Roque",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-nandutideoro",
+      "name": "Radio Ñandutí de Oro",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}

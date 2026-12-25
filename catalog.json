@@ -390,9 +390,8 @@
       "source": "https://www.desdeparaguay.com/680",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
       }
     },
     {
@@ -543,9 +542,8 @@
       "source": "https://www.desdeparaguay.com/650",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
       }
     },
     {
@@ -586,9 +584,8 @@
       "source": "https://www.desdeparaguay.com/1120",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
       }
     },
     {
@@ -655,8 +652,9 @@
       "source": "https://www.desdeparaguay.com/1080",
       "verifiedAt": "2026-11-02",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-22T01:13:03.286975+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
       }
     },
     {
@@ -767,9 +765,8 @@
       "source": "https://www.desdeparaguay.com/anr",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
       }
     },
     {
@@ -838,9 +835,8 @@
       "source": "https://www.desdeparaguay.com/camara",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
       }
     },
     {
@@ -909,9 +905,8 @@
       "source": "https://www.desdeparaguay.com/cardinalromance",
       "verifiedAt": "2026-12-22",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
       }
     },
     {
@@ -3242,9 +3237,8 @@
       "source": "https://www.desdeparaguay.com/villaoliva",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
       }
     },
     {
@@ -4715,8 +4709,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T09:44:18.925083+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
       }
     },
     {
@@ -5052,8 +5047,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-22T11:10:32.107678+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
       }
     },
     {
@@ -5915,9 +5911,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T23:44:34.124341+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
       }
     },
     {
@@ -6099,8 +6094,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T09:44:18.925083+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
       }
     },
     {
@@ -6777,8 +6773,9 @@
       ],
       "verifiedAt": "2026-12-17",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-21T09:12:41.486444+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
       }
     },
     {
