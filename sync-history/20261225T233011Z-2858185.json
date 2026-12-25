@@ -1,0 +1,29 @@
+{
+  "baseCommit": "facc9c9bdaf98bcb3c89ae81974ed645dd3fc6b7",
+  "createdAt": "2026-12-25T23:45:18.304020+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-amor",
+      "name": "Amor",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-25T23:45:17.279076+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-horqueta-fm",
+      "name": "Radio Horqueta",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-25T23:45:17.279076+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}

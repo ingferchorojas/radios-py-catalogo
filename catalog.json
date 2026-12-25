@@ -728,9 +728,8 @@
       "source": "https://www.desdeparaguay.com/amor",
       "verifiedAt": "2026-11-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T21:14:48.393682+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T23:45:17.279076+00:00"
       }
     },
     {
@@ -3961,9 +3960,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T18:11:08.190124+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T23:45:17.279076+00:00"
       }
     },
     {
