@@ -652,9 +652,8 @@
       "source": "https://www.desdeparaguay.com/1080",
       "verifiedAt": "2026-11-02",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T01:11:34.992842+00:00"
       }
     },
     {
@@ -2869,8 +2868,9 @@
       "source": "https://www.desdeparaguay.com/unasur",
       "verifiedAt": "2026-11-20",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T17:10:05.596744+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T01:11:34.992842+00:00"
       }
     },
     {
@@ -6070,8 +6070,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T22:44:17.466046+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T01:11:34.992842+00:00"
       }
     },
     {
@@ -6597,9 +6598,8 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T00:42:25.429602+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T01:11:34.992842+00:00"
       }
     },
     {
@@ -6965,8 +6965,9 @@
       ],
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T09:44:18.925083+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T01:11:34.992842+00:00"
       }
     },
     {
@@ -7071,8 +7072,9 @@
       ],
       "verifiedAt": "2026-12-19",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T20:40:17.015378+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T01:11:34.992842+00:00"
       }
     },
     {
