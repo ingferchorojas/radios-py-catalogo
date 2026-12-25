@@ -1,0 +1,19 @@
+{
+  "baseCommit": "4b0da4098debeb3f7fecaf9ff63487378c06c5df",
+  "createdAt": "2026-12-25T21:45:32.810855+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-arapy",
+      "name": "Radio Arapy",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T21:45:31.641444+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
