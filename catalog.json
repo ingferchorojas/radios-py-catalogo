@@ -390,8 +390,9 @@
       "source": "https://www.desdeparaguay.com/680",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T03:43:15.043436+00:00"
       }
     },
     {
@@ -764,8 +765,9 @@
       "source": "https://www.desdeparaguay.com/anr",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-25T00:12:19.985908+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T03:43:15.043436+00:00"
       }
     },
     {
@@ -1888,8 +1890,9 @@
       "source": "https://www.desdeparaguay.com/universocde",
       "verifiedAt": "2026-12-24",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T10:40:24.061589+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T03:43:15.043436+00:00"
       }
     },
     {
@@ -3238,9 +3241,8 @@
       "source": "https://www.desdeparaguay.com/villaoliva",
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T03:14:44.800901+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T03:43:15.043436+00:00"
       }
     },
     {
@@ -5647,8 +5649,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T09:14:32.329231+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T03:43:15.043436+00:00"
       }
     },
     {
