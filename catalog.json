@@ -1681,8 +1681,9 @@
       "source": "https://www.desdeparaguay.com/atyra",
       "verifiedAt": "2026-12-23",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T16:43:31.980664+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-25T09:42:49.811400+00:00"
       }
     },
     {
@@ -6595,9 +6596,8 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T02:12:39.128061+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T09:42:49.811400+00:00"
       }
     },
     {
