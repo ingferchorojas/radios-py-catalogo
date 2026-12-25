@@ -6410,8 +6410,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-25T11:11:44.344325+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T23:15:38.872352+00:00"
       }
     },
     {

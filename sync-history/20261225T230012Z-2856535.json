@@ -1,0 +1,19 @@
+{
+  "baseCommit": "3e5488ba7eb70db14d99260e3da48cbce65d40ac",
+  "createdAt": "2026-12-25T23:15:40.004070+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-paisaje",
+      "name": "Radio Paisaje",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T23:15:38.872352+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
