@@ -2799,8 +2799,9 @@
       "source": "https://www.desdeparaguay.com/ciudad",
       "verifiedAt": "2026-12-22",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-19T21:45:42.359371+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T14:10:44.368430+00:00"
       }
     },
     {
@@ -2834,8 +2835,9 @@
       "source": "https://www.desdeparaguay.com/tapiracuai",
       "verifiedAt": "2026-12-22",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T14:10:44.368430+00:00"
       }
     },
     {
@@ -4372,8 +4374,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-14T22:16:38.923917+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T14:10:44.368430+00:00"
       }
     },
     {
@@ -5865,8 +5868,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T22:10:27.076130+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T14:10:44.368430+00:00"
       }
     },
     {
