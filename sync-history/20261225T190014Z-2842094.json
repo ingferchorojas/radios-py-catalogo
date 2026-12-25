@@ -1,0 +1,19 @@
+{
+  "baseCommit": "1edec4b273ec14e3854798522b465529ad8c00d5",
+  "createdAt": "2026-12-25T19:11:05.262872+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-sanroque",
+      "name": "Radio San Roque",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T19:11:04.174206+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
