@@ -1,0 +1,19 @@
+{
+  "baseCommit": "ce845aadb9dcb8c15597358b364c3fc09be0ad3f",
+  "createdAt": "2026-12-25T16:11:31.370678+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-amistad",
+      "name": "Radio Amistad",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T16:11:30.340943+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
