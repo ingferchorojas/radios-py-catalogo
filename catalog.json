@@ -3712,8 +3712,9 @@
       ],
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T09:14:32.329231+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T02:12:39.128061+00:00"
       }
     },
     {
@@ -3879,8 +3880,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T08:12:35.450824+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-25T02:12:39.128061+00:00"
       }
     },
     {
@@ -5315,8 +5317,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T09:14:32.329231+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T02:12:39.128061+00:00"
       }
     },
     {
@@ -5415,8 +5418,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T08:12:35.450824+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-25T02:12:39.128061+00:00"
       }
     },
     {
@@ -6284,8 +6288,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T11:09:26.087331+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T02:12:39.128061+00:00"
       }
     },
     {
@@ -6389,8 +6394,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T20:10:56.038528+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T02:12:39.128061+00:00"
       }
     },
     {
@@ -6573,8 +6579,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T08:42:48.315261+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T02:12:39.128061+00:00"
       }
     },
     {
