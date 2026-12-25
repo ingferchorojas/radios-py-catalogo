@@ -1,0 +1,18 @@
+{
+  "baseCommit": "22e0fab794d411215863f9633a015ac7006b360f",
+  "createdAt": "2026-12-25T20:45:36.539870+00:00",
+  "method": "Source-published links, two fresh-page audio confirmations; previous stations and streams retained",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-estrella",
+      "name": "Radio Estrella",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-25T20:45:35.515040+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}

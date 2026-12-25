@@ -6512,9 +6512,8 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T17:42:05.115977+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T20:45:35.515040+00:00"
       }
     },
     {
