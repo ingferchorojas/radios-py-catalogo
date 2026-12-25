@@ -2484,8 +2484,9 @@
       "source": "https://www.desdeparaguay.com/continental",
       "verifiedAt": "2026-12-20",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T21:43:57.058460+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T18:42:46.857073+00:00"
       }
     },
     {
@@ -2519,8 +2520,9 @@
       "source": "https://www.desdeparaguay.com/losangeles",
       "verifiedAt": "2026-12-20",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T10:40:24.061589+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T18:42:46.857073+00:00"
       }
     },
     {
@@ -2835,8 +2837,9 @@
       "source": "https://www.desdeparaguay.com/tapiracuai",
       "verifiedAt": "2026-12-22",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-25T15:41:47.353741+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-25T18:42:46.857073+00:00"
       }
     },
     {
@@ -3767,14 +3770,14 @@
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         },
         {
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         }
       ],
