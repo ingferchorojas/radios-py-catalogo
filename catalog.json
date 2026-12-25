@@ -890,19 +890,19 @@
           "url": "https://www.desdeparaguay.com/cardinalromance",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/transabcfm/transabcfm/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/transabcfm/transabcfm/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/cardinalromance"
         },
         {
           "url": "https://www.desdeparaguay.com/cardinalromance",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/transabcfm/transabcfm/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/transabcfm/transabcfm/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/cardinalromance"
         }
       ],
       "source": "https://www.desdeparaguay.com/cardinalromance",
-      "verifiedAt": "2026-12-22",
+      "verifiedAt": "2026-12-25",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-25T00:12:19.985908+00:00"
@@ -5008,9 +5008,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-25T05:42:27.370865+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T06:15:45.030381+00:00"
       }
     },
     {
@@ -5483,8 +5482,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T09:44:18.925083+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T06:15:45.030381+00:00"
       }
     },
     {
@@ -6629,8 +6629,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-25T01:11:34.992842+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-25T06:15:45.030381+00:00"
       }
     },
     {
