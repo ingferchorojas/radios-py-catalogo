@@ -1875,14 +1875,14 @@
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         },
         {
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         }
       ],
@@ -2751,19 +2751,19 @@
           "url": "https://www.desdeparaguay.com/saltosdelguaira",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movsaltosdelguaira/movsaltosdelguaira.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movsaltosdelguaira/movsaltosdelguaira.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/saltosdelguaira"
         },
         {
           "url": "https://www.desdeparaguay.com/saltosdelguaira",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movsaltosdelguaira/movsaltosdelguaira.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movsaltosdelguaira/movsaltosdelguaira.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/saltosdelguaira"
         }
       ],
       "source": "https://www.desdeparaguay.com/saltosdelguaira",
-      "verifiedAt": "2026-12-22",
+      "verifiedAt": "2026-12-25",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-23T21:11:42.358586+00:00"
@@ -2870,9 +2870,8 @@
       "source": "https://www.desdeparaguay.com/unasur",
       "verifiedAt": "2026-11-20",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T01:11:34.992842+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T12:10:34.520533+00:00"
       }
     },
     {
@@ -5469,9 +5468,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T06:15:45.030381+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-25T12:10:34.520533+00:00"
       }
     },
     {
