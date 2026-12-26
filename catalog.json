@@ -1789,9 +1789,8 @@
       "source": "https://www.desdeparaguay.com/caraguatay",
       "verifiedAt": "2026-12-24",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T04:43:28.533039+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T08:46:24.832334+00:00"
       }
     },
     {
@@ -3752,9 +3751,8 @@
       ],
       "verifiedAt": "2026-12-24",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T00:15:15.689318+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T08:46:24.832334+00:00"
       }
     },
     {
@@ -4694,9 +4692,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T05:12:59.017718+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T08:46:24.832334+00:00"
       }
     },
     {
@@ -5328,9 +5325,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T02:12:39.128061+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T08:46:24.832334+00:00"
       }
     },
     {
@@ -5429,9 +5425,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-26T04:17:33.891395+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T08:46:24.832334+00:00"
       }
     },
     {
@@ -5654,9 +5649,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T03:43:15.043436+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T08:46:24.832334+00:00"
       }
     },
     {
@@ -6148,9 +6142,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T05:12:59.017718+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T08:46:24.832334+00:00"
       }
     },
     {
@@ -7162,9 +7155,8 @@
       ],
       "verifiedAt": "2026-12-24",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T21:45:31.641444+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T08:46:24.832334+00:00"
       }
     }
   ],
