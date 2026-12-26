@@ -185,9 +185,8 @@
       "source": "https://mediosdelestado.gov.py/radios/",
       "verifiedAt": "2026-10-27",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T05:20:39.065867+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T11:43:34.654033+00:00"
       }
     },
     {
@@ -5909,9 +5908,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T22:44:33.835914+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T11:43:34.654033+00:00"
       }
     },
     {
@@ -6068,9 +6066,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T01:11:34.992842+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T11:43:34.654033+00:00"
       }
     },
     {
@@ -6413,9 +6410,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T05:42:27.370865+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T11:43:34.654033+00:00"
       }
     },
     {
