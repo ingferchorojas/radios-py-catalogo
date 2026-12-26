@@ -2084,19 +2084,19 @@
           "url": "https://www.desdeparaguay.com/kaaguazu",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movkaaguazu/movkaaguazu.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movkaaguazu/movkaaguazu.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/kaaguazu"
         },
         {
           "url": "https://www.desdeparaguay.com/kaaguazu",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movkaaguazu/movkaaguazu.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movkaaguazu/movkaaguazu.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/kaaguazu"
         }
       ],
       "source": "https://www.desdeparaguay.com/kaaguazu",
-      "verifiedAt": "2026-12-20",
+      "verifiedAt": "2026-12-26",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-21T08:45:19.466672+00:00"
@@ -2539,14 +2539,14 @@
           "url": "https://www.desdeparaguay.com/multiradio",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movmultiradio/movmultiradio.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movmultiradio/movmultiradio.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/multiradio"
         },
         {
           "url": "https://www.desdeparaguay.com/multiradio",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movmultiradio/movmultiradio.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movmultiradio/movmultiradio.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/multiradio"
         }
       ],
@@ -2574,19 +2574,19 @@
           "url": "https://www.desdeparaguay.com/yacyreta",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movyacyreta/movyacyreta.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movyacyreta/movyacyreta.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/yacyreta"
         },
         {
           "url": "https://www.desdeparaguay.com/yacyreta",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movyacyreta/movyacyreta.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movyacyreta/movyacyreta.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/yacyreta"
         }
       ],
       "source": "https://www.desdeparaguay.com/yacyreta",
-      "verifiedAt": "2026-12-22",
+      "verifiedAt": "2026-12-26",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-23T21:11:42.358586+00:00"
@@ -3390,19 +3390,19 @@
           "url": "https://www.desdeparaguay.com/1420",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/mov1420/mov1420.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/mov1420/mov1420.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/1420"
         },
         {
           "url": "https://www.desdeparaguay.com/1420",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/mov1420/mov1420.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/mov1420/mov1420.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/1420"
         }
       ],
       "source": "https://www.desdeparaguay.com/1420",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-26",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-24T08:42:48.315261+00:00"
@@ -3474,9 +3474,8 @@
       "source": "https://www.desdeparaguay.com/portaldelchaco",
       "verifiedAt": "2026-12-26",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T17:12:12.437062+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T18:19:07.641619+00:00"
       }
     },
     {
@@ -3680,8 +3679,9 @@
       ],
       "verifiedAt": "2026-12-24",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T06:33:31.484234+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T18:19:07.641619+00:00"
       }
     },
     {
@@ -3901,9 +3901,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T17:12:12.437062+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T18:19:07.641619+00:00"
       }
     },
     {
@@ -5787,8 +5786,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T09:43:37.702757+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T18:19:07.641619+00:00"
       }
     },
     {
@@ -5861,8 +5861,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T10:14:40.947292+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T18:19:07.641619+00:00"
       }
     },
     {
@@ -6782,8 +6783,9 @@
       ],
       "verifiedAt": "2026-12-17",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T09:14:14.204764+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T18:19:07.641619+00:00"
       }
     },
     {
