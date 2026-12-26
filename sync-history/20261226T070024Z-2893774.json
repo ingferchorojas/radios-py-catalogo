@@ -1,0 +1,113 @@
+{
+  "baseCommit": "d0e3c7b5502bd4c1d29237c7d3bbaf394ecb2652",
+  "createdAt": "2026-12-26T07:16:32.126898+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "id": "dsd-centro",
+      "name": "Centro",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/centro",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/movcentro/movcentro.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/centro"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-26",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-650",
+      "name": "La Tribu",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T07:16:30.932938+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1120",
+      "name": "La Tribu Deport",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T07:16:30.932938+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-anr",
+      "name": "ANR",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T07:16:30.932938+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-camara",
+      "name": "Cámara",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T07:16:30.932938+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-universocde",
+      "name": "Universo",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T07:16:30.932938+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-evolucion",
+      "name": "Evolución",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T07:16:30.932938+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-centro",
+      "name": "Centro",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T07:16:30.932938+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-caronay",
+      "name": "Radio Caronay",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T07:16:30.932938+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
