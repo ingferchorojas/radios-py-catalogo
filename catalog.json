@@ -2560,8 +2560,9 @@
       "source": "https://www.desdeparaguay.com/multiradio",
       "verifiedAt": "2026-12-26",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T16:41:51.488058+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T20:49:00.437989+00:00"
       }
     },
     {
@@ -3482,8 +3483,9 @@
       "source": "https://www.desdeparaguay.com/portaldelchaco",
       "verifiedAt": "2026-12-26",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T18:19:07.641619+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T20:49:00.437989+00:00"
       }
     },
     {
@@ -3752,8 +3754,9 @@
       ],
       "verifiedAt": "2026-12-26",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T08:46:24.832334+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T20:49:00.437989+00:00"
       }
     },
     {
@@ -3860,7 +3863,12 @@
           "source": "https://radiosdeparaguay.com.py/ciudad-fm-98-9/"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T20:49:00.437989+00:00"
+      }
     },
     {
       "id": "rdp-digital",
@@ -3962,8 +3970,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-25T23:45:17.279076+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-26T20:49:00.437989+00:00"
       }
     },
     {
@@ -5795,9 +5804,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T18:19:07.641619+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T20:49:00.437989+00:00"
       }
     },
     {
@@ -6559,8 +6567,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T07:46:40.948763+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T20:49:00.437989+00:00"
       }
     },
     {
