@@ -355,9 +355,8 @@
       "source": "https://www.desdeparaguay.com/780",
       "verifiedAt": "2026-11-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T19:18:38.603611+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
       }
     },
     {
@@ -620,8 +619,9 @@
       "source": "https://www.desdeparaguay.com/1000",
       "verifiedAt": "2026-11-02",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T09:14:29.020711+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
       }
     },
     {
@@ -730,9 +730,8 @@
       "source": "https://www.desdeparaguay.com/amor",
       "verifiedAt": "2026-11-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T19:18:38.603611+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
       }
     },
     {
@@ -1117,9 +1116,8 @@
       "source": "https://www.desdeparaguay.com/exclusiva",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T19:18:38.603611+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
       }
     },
     {
@@ -1224,8 +1222,9 @@
       "source": "https://www.desdeparaguay.com/go",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T20:10:56.038528+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
       }
     },
     {
@@ -1330,9 +1329,8 @@
       "source": "https://www.desdeparaguay.com/memories",
       "verifiedAt": "2026-11-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T19:18:38.603611+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
       }
     },
     {
@@ -1366,8 +1364,9 @@
       "source": "https://www.desdeparaguay.com/mix",
       "verifiedAt": "2026-11-02",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T17:11:04.943425+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
       }
     },
     {
@@ -1401,9 +1400,8 @@
       "source": "https://www.desdeparaguay.com/nihongakko",
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T19:18:38.603611+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
       }
     },
     {
@@ -1508,8 +1506,9 @@
       "source": "https://www.desdeparaguay.com/romance",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T19:17:19.785563+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
       }
     },
     {
@@ -1613,8 +1612,9 @@
       "source": "https://www.desdeparaguay.com/vibras",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-17T22:13:48.645645+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
       }
     },
     {
@@ -1634,14 +1634,14 @@
           "url": "https://www.desdeparaguay.com/sanandres",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movsanandres/movsanandres.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movsanandres/movsanandres.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/sanandres"
         },
         {
           "url": "https://www.desdeparaguay.com/sanandres",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movsanandres/movsanandres.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movsanandres/movsanandres.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/sanandres"
         },
         {
@@ -1651,7 +1651,7 @@
         }
       ],
       "source": "https://www.desdeparaguay.com/sanandres",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-26",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-19T13:52:16.418234+00:00"
@@ -1779,19 +1779,19 @@
           "url": "https://www.desdeparaguay.com/caraguatay",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movcaraguatay/movcaraguatay.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movcaraguatay/movcaraguatay.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/caraguatay"
         },
         {
           "url": "https://www.desdeparaguay.com/caraguatay",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movcaraguatay/movcaraguatay.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movcaraguatay/movcaraguatay.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/caraguatay"
         }
       ],
       "source": "https://www.desdeparaguay.com/caraguatay",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-26",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-26T08:46:24.832334+00:00"
@@ -1950,19 +1950,19 @@
           "url": "https://www.desdeparaguay.com/aquidaban",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movaquidaban/movaquidaban.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movaquidaban/movaquidaban.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/aquidaban"
         },
         {
           "url": "https://www.desdeparaguay.com/aquidaban",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movaquidaban/movaquidaban.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movaquidaban/movaquidaban.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/aquidaban"
         }
       ],
       "source": "https://www.desdeparaguay.com/aquidaban",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-26",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-23T11:12:20.158003+00:00"
@@ -2406,19 +2406,19 @@
           "url": "https://www.desdeparaguay.com/evolucion",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/evolucion"
         },
         {
           "url": "https://www.desdeparaguay.com/evolucion",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/evolucion"
         }
       ],
       "source": "https://www.desdeparaguay.com/evolucion",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-26",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-26T07:16:30.932938+00:00"
@@ -2476,19 +2476,19 @@
           "url": "https://www.desdeparaguay.com/continental",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movcontinental/movcontinental.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movcontinental/movcontinental.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/continental"
         },
         {
           "url": "https://www.desdeparaguay.com/continental",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movcontinental/movcontinental.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movcontinental/movcontinental.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/continental"
         }
       ],
       "source": "https://www.desdeparaguay.com/continental",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-26T00:46:38.217842+00:00"
@@ -3719,8 +3719,9 @@
       ],
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T19:48:44.053077+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
       }
     },
     {
@@ -5197,9 +5198,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T17:42:31.766860+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
       }
     },
     {
@@ -5682,8 +5682,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T09:14:14.204764+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
       }
     },
     {
@@ -5778,8 +5779,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T08:42:48.315261+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
       }
     },
     {
@@ -7100,8 +7102,9 @@
       ],
       "verifiedAt": "2026-12-19",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T17:12:12.437062+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
       }
     },
     {
