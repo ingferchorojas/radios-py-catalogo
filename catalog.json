@@ -7156,5 +7156,3061 @@
         "checkedAt": "2026-12-25T21:45:31.641444+00:00"
       }
     }
+  ],
+  "thematicStations": [
+    {
+      "id": "tema-80s80s-web",
+      "name": "80s80s · Clásicos",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Éxitos"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/5751bf51-9fb8-43b4-a246-c756d9695208/600x600_80s80s_colored.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/web/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/web/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-pop",
+      "name": "90s90s · Clásicos",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Éxitos"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/9f62bd44-ae35-48c2-beaa-edf328aa7acc/90s90s_hits_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/pop/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/pop/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-70s",
+      "name": "181.FM · Super 70s",
+      "band": "Online",
+      "categories": [
+        "Años 70",
+        "Éxitos"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-70s_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-70s_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-2000er-hits",
+      "name": "Antenne Bayern · Hits 2000",
+      "band": "Online",
+      "categories": [
+        "Años 2000",
+        "Éxitos"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/7320/streamlogo_2000er_aby-v1.jpg/2822de3a14b9c987.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/2000er-hits/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/2000er-hits/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-2010er-hits",
+      "name": "Antenne Bayern · Hits 2010",
+      "band": "Online",
+      "categories": [
+        "Años 2010",
+        "Éxitos"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/7326/streamlogo_2010er_aby-v1.jpg/d3e47ece9e7201f4.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/2010er-hits/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/2010er-hits/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-70errock",
+      "name": "Radio BOB · Rock 70",
+      "band": "Online",
+      "categories": [
+        "Años 70",
+        "Rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/0ff6c79f-8e20-449d-9c34-b22643aec716/bob_70er-rock_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/70errock/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/70errock/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-2000er",
+      "name": "Radio BOB · Rock 2000",
+      "band": "Online",
+      "categories": [
+        "Años 2000",
+        "Rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/4e0fa665-6c43-413d-b797-fa261e34e78d/bob_2000er-rock_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/2000er/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/2000er/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-rock",
+      "name": "80s80s · Rock",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/3f092703-6f60-4a6c-8fda-ec0d3b46b512/80s80s_rock_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/rock/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/rock/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-rock",
+      "name": "90s90s · Rock",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/46e5ae06-1f91-4c73-8890-9e5b663c21b5/90s90s_rock-de_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/rock/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/rock/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-love",
+      "name": "80s80s · Love",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Románticas"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/ea20b0fe-dd3f-4c4f-9f9a-8a95547d17b4/600x600_80s80s-Love_colored.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/love/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/love/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-love",
+      "name": "90s90s · Love Songs",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Románticas"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/c5b55d37-ba5a-4dee-9fbc-57bf2911d7ec/90s90s_lovesongs_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/love/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/love/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-dance",
+      "name": "80s80s · Dance",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Dance"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/5d3ec7cb-574d-4388-8d96-57a1e129ae58/80s80s_dance_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/dance/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/dance/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-danceradio",
+      "name": "90s90s · Dance",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Dance"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/c50f7c1d-64d6-41c8-973c-23fe3f0fa4e5/90s90s_90s90s-dance-radio_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/danceradio/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/danceradio/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-synthiepop",
+      "name": "80s80s · Synthpop",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Pop"
+      ],
+      "logo": null,
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/synthiepop/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/synthiepop/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-eurodance",
+      "name": "90s90s · Eurodance",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Dance"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/8b4ce81f-3d7a-44bb-b7fc-41357d5a2fc7/90s90s_dance_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/eurodance/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/eurodance/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-italohits",
+      "name": "80s80s · Italo Hits",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Disco"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/cb481651-1d9d-4f4d-b80e-9c52bbaa11fd/80s80s_italodisco_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/italohits/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/italohits/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-grunge",
+      "name": "90s90s · Grunge",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/e33c5243-7cf8-4299-91e4-ac7fb4bf9809/90s90s_grunge_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/grunge/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/grunge/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-italodiscomix",
+      "name": "80s80s · Italo Disco Mix",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Disco"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/7deecc18-5ee7-418a-9b33-1428c7b3c39a/80s80s_italoMix_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/italodiscomix/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/italodiscomix/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-britpop",
+      "name": "90s90s · Britpop",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Pop"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/638050b0-4f49-4170-b5fc-526326ce5297/90s90s_britpop_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/britpop/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/britpop/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-hiphop",
+      "name": "80s80s · Hip Hop",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Hip hop"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/76538329-4f36-48ae-994f-42f945e3d7c5/80s80s_hiphop_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/hiphop/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/hiphop/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-hiphop",
+      "name": "90s90s · Hip Hop",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Hip hop"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/e5ecca6b-ef34-449a-9866-db0220133f4f/90s90s_hiphoprap_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/hiphop/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/hiphop/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-reggae",
+      "name": "80s80s · Reggae",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Reggae"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/8627b77a-cf3d-43f0-a545-90b3b28d8ef3/80s80s_reggae_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/reggae/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/reggae/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-house",
+      "name": "90s90s · House",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Electrónica"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/9fa085cd-2f0b-41f3-8ac5-831a1009f072/90s90s_house_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/house/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/house/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-romanticrock",
+      "name": "80s80s · Romantic Rock",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Rock",
+        "Románticas"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/3bd3187d-4b25-41e9-b990-74deced3b090/80s80s_romanticRock_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/romanticrock/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/romanticrock/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-ibiza",
+      "name": "90s90s · Ibiza",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Electrónica"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/2955165d-f324-4c54-a174-00efaeb71ce5/90s90s_ibiza_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/ibiza/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/ibiza/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-soul",
+      "name": "80s80s · Soul",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Soul"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/69496702-7f03-49ec-8cb5-be0d494f8652/80s80s_funksoul_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/soul/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/soul/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-inthemix",
+      "name": "90s90s · In the Mix",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Remixes"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/5b5ec1bb-46df-4176-a714-4ac17a5471b3/90s90s_inthemix_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/inthemix/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/inthemix/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-soulballads",
+      "name": "80s80s · Soul Ballads",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Soul",
+        "Románticas"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/12bee285-70ec-4d8a-8eac-110b9cce3c70/80s80s_soulBallads_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/soulballads/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/soulballads/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-main",
+      "name": "90s90s · Club Hits",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Fiesta"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/5a374ba0-ee67-45f8-8a65-35c7c1da641e/90s90s_clubhits_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/main/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/main/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-alternative",
+      "name": "80s80s · Alternative",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/d2644373-fbab-4915-8ec9-20400de86103/80s80s_alternative_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/alternative/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/alternative/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-reggae",
+      "name": "90s90s · Reggae",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Reggae"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/ecd51426-6159-4f5a-8172-2e7d799b16a4/90s90s_reggae_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/reggae/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/reggae/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-breakdance",
+      "name": "80s80s · Breakdance",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Dance"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/c5b0f829-66fb-43e3-989c-aa7d4239510b/80s80s_breakdance_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/breakdance/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/breakdance/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-rnb",
+      "name": "90s90s · R&B",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "R&B"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/013db4d8-25be-4280-9d34-a36356f581dd/90s90s_blackrnb_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/rnb/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/rnb/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-darkwave",
+      "name": "80s80s · Dark Wave",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Alternativa"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/1e37e27d-da9d-44ba-9fa3-1aaa38c7ca7a/80s80s_dark-wave_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/darkwave/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/darkwave/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-rnbballads",
+      "name": "90s90s · R&B Ballads",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "R&B",
+        "Románticas"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/4a440104-5a12-4c44-a1de-3ef706c91852/90s90s_rnb-ballads_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/rnbballads/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/rnbballads/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-wave",
+      "name": "80s80s · Wave",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Alternativa"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/1d46553b-ed19-4d91-a1df-13ba2ad0561f/80s80s_wave_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/wave/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/wave/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-techno",
+      "name": "90s90s · Techno",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Electrónica"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/859c380a-da20-4341-9f30-1a5329a02d3e/90s90s_techno_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/techno/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/techno/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-freestyle",
+      "name": "80s80s · Freestyle",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Dance"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/42a4f61c-ff9f-484e-8426-3c8b17887a70/80s80s_freestyle_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/freestyle/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/freestyle/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-trance",
+      "name": "90s90s · Trance",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Electrónica"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/ea60b1d0-89f0-4f1d-bda0-4c997ff77a6b/90s90s_trance_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/trance/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/trance/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-maxis",
+      "name": "80s80s · Maxis",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Remixes"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/fd1795a8-8c47-416a-a399-dba44d8edec2/80s80s_maxis_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/maxis/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/maxis/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-rave",
+      "name": "90s90s · Rave",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Electrónica"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/053737b7-9576-4bdd-8e50-0838b3d9de24/90s90s_rave_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/RAVE/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/RAVE/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-mix",
+      "name": "80s80s · In the Mix",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Remixes"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/cd36ecf4-ec13-4d9c-bee1-bf6a57733e0f/80s80s_inthemix_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/mix/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/mix/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-boygroup",
+      "name": "90s90s · Boy Bands",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Pop"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/e300c95c-696d-453c-8c7b-c42b12773987/90s90s_boygroups_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/boygroup/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/boygroup/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-party",
+      "name": "80s80s · Party Hits",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Fiesta"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/ad250cd8-2749-4de8-af74-d3cb7f0aa1a6/80s80s_party_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/party/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/party/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-chillout",
+      "name": "90s90s · Chill Out",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Relax"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/27fa2afa-408d-4914-8300-e8d40436eeac/90s90s_chill-out_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/chillout/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/chillout/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-summerhits",
+      "name": "80s80s · Summer Hits",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Fiesta"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/c18bedc5-6fd4-40f8-bb91-304970511f18/80s80s_summer_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/summerhits/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/summerhits/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-dinnerparty",
+      "name": "90s90s · Dinner Party",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Relax"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/2abb1fc8-d3fb-4f95-b05b-4807218d95d7/90s90s_dinnerparty_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/dinnerparty/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/dinnerparty/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-techno",
+      "name": "80s80s · Techno",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Electrónica"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/31657dc5-bcbf-4767-97e3-b2901e5f486f/80s80s_techno_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/techno/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/techno/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-90s90s-sommerhits",
+      "name": "90s90s · Summer Hits",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Fiesta"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/3a8a4ec4-e621-4a45-9f81-c9d9d1ff47f1/90s90s_sommerhits_1x1_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/90s90s-sommerhits/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/90s90s-sommerhits/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-yachtrock",
+      "name": "80s80s · Yacht Rock",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/1ea51088-c836-4c6e-a3b3-17e2456a08b6/80s80s_yachtRock_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/yachtrock/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/yachtrock/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-loveparade",
+      "name": "90s90s · Love Parade",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Electrónica"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/8a6612de-d8f7-474e-8086-357eaa5fb2b9/90s90s_loveparade_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/loveparade/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/loveparade/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-livemusic",
+      "name": "80s80s · En concierto",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "En vivo"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/f24488fb-9562-45a0-9f1f-b04a4cc294ea/80s80s_live_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/livemusic/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/livemusic/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-mayday",
+      "name": "90s90s · Mayday",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Electrónica"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/b697243d-3639-45ba-82b5-99023d7ce4a3/90s90s_mayday_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/mayday/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/mayday/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-80s80s-dinnerparty",
+      "name": "80s80s · Dinner Party",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Relax"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/bf296515-784c-4974-9a8e-dcfd28e4e63a/80s80s_dinnerparty_600x600.png",
+      "website": "https://www.80s80s.de/",
+      "streams": [
+        {
+          "url": "https://streams.80s80s.de/dinnerparty/mp3-128/streams.80s80s.de/",
+          "format": "mp3",
+          "source": "https://streams.80s80s.de/"
+        },
+        {
+          "url": "https://streams.80s80s.de/dinnerparty/aac-64/streams.80s80s.de/",
+          "format": "aac",
+          "source": "https://streams.80s80s.de/"
+        }
+      ],
+      "source": "https://streams.80s80s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-90s90s-90s00s",
+      "name": "90s90s · 90 y 2000",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Éxitos",
+        "Años 2000"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/22e1524a-301a-4d98-93ac-356c31989664/90s90s_90s00s_600x600.png",
+      "website": "https://www.90s90s.de/",
+      "streams": [
+        {
+          "url": "https://streams.90s90s.de/90s00s/mp3-128/streams.90s90s.de/",
+          "format": "mp3",
+          "source": "https://streams.90s90s.de/"
+        },
+        {
+          "url": "https://streams.90s90s.de/90s00s/aac-64/streams.90s90s.de/",
+          "format": "aac",
+          "source": "https://streams.90s90s.de/"
+        }
+      ],
+      "source": "https://streams.90s90s.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-awesome80s",
+      "name": "181.FM · Awesome 80's",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Éxitos"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-awesome80s_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-awesome80s_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-star90s",
+      "name": "181.FM · Star 90's",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Éxitos"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-star90s_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-star90s_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-70er-hits",
+      "name": "Antenne Bayern · Hits 70",
+      "band": "Online",
+      "categories": [
+        "Años 70",
+        "Éxitos"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/7306/streamlogo_70er_aby-v1.jpg/76697d52c4a6e358.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/70er-hits/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/70er-hits/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-antenne-bayern-70er-rock",
+      "name": "Antenne Bayern · Rock 70",
+      "band": "Online",
+      "categories": [
+        "Años 70",
+        "Rock"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/13897/streamlogo_70er_rock_aby_neu_2000x2000-v1.jpg/3f74fbde5c63db5c.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/antenne-bayern-70er-rock/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/antenne-bayern-70er-rock/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-antenne-bayern-80er-disco-hits",
+      "name": "Antenne Bayern · Disco 80",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Disco"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/13898/streamlogo_80er_disco_hits_aby_neu_2000x2000-v1.jpg/3d562d91970e799a.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/antenne-bayern-80er-disco-hits/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/antenne-bayern-80er-disco-hits/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-antenne-bayern-90er-eurodance",
+      "name": "Antenne Bayern · Eurodance 90",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Dance"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/13904/streamlogo_90er_eurodance_aby_neu_2000x2000-v1.jpg/5a76a2aa69b4677b.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/antenne-bayern-90er-eurodance/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/antenne-bayern-90er-eurodance/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-lite80s",
+      "name": "181.FM · Lite 80's",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Relax"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-lite80s_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-lite80s_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-lite90s",
+      "name": "181.FM · Lite 90's",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Relax"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-lite90s_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-lite90s_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-80scountry",
+      "name": "181.FM · 80's Country",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Country"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-80scountry_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-80scountry_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-90scountry",
+      "name": "181.FM · 90's Country",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Country"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-90scountry_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-90scountry_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-80sliternb",
+      "name": "181.FM · 80's Lite RnB",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "R&B",
+        "Relax"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-80sliternb_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-80sliternb_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-90sliternb",
+      "name": "181.FM · 90's Lite RnB",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "R&B",
+        "Relax"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-90sliternb_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-90sliternb_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-80srnb",
+      "name": "181.FM · 80's RnB",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "R&B"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-80srnb_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-80srnb_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-90srnb",
+      "name": "181.FM · 90's RnB",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "R&B"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-90srnb_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-90srnb_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-hairband",
+      "name": "181.FM · 80's Hairband",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Rock",
+        "Metal"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-hairband_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-hairband_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-90salt",
+      "name": "181.FM · 90's Alternative",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Alternativa",
+        "Rock"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-90salt_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-90salt_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-90sdance",
+      "name": "181.FM · 90's Dance",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Dance"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-90sdance_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-90sdance_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-bob-80srock",
+      "name": "Radio BOB · Rock 80",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/fa276a13-3a7b-445a-a009-771ad6b76e9d/bob_80er-rock_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-80srock/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-80srock/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-bob-90srock",
+      "name": "Radio BOB · Rock 90",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/b6e87ae1-8551-4155-8478-7f5993405fa0/bob_90er-rock_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-90srock/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-90srock/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-80er-kulthits",
+      "name": "Antenne Bayern · Hits 80",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Éxitos"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/7/streamlogo_80er_aby-v1.jpg/cfc6a367ec3068d4.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/80er-kulthits/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/80er-kulthits/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-90er-hits",
+      "name": "Antenne Bayern · Hits 90",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Éxitos"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/7311/streamlogo_90er_aby-v1.jpg/602f6579992139be.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/90er-hits/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/90er-hits/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-antenne-bayern-80er-party",
+      "name": "Antenne Bayern · Fiesta 80",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Fiesta"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/13900/streamlogo_80er_party_aby_neu_2000x2000-v1.jpg/4b349c3f9f5a4122.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/antenne-bayern-80er-party/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/antenne-bayern-80er-party/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-antenne-bayern-90er-party",
+      "name": "Antenne Bayern · Fiesta 90",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Fiesta"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/13907/streamlogo_90er_party_aby_neu_2000x2000-v1.jpg/4f42c8f02075c4be.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/antenne-bayern-90er-party/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/antenne-bayern-90er-party/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-antenne-bayern-80er-rock",
+      "name": "Antenne Bayern · Rock 80",
+      "band": "Online",
+      "categories": [
+        "Años 80",
+        "Rock"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/13901/streamlogo_80er_rock_aby_neu_2000x2000-v1.jpg/da946c39675fd30b.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/antenne-bayern-80er-rock/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/antenne-bayern-80er-rock/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-antenne-bayern-90er-rock",
+      "name": "Antenne Bayern · Rock 90",
+      "band": "Online",
+      "categories": [
+        "Años 90",
+        "Rock"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/13908/streamlogo_90er_rock_aby_neu_2000x2000-v1.jpg/8b8e9735a1434638.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/antenne-bayern-90er-rock/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/antenne-bayern-90er-rock/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-greatoldies",
+      "name": "181.FM · Classic Hits",
+      "band": "Online",
+      "categories": [
+        "Clásicos",
+        "Éxitos"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-greatoldies_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-greatoldies_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-goodtime",
+      "name": "181.FM · Good Time Oldies",
+      "band": "Online",
+      "categories": [
+        "Clásicos",
+        "Pop"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-goodtime_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-goodtime_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-mellow",
+      "name": "181.FM · Mellow Gold",
+      "band": "Online",
+      "categories": [
+        "Clásicos",
+        "Relax"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-mellow_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-mellow_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-soul",
+      "name": "181.FM · Soul",
+      "band": "Online",
+      "categories": [
+        "Soul",
+        "Clásicos"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-soul_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-soul_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-beatles",
+      "name": "181.FM · The Beatles",
+      "band": "Online",
+      "categories": [
+        "Clásicos",
+        "Rock"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-beatles_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-beatles_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-oldie-antenne",
+      "name": "Antenne Bayern · Oldies",
+      "band": "Online",
+      "categories": [
+        "Clásicos",
+        "Éxitos"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/172254/80er90er-oldie-logo-digital-quadrat-ohne-outline-2000x2000-v1.png/c957ea785e29792f.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/oldie-antenne/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/oldie-antenne/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-heart",
+      "name": "181.FM · The Heart",
+      "band": "Online",
+      "categories": [
+        "Románticas",
+        "Pop"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-heart_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-heart_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-lovesongs",
+      "name": "Antenne Bayern · Love Songs",
+      "band": "Online",
+      "categories": [
+        "Románticas",
+        "Pop"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/5275/streamlogo_love_songs_aby-v1.jpg/0c8128f6ecd9b7f3.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/lovesongs/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/lovesongs/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-bob-kuschelrock",
+      "name": "Radio BOB · Rock romántico",
+      "band": "Online",
+      "categories": [
+        "Románticas",
+        "Rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/1c24d14e-8e03-4a5d-8584-949d0377a9b4/bob_kuschelrock_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-kuschelrock/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-kuschelrock/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-antenne-bayern-italo-hits",
+      "name": "Antenne Bayern · Italo Hits",
+      "band": "Online",
+      "categories": [
+        "Pop",
+        "Italia"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/13909/streamlogo_italo_hits_aby_neu_2000x2000-v1.jpg/5730e542030ef66d.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/antenne-bayern-italo-hits/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/antenne-bayern-italo-hits/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-jazzmix",
+      "name": "181.FM · Jazz Mix",
+      "band": "Online",
+      "categories": [
+        "Jazz",
+        "Instrumental"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-jazzmix_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-jazzmix_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-vocals",
+      "name": "181.FM · Vocal Jazz",
+      "band": "Online",
+      "categories": [
+        "Jazz",
+        "Vocal"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-vocals_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-vocals_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-bebop",
+      "name": "181.FM · BeBop Jazz",
+      "band": "Online",
+      "categories": [
+        "Jazz",
+        "Bebop"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-bebop_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-bebop_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-fusionjazz",
+      "name": "181.FM · Fusion Jazz",
+      "band": "Online",
+      "categories": [
+        "Jazz",
+        "Fusión"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-fusionjazz_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-fusionjazz_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-acidjazz",
+      "name": "181.FM · Acid Jazz",
+      "band": "Online",
+      "categories": [
+        "Jazz",
+        "Acid jazz"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-acidjazz_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-acidjazz_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-classicaljazz",
+      "name": "181.FM · Classical Jazz",
+      "band": "Online",
+      "categories": [
+        "Jazz",
+        "Clásicos"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-classicaljazz_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-classicaljazz_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-classical",
+      "name": "181.FM · Classical Music",
+      "band": "Online",
+      "categories": [
+        "Clásica",
+        "Instrumental"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-classical_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-classical_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-classicalguitar",
+      "name": "181.FM · Classical Guitar",
+      "band": "Online",
+      "categories": [
+        "Clásica",
+        "Guitarra"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-classicalguitar_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-classicalguitar_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-blues",
+      "name": "181.FM · True Blues",
+      "band": "Online",
+      "categories": [
+        "Blues",
+        "Clásicos"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-blues_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-blues_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-blues",
+      "name": "Radio BOB · Blues",
+      "band": "Online",
+      "categories": [
+        "Blues",
+        "Rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/014b6d15-addc-42ac-b1bd-f457ba0d4544/bob_blues_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/blues/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/blues/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-coffee",
+      "name": "Antenne Bayern · Coffee",
+      "band": "Online",
+      "categories": [
+        "Relax",
+        "Café"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/7265/streamlogo_coffee_music_aby-v1.jpg/69cd3fe35a7d4b13.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/coffee/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/coffee/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-lounge",
+      "name": "Antenne Bayern · Lounge",
+      "band": "Online",
+      "categories": [
+        "Relax",
+        "Lounge"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/196725/streamlogo-weihnachts-lounge-aby-neu-2026-v1.jpg/10bea2a41ca76be8.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/lounge/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/lounge/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-chillout",
+      "name": "Antenne Bayern · Chillout",
+      "band": "Online",
+      "categories": [
+        "Relax",
+        "Electrónica"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/150227/digital-2000w-v1.jpg/d04a4cbaec7f3e78.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/chillout/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/chillout/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-relax",
+      "name": "Antenne Bayern · Relax",
+      "band": "Online",
+      "categories": [
+        "Relax",
+        "Música suave"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/7388/streamlogo_relax_aby-v1.jpg/adaba5c10d0e5e7e.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/relax/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/relax/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-chilled",
+      "name": "181.FM · Chilled Out",
+      "band": "Online",
+      "categories": [
+        "Relax",
+        "Electrónica"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-chilled_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-chilled_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-workout-hits",
+      "name": "Antenne Bayern · Workout",
+      "band": "Online",
+      "categories": [
+        "Entrenamiento",
+        "Éxitos"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/72791/streamlogo-workout-mix-aby-neu-v1.jpg/2a2e846ec6b0ec26.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/workout-hits/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/workout-hits/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-bob-chillout",
+      "name": "Radio BOB · Unplugged",
+      "band": "Online",
+      "categories": [
+        "Rock",
+        "Acústico",
+        "Relax"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/9d13582a-cd3f-4967-951f-971a95fa1db3/bob_unplugged_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-chillout/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-chillout/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-bob-classicrock",
+      "name": "Radio BOB · Classic Rock",
+      "band": "Online",
+      "categories": [
+        "Rock",
+        "Clásicos"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/fb9ed0c6-59b5-45d7-8291-2b1446312c9e/bob_classic-rock_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-classicrock/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-classicrock/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-bob-alternative",
+      "name": "Radio BOB · Alternative",
+      "band": "Online",
+      "categories": [
+        "Rock",
+        "Alternativa"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/8d7c9337-c0ac-4e99-bc02-c6f0ea532799/bob_alternative-rock_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-alternative/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-alternative/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-bob-grunge",
+      "name": "Radio BOB · Grunge",
+      "band": "Online",
+      "categories": [
+        "Rock",
+        "Grunge"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/8b8a961d-5bd9-4246-b3f8-ce96d4d98fef/bob_grunge_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-grunge/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-grunge/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-bob-rockabilly",
+      "name": "Radio BOB · Rockabilly",
+      "band": "Online",
+      "categories": [
+        "Rock",
+        "Clásicos"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/432107b8-c513-44e1-b202-e29631ce5450/bob_rockabilly_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-rockabilly/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-rockabilly/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-bob-queen",
+      "name": "Radio BOB · Queen",
+      "band": "Online",
+      "categories": [
+        "Rock",
+        "Clásicos"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/f974334b-eb05-4be8-b146-ccc34a3773b0/bob_queen_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-queen/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-queen/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-bob-acdc",
+      "name": "Radio BOB · AC/DC",
+      "band": "Online",
+      "categories": [
+        "Rock",
+        "Hard rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/4f8b0787-f14c-4690-bac5-2508b10c8262/bob_acdc_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-acdc/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-acdc/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-bob-ironmaiden",
+      "name": "Radio BOB · Iron Maiden",
+      "band": "Online",
+      "categories": [
+        "Metal",
+        "Rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/57b22e69-c906-4d72-b377-39c4708bdb4a/600x600px.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-ironmaiden/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-ironmaiden/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-bob-hardrock",
+      "name": "Radio BOB · Hard Rock",
+      "band": "Online",
+      "categories": [
+        "Rock",
+        "Hard rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/ee8d57e9-66b8-4d8a-8553-80412bf2280e/bob_hardrock_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-hardrock/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-hardrock/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-bob-metal",
+      "name": "Radio BOB · Metal",
+      "band": "Online",
+      "categories": [
+        "Metal",
+        "Rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/125c4672-4b20-4909-98a2-0c245a585322/bob_metal_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-metal/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-metal/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-bob-punk",
+      "name": "Radio BOB · Punk",
+      "band": "Online",
+      "categories": [
+        "Punk",
+        "Rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/9e1500fd-0f59-4671-9b6f-00b87eea66fa/bob_punk_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-punk/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-punk/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-aby-classic-rock-live",
+      "name": "Antenne Bayern · Classic Rock Live",
+      "band": "Online",
+      "categories": [
+        "Rock",
+        "En vivo"
+      ],
+      "logo": "https://www.antenne.de/media/cache/3/version/7270/streamlogo_classic_rock_aby-v1.jpg/3731b9398d656818.jpg",
+      "website": "https://www.antenne.de/",
+      "streams": [
+        {
+          "url": "https://stream.antenne.de/classic-rock-live/stream/mp3",
+          "format": "mp3",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        },
+        {
+          "url": "https://stream.antenne.de/classic-rock-live/stream/aacp",
+          "format": "aac",
+          "source": "https://www.antenne.de/programm/empfang/webradio"
+        }
+      ],
+      "source": "https://www.antenne.de/programm/empfang/webradio",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-rb-country",
+      "name": "Radio BOB · Country",
+      "band": "Online",
+      "categories": [
+        "Country",
+        "Rock"
+      ],
+      "logo": "https://agginfo.quantumcast.cloud/m/rc/branding/68bc7873-6a3c-4745-9067-418d0764a906/bob_country_600x600.png",
+      "website": "https://www.radiobob.de/",
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/country/mp3-128/streams.radiobob.de/",
+          "format": "mp3",
+          "source": "https://streams.radiobob.de/"
+        },
+        {
+          "url": "https://streams.radiobob.de/country/aac-64/streams.radiobob.de/",
+          "format": "aac",
+          "source": "https://streams.radiobob.de/"
+        }
+      ],
+      "source": "https://streams.radiobob.de/",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-realcountry",
+      "name": "181.FM · Real Country",
+      "band": "Online",
+      "categories": [
+        "Country",
+        "Clásicos"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-realcountry_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-realcountry_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-frontporch",
+      "name": "181.FM · Front Porch",
+      "band": "Online",
+      "categories": [
+        "Country",
+        "Bluegrass"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-frontporch_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-frontporch_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-oldschool",
+      "name": "181.FM · Old School",
+      "band": "Online",
+      "categories": [
+        "Hip hop",
+        "R&B"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-oldschool_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-oldschool_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-classicrnb",
+      "name": "181.FM · Classic R&B",
+      "band": "Online",
+      "categories": [
+        "R&B",
+        "Clásicos"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-classicrnb_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-classicrnb_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-beat",
+      "name": "181.FM · The Beat",
+      "band": "Online",
+      "categories": [
+        "Hip hop",
+        "R&B"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-beat_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-beat_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-party",
+      "name": "181.FM · Party 181",
+      "band": "Online",
+      "categories": [
+        "Fiesta",
+        "Dance"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-party_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-party_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-technoclub",
+      "name": "181.FM · Techno Club",
+      "band": "Online",
+      "categories": [
+        "Electrónica",
+        "Techno"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-technoclub_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-technoclub_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-classicenergy",
+      "name": "181.FM · Classic Energy",
+      "band": "Online",
+      "categories": [
+        "Dance",
+        "Clásicos"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-classicenergy_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-classicenergy_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-power",
+      "name": "181.FM · Power 181",
+      "band": "Online",
+      "categories": [
+        "Éxitos",
+        "Pop"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-power_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-power_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-uktop40",
+      "name": "181.FM · UK top 40",
+      "band": "Online",
+      "categories": [
+        "Éxitos",
+        "Pop"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-uktop40_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-uktop40_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "tema-181-yachtrock",
+      "name": "181.FM · Yacht Rock",
+      "band": "Online",
+      "categories": [
+        "Rock",
+        "Relax"
+      ],
+      "logo": "https://181.fm/images/station-thumbnails/181-yachtrock_300.webp",
+      "website": "https://181.fm/",
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-yachtrock_128k.mp3",
+          "format": "mp3",
+          "source": "https://181.fm/links"
+        }
+      ],
+      "source": "https://181.fm/links",
+      "verifiedAt": "2026-12-25"
+    }
   ]
 }
