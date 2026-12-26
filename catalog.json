@@ -1718,8 +1718,9 @@
       "source": "https://www.desdeparaguay.com/serrania",
       "verifiedAt": "2026-12-25",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-25T08:12:36.538761+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T03:47:12.985642+00:00"
       }
     },
     {
@@ -4209,8 +4210,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T10:40:24.061589+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-26T03:47:12.985642+00:00"
       }
     },
     {
@@ -4357,8 +4359,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-22T02:15:25.605599+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-26T03:47:12.985642+00:00"
       }
     },
     {
@@ -5166,8 +5169,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T07:43:20.660799+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T03:47:12.985642+00:00"
       }
     },
     {
@@ -6283,8 +6287,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T08:12:35.450824+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T03:47:12.985642+00:00"
       }
     },
     {
@@ -7028,8 +7033,9 @@
       ],
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-24T11:09:26.087331+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T03:47:12.985642+00:00"
       }
     },
     {
