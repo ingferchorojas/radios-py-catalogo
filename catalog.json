@@ -7160,61 +7160,564 @@
   ],
   "thematicStations": [
     {
-      "id": "tema-mytuner-483087",
-      "name": "Cumbia Para Recordar con Monchi Bogarín",
-      "band": "Online",
-      "categories": [
-        "Cumbia"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/Dsxpd68JzC.png",
-      "website": "https://mytuner-radio.com/es/emisora/todays-hits-the-most-heard-483087/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/hc09xmcym18uv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/todays-hits-the-most-heard-483087/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/todays-hits-the-most-heard-483087/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-492112",
-      "name": "Cumbia Gruperas Éxitos Inmortales",
-      "band": "Online",
-      "categories": [
-        "Cumbia"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/zDvSYyuvCF.png",
-      "website": "https://mytuner-radio.com/es/emisora/cumbia-gruperas-exitos-inmortales-radio-492112/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/thzq84ehbpquv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/cumbia-gruperas-exitos-inmortales-radio-492112/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/cumbia-gruperas-exitos-inmortales-radio-492112/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-488662",
-      "name": "Radio Victor Music Perú",
+      "id": "tema-mytuner-481302",
+      "name": "Palma · 106.5 FM",
       "band": "Online",
       "categories": [
         "Cumbia",
-        "Años 2000"
+        "Reggaetón"
       ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/662/radio-victor-music-peru.aee6e394.jpg",
-      "website": "https://www.victormusicperu.tech/",
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/zmtgzy4gwdfd.png",
+      "website": "https://www.desdeparaguay.com/palma",
       "streams": [
         {
-          "url": "https://radiostreaming.pro/8254/;",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/radio-victor-music-peru-488662/"
+          "url": "https://mdstrm.com/audio/62d81d48f5ef320830c8becf/icecast.audio",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/palma-fm-481302/"
         }
       ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-victor-music-peru-488662/",
+      "source": "https://mytuner-radio.com/es/emisora/palma-fm-481302/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-500733",
+      "name": "Tropicalia · 93.9 FM",
+      "band": "Online",
+      "categories": [
+        "Cumbia"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/733/tropicalia-939fm.e63b5c66.png",
+      "website": "https://www.desdeparaguay.com/tropicalia",
+      "streams": [
+        {
+          "url": "https://rds3.desdeparaguay.net:8002/tropicalia",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/tropicalia-939fm-500733/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/tropicalia-939fm-500733/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-417521",
+      "name": "Estación 40 · 91.1 FM",
+      "band": "Online",
+      "categories": [
+        "Reggaetón"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/521/estacion-40-911-fm.0e333110.jpg",
+      "website": "https://mytuner-radio.com/es/emisora/estacion-40-911-fm-417521/",
+      "streams": [
+        {
+          "url": "https://mdstrm.com/audio/62d81cfbbfbcee0837ba1b60/live.m3u8",
+          "format": "hls",
+          "source": "https://mytuner-radio.com/es/emisora/estacion-40-911-fm-417521/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/estacion-40-911-fm-417521/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-523676",
+      "name": "Cardinal Romance · 98.5 FM",
+      "band": "Online",
+      "categories": [
+        "Clásicos en español"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/676/cardinal-romance-985fm.2a2264f3.jpg",
+      "website": "https://www.desdeparaguay.com/cardinalromance",
+      "streams": [
+        {
+          "url": "https://zn1radios.desdeparaguay.net/transabcfm/transabcfm/playlist.m3u8",
+          "format": "hls",
+          "source": "https://mytuner-radio.com/es/emisora/cardinal-romance-985fm-523676/"
+        },
+        {
+          "url": "https://rds3.desdeparaguay.net/transabcfm/transabcfm/playlist.m3u8",
+          "format": "hls",
+          "source": "https://mytuner-radio.com/es/emisora/cardinal-romance-985fm-523676/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/cardinal-romance-985fm-523676/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-409697",
+      "name": "Radio Aspen · 102.7 FM",
+      "band": "Online",
+      "categories": [
+        "Retro",
+        "Años 80",
+        "Años 90"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/697/radio-aspen-1027-fm.4f3f7fec.jpg",
+      "website": "https://www.radioaspen.com.py/",
+      "streams": [
+        {
+          "url": "https://copaco.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8",
+          "format": "hls",
+          "source": "https://mytuner-radio.com/es/emisora/radio-aspen-1027-fm-409697/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/radio-aspen-1027-fm-409697/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-417243",
+      "name": "Radio Nueva Q · 107.1 FM",
+      "band": "Online",
+      "categories": [
+        "Cumbia"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/243/radio-nueva-q.79783f13.png",
+      "website": "https://mytuner-radio.com/es/emisora/radio-nueva-q-417243/",
+      "streams": [
+        {
+          "url": "https://mdstrm.com/audio/6839e1f153fcf56d988d5943/icecast.audio",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/radio-nueva-q-417243/"
+        },
+        {
+          "url": "https://mdstrm.com/audio/6839e1f153fcf56d988d5943/live.m3u8",
+          "format": "hls",
+          "source": "https://mytuner-radio.com/es/emisora/radio-nueva-q-417243/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/radio-nueva-q-417243/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-504471",
+      "name": "Radio Corazón · 101.3 FM",
+      "band": "Online",
+      "categories": [
+        "Cumbia",
+        "Reggaetón"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/471/radio-corazon-fm.e9f4d53d.jpg",
+      "website": "https://mytuner-radio.com/es/emisora/radio-corazon-fm-504471/",
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CORAZON_SC",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/radio-corazon-fm-504471/"
+        },
+        {
+          "url": "https://24503.live.streamtheworld.com/CORAZON_SC",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/radio-corazon-fm-504471/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/radio-corazon-fm-504471/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-395105",
+      "name": "Radio Moda · 97.3 FM",
+      "band": "Online",
+      "categories": [
+        "Reggaetón",
+        "Cumbia"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/105/radio-moda-fm-973.687b02c7.png",
+      "website": "https://mytuner-radio.com/es/emisora/radio-moda-fm-973-395105/",
+      "streams": [
+        {
+          "url": "https://mdstrm.com/audio/6839e1c82cc4c480fcd318dd/icecast.audio",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/radio-moda-fm-973-395105/"
+        },
+        {
+          "url": "https://mdstrm.com/audio/6839e1c82cc4c480fcd318dd/live.m3u8",
+          "format": "hls",
+          "source": "https://mytuner-radio.com/es/emisora/radio-moda-fm-973-395105/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/radio-moda-fm-973-395105/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-438032",
+      "name": "La Mega · 90.9 FM",
+      "band": "Online",
+      "categories": [
+        "Reggaetón"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/032/la-mega-bogota.36fe2c68.png",
+      "website": "https://mytuner-radio.com/es/emisora/la-mega-bogota-438032/",
+      "streams": [
+        {
+          "url": "https://mdstrm.com/audio/632c9ae6660fef03fe3855fe/live.m3u8",
+          "format": "hls",
+          "source": "https://mytuner-radio.com/es/emisora/la-mega-bogota-438032/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/la-mega-bogota-438032/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-478150",
+      "name": "Bésame FM Bogotá · 97.4 FM",
+      "band": "Online",
+      "categories": [
+        "Clásicos en español"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/150/besame-fm-bogota.d9fb44d6.png",
+      "website": "https://emisorascolombianas.online/besame-bogota/",
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_BOGOTA_SC",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/besame-fm-bogota-478150/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/besame-fm-bogota-478150/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-417567",
+      "name": "Ritmo Romántica · 93.1 FM",
+      "band": "Online",
+      "categories": [
+        "Clásicos en español"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/567/radio-ritmo-romantica.e8e292c5.png",
+      "website": "https://mytuner-radio.com/es/emisora/radio-ritmo-romantica-417567/",
+      "streams": [
+        {
+          "url": "https://mdstrm.com/audio/6839e2376607bdf6b2fcde27/icecast.audio",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/radio-ritmo-romantica-417567/"
+        },
+        {
+          "url": "https://mdstrm.com/audio/6839e2376607bdf6b2fcde27/live.m3u8?property=aiir",
+          "format": "hls",
+          "source": "https://mytuner-radio.com/es/emisora/radio-ritmo-romantica-417567/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/radio-ritmo-romantica-417567/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-395103",
+      "name": "La Inolvidable · 93.7 FM",
+      "band": "Online",
+      "categories": [
+        "Clásicos en español"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/103/la-inolvidable.31cb36f0.png",
+      "website": "https://mytuner-radio.com/es/emisora/la-inolvidable-395103/",
+      "streams": [
+        {
+          "url": "https://mdstrm.com/audio/6839e24cf4eacd81ada4e6b4/icecast.audio",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/la-inolvidable-395103/"
+        },
+        {
+          "url": "https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/6839e24cf4eacd81ada4e6b4/playlist.m3u8",
+          "format": "hls",
+          "source": "https://mytuner-radio.com/es/emisora/la-inolvidable-395103/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/la-inolvidable-395103/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-395099",
+      "name": "Radio Oxígeno · 102.1 FM",
+      "band": "Online",
+      "categories": [
+        "Retro",
+        "Años 80",
+        "Años 90",
+        "Años 2000",
+        "Rock y pop"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/ns3bnMSxg9.jpeg",
+      "website": "https://www.oxigeno.com.pe/",
+      "streams": [
+        {
+          "url": "https://mdstrm.com/audio/5fab0687bcd6c2389ee9480c/live.m3u8",
+          "format": "hls",
+          "source": "https://mytuner-radio.com/es/emisora/radio-oxigeno-395099/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/radio-oxigeno-395099/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-396269",
+      "name": "Aspen · 102.3 FM",
+      "band": "Online",
+      "categories": [
+        "Retro",
+        "Años 80",
+        "Años 90"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/269/fm-aspen-1023.54a62478.png",
+      "website": "https://mytuner-radio.com/es/emisora/fm-aspen-1023-396269/",
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ASPEN.mp3",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/fm-aspen-1023-396269/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/fm-aspen-1023-396269/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-414835",
+      "name": "Mega · 98.3 FM",
+      "band": "Online",
+      "categories": [
+        "Clásicos en español",
+        "Rock en español"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/835/mega-983-fm.1e31dad1.jpg",
+      "website": "https://mytuner-radio.com/es/emisora/mega-983-fm-414835/",
+      "streams": [
+        {
+          "url": "https://mega.stweb.tv/mega983/live/playlist.m3u8",
+          "format": "hls",
+          "source": "https://mytuner-radio.com/es/emisora/mega-983-fm-414835/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/mega-983-fm-414835/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-396144",
+      "name": "Radio Karibeña · 94.9 FM",
+      "band": "Online",
+      "categories": [
+        "Cumbia"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/144/la-karibena.e4a6a8a3.jpg",
+      "website": "https://mytuner-radio.com/es/emisora/la-karibena-396144/",
+      "streams": [
+        {
+          "url": "https://karibena.egostreaming.pe/radio/6898b6e52d9e088a6de159/",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/la-karibena-396144/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/la-karibena-396144/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-438056",
+      "name": "La Mega Barranquilla · 93.1 FM",
+      "band": "Online",
+      "categories": [
+        "Reggaetón"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/056/la-mega-barranquilla.36fe2c68.png",
+      "website": "https://www.lamega.com.co/",
+      "streams": [
+        {
+          "url": "https://mdstrm.com/audio/632cbad6d1dcd7027f32fff6/icecast.audio",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/la-mega-barranquilla-438056/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/la-mega-barranquilla-438056/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-403873",
+      "name": "Tropicana · 102.9 FM",
+      "band": "Online",
+      "categories": [
+        "Cumbia",
+        "Reggaetón"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/873/tropicana-bogota.355a252a.png",
+      "website": "https://mytuner-radio.com/es/emisora/tropicana-bogota-403873/",
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/TROPICANA_SC",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/tropicana-bogota-403873/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/tropicana-bogota-403873/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-396923",
+      "name": "Amor · 95.3 FM",
+      "band": "Online",
+      "categories": [
+        "Clásicos en español"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/AvrZwexREf.jpg",
+      "website": "https://mytuner-radio.com/es/emisora/amor-953-396923/",
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHSHFMAAC_SC",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/amor-953-396923/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/amor-953-396923/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-417369",
+      "name": "Radio Felicidad · 88.9 FM",
+      "band": "Online",
+      "categories": [
+        "Clásicos en español"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/tkVbkyCh6S.jpg",
+      "website": "https://mytuner-radio.com/es/emisora/radio-felicidad-417369/",
+      "streams": [
+        {
+          "url": "https://mdstrm.com/audio/5fad731fcf097a068af3c8f7/icecast.audio",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/radio-felicidad-417369/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/radio-felicidad-417369/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-396033",
+      "name": "Los40 Classic · 89.0 FM",
+      "band": "Online",
+      "categories": [
+        "Retro",
+        "Años 80",
+        "Años 90",
+        "Años 2000"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/WwgbG6g5tt.png",
+      "website": "https://play.los40.com/emisora/los40_classic/",
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/los-40-classic-396033/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/los-40-classic-396033/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-403285",
+      "name": "Radio Concierto · 88.5 FM",
+      "band": "Online",
+      "categories": [
+        "Retro",
+        "Años 80",
+        "Años 90"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/285/concierto.775bb530.jpg",
+      "website": "https://mytuner-radio.com/es/emisora/concierto-403285/",
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CONCIERTOAAC.aac",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/concierto-403285/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/concierto-403285/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-403288",
+      "name": "La Ke Buena · 92.9 FM",
+      "band": "Online",
+      "categories": [
+        "Cumbia"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/B2eyugprMp.png",
+      "website": "https://mytuner-radio.com/es/emisora/la-ke-buena-403288/",
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KEBUENAAAC.aac",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/la-ke-buena-403288/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/la-ke-buena-403288/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-400335",
+      "name": "La Z · 107.3 FM",
+      "band": "Online",
+      "categories": [
+        "Cumbia"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/335/la-z-1073.071021f6.png",
+      "website": "https://mytuner-radio.com/es/emisora/la-z-1073-400335/",
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEQR_FMAAC.aac",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/la-z-1073-400335/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/la-z-1073-400335/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-496538",
+      "name": "Los 40 107.5 FM",
+      "band": "Online",
+      "categories": [
+        "Reggaetón"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/538/los-40-1075-fm.25ba3f30.png",
+      "website": "https://www.los40.com.mx/",
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_MEXICO_SC",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/los-40-1075-fm-496538/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/los-40-1075-fm-496538/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-414840",
+      "name": "Vale 97.5 FM",
+      "band": "Online",
+      "categories": [
+        "Clásicos en español"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/840/radio-vale-975-fm.b167bdb2.png",
+      "website": "https://mytuner-radio.com/es/emisora/radio-vale-975-fm-414840/",
+      "streams": [
+        {
+          "url": "https://vale.stweb.tv/vale/live/chunks.m3u8",
+          "format": "hls",
+          "source": "https://mytuner-radio.com/es/emisora/radio-vale-975-fm-414840/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/radio-vale-975-fm-414840/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-494588",
+      "name": "Radio Cumbia Mix · 91.9 FM",
+      "band": "Online",
+      "categories": [
+        "Cumbia"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/588/kumbia-mix.f8c1ceaa.jpg",
+      "website": "https://mytuner-radio.com/es/emisora/kumbia-mix-494588/",
+      "streams": [
+        {
+          "url": "https://mdstrm.com/audio/6598b6ab95a235085823b24f/icecast.audio",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/kumbia-mix-494588/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/kumbia-mix-494588/",
       "verifiedAt": "2026-12-26"
     },
     {
@@ -7237,50 +7740,8 @@
       "verifiedAt": "2026-12-26"
     },
     {
-      "id": "tema-mytuner-483988",
-      "name": "Emisora Tropical de Oro",
-      "band": "Online",
-      "categories": [
-        "Cumbia"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/988/emisora-tropical-de-oro.75c31e3f.jpg",
-      "website": "https://emisoratropicaldeoro.com/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/b7tg0hqhnkhvv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/emisora-tropical-de-oro-483988/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/emisora-tropical-de-oro-483988/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-494281",
-      "name": "Inmortal Radio",
-      "band": "Online",
-      "categories": [
-        "Cumbia",
-        "Años 90",
-        "Años 80",
-        "Años 2000",
-        "Clásicos en español"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/281/inmortal-radio.2ca54b27.png",
-      "website": "https://mytuner-radio.com/es/emisora/inmortal-radio-494281/",
-      "streams": [
-        {
-          "url": "https://streaming.servicioswebmx.com/8006/stream",
-          "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/inmortal-radio-494281/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/inmortal-radio-494281/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
       "id": "tema-mytuner-501287",
-      "name": "Radio La Movida",
+      "name": "Radio La Movida · 90.9 FM",
       "band": "Online",
       "categories": [
         "Cumbia",
@@ -7296,47 +7757,6 @@
         }
       ],
       "source": "https://mytuner-radio.com/es/emisora/radio-la-movida-501287/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-520509",
-      "name": "Radio TropiConce",
-      "band": "Online",
-      "categories": [
-        "Cumbia",
-        "Años 90",
-        "Años 2000",
-        "Clásicos en español"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/509/radio-tropiconce.e5db777e.png",
-      "website": "https://www.radiotropiconce.cl/",
-      "streams": [
-        {
-          "url": "https://sonic.mistreamingtv.uno/8044/stream",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/radio-tropiconce-520509/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-tropiconce-520509/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-490648",
-      "name": "Pati Pati-Cumbia",
-      "band": "Online",
-      "categories": [
-        "Cumbia"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/QjzE9QDGfm.png",
-      "website": "https://www.lien.tv/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/7cm28ptuhxhvv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/pati-pati-cumbia-490648/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/pati-pati-cumbia-490648/",
       "verifiedAt": "2026-12-26"
     },
     {
@@ -7359,296 +7779,89 @@
       "verifiedAt": "2026-12-26"
     },
     {
-      "id": "tema-mytuner-442273",
-      "name": "Radio Ultimito Mix",
+      "id": "tema-mytuner-516773",
+      "name": "Punto 7 - Concepción · 90.9 FM",
       "band": "Online",
       "categories": [
         "Cumbia"
       ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/273/radio-ultimito-mix.22de54a8.png",
-      "website": "https://radioultimitomixec.blogspot.com/",
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/773/punto-7-concepcion.f30ded5a.png",
+      "website": "https://www.pagina7.cl/",
       "streams": [
         {
-          "url": "https://streampanel.online/8788/stream",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/radio-ultimito-mix-442273/"
+          "url": "https://redirector.dps.live/p7concepcion/aac/icecast.audio",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/punto-7-concepcion-516773/"
         }
       ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-ultimito-mix-442273/",
+      "source": "https://mytuner-radio.com/es/emisora/punto-7-concepcion-516773/",
       "verifiedAt": "2026-12-26"
     },
     {
-      "id": "tema-mytuner-497264",
-      "name": "La Calentona Radio",
-      "band": "Online",
-      "categories": [
-        "Cumbia",
-        "Reggaetón"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/PJA6jdgwvm.png",
-      "website": "https://mytuner-radio.com/es/emisora/la-calentona-radio-497264/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/fwacpf26gaotv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/la-calentona-radio-497264/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/la-calentona-radio-497264/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-437334",
-      "name": "Cumbias Inmortales Radio",
+      "id": "tema-mytuner-401833",
+      "name": "Candela Estereo 101.9 FM",
       "band": "Online",
       "categories": [
         "Cumbia"
       ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/334/cumbias-inmortales-radio.73ce604c.png",
-      "website": "https://mytuner-radio.com/es/emisora/cumbias-inmortales-radio-437334/",
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/833/candela-stereo.97aa41b3.png",
+      "website": "https://emisorascolombianas.online/candela/",
       "streams": [
         {
-          "url": "https://panel.retrolandigital.com/listen/cumbias_inmortales_radio/listen",
-          "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/cumbias-inmortales-radio-437334/"
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CANDELAESTEREO_SC",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/candela-stereo-401833/"
         }
       ],
-      "source": "https://mytuner-radio.com/es/emisora/cumbias-inmortales-radio-437334/",
+      "source": "https://mytuner-radio.com/es/emisora/candela-stereo-401833/",
       "verifiedAt": "2026-12-26"
     },
     {
-      "id": "tema-mytuner-494341",
-      "name": "Radio Estación Cumbia",
+      "id": "tema-mytuner-462593",
+      "name": "Sonora Grupera · 89.7 FM",
       "band": "Online",
       "categories": [
         "Cumbia"
       ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/341/radio-estacion-cumbia.224cf2e0.png",
-      "website": "https://mytuner-radio.com/es/emisora/radio-estacion-cumbia-494341/",
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/593/sonora-grupera.10d0dd75.png",
+      "website": "https://sonoragrupera.mx/",
       "streams": [
         {
-          "url": "https://stream.zeno.fm/q66qxthr0uhvv",
+          "url": "https://www.sonoragrupera.mx/envivo",
           "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/radio-estacion-cumbia-494341/"
+          "source": "https://mytuner-radio.com/es/emisora/sonora-grupera-462593/"
         }
       ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-estacion-cumbia-494341/",
+      "source": "https://mytuner-radio.com/es/emisora/sonora-grupera-462593/",
       "verifiedAt": "2026-12-26"
     },
     {
-      "id": "tema-mytuner-490442",
-      "name": "Reggaeton Éxitos de Antes",
-      "band": "Online",
-      "categories": [
-        "Reggaetón",
-        "Años 2000"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/9ZEsN94eQd.png",
-      "website": "https://zeno.fm/radio/reggaeton-exitos-de-antes-radio-xfnc/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/n7o0ckhslbdvv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/top-100-reggaeton-exitos-del-momento-radio-490442/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/top-100-reggaeton-exitos-del-momento-radio-490442/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-491227",
-      "name": "TOP 100 Reggaeton Éxitos del Momento",
+      "id": "tema-mytuner-397012",
+      "name": "Radio Onda Cero · 98.1 FM",
       "band": "Online",
       "categories": [
         "Reggaetón"
       ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/kh7BfHevHT.jpg",
-      "website": "https://zeno.fm/radio/top-100-reggaeton-exitos-del-momento-radio/",
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/012/onda-cero.fba0935b.png",
+      "website": "https://mytuner-radio.com/es/emisora/onda-cero-397012/",
       "streams": [
         {
-          "url": "https://stream.zeno.fm/46umbszyuxhvv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/top-100-reggaeton-exitos-del-momento-radio-paraguay-491227/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/top-100-reggaeton-exitos-del-momento-radio-paraguay-491227/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-483028",
-      "name": "Reggaeton Exitos de Hoy",
-      "band": "Online",
-      "categories": [
-        "Reggaetón"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/X9yFq6tLLU.png",
-      "website": "https://mytuner-radio.com/es/emisora/exitos-de-hoy-483028/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/z6hdhgcpq18uv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/exitos-de-hoy-483028/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/exitos-de-hoy-483028/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-519515",
-      "name": "Música Urbana Nacional",
-      "band": "Online",
-      "categories": [
-        "Reggaetón"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/515/musica-urbana-nacional.ff7e8c46.png",
-      "website": "https://www.musicaurbananacional.com/",
-      "streams": [
-        {
-          "url": "https://a11.asurahosting.com:8760/radio.mp3",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/musica-urbana-nacional-519515/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/musica-urbana-nacional-519515/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-470014",
-      "name": "ShadyBeer Radio",
-      "band": "Online",
-      "categories": [
-        "Reggaetón"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/014/shadybeer-radio.0a439bca.jpg",
-      "website": "https://mytuner-radio.com/es/emisora/shadybeer-radio-470014/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/mkpe3p40dnzuv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/shadybeer-radio-470014/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/shadybeer-radio-470014/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-469984",
-      "name": "Clásicos Reggaeton 24/7",
-      "band": "Online",
-      "categories": [
-        "Reggaetón",
-        "Años 2000"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/984/clasicos-reggaeton-247.be79f899.jpg",
-      "website": "https://zeno.fm/radio/clasicos-reggaeton-24-7/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/2g1qkn4cbpeuv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/clasicos-reggaeton-247-469984/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/clasicos-reggaeton-247-469984/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-438056",
-      "name": "La Mega Barranquilla",
-      "band": "Online",
-      "categories": [
-        "Reggaetón"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/056/la-mega-barranquilla.36fe2c68.png",
-      "website": "https://www.lamega.com.co/",
-      "streams": [
-        {
-          "url": "https://mdstrm.com/audio/632cbad6d1dcd7027f32fff6/icecast.audio",
+          "url": "https://mdstrm.com/audio/6598b65ab398c90871aff8cc/icecast.audio",
           "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/la-mega-barranquilla-438056/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/la-mega-barranquilla-438056/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-504227",
-      "name": "Radio Power Urbana",
-      "band": "Online",
-      "categories": [
-        "Reggaetón"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/227/radio-power-urbana.e717568c.png",
-      "website": "https://radiopower-urbana.blogspot.com/",
-      "streams": [
+          "source": "https://mytuner-radio.com/es/emisora/onda-cero-397012/"
+        },
         {
-          "url": "https://stream.zeno.fm/cxf1r8zukyhuv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/radio-power-urbana-504227/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-power-urbana-504227/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-497567",
-      "name": "Electro-Urbana",
-      "band": "Online",
-      "categories": [
-        "Reggaetón"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/567/electro-urbana.d9d41bf9.png",
-      "website": "https://lqp.laquesuenaypega.com/",
-      "streams": [
-        {
-          "url": "https://lqp.laquesuenaypega.com:8060/radio.mp3",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/electro-urbana-497567/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/electro-urbana-497567/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-487292",
-      "name": "Radio Urban México",
-      "band": "Online",
-      "categories": [
-        "Reggaetón"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/292/radio-urban-mexico.d54369e1.png",
-      "website": "https://mytuner-radio.com/es/emisora/radio-urban-mexico-487292/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/22dc919v2ehvv",
+          "url": "https://mdstrm.com/audio/5fada54116646e098d97e6a5/icecast.audio",
           "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/radio-urban-mexico-487292/"
+          "source": "https://mytuner-radio.com/es/emisora/onda-cero-397012/"
         }
       ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-urban-mexico-487292/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-464835",
-      "name": "Radio FM Latina Chile",
-      "band": "Online",
-      "categories": [
-        "Reggaetón"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/835/fm-latina-chile-891.3c76f238.png",
-      "website": "https://mytuner-radio.com/es/emisora/fm-latina-chile-891-464835/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/yus9gramkchvv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/fm-latina-chile-891-464835/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/fm-latina-chile-891-464835/",
+      "source": "https://mytuner-radio.com/es/emisora/onda-cero-397012/",
       "verifiedAt": "2026-12-26"
     },
     {
       "id": "tema-mytuner-513905",
-      "name": "Radio La Nueva FM",
+      "name": "Radio La Nueva FM · 104.7 FM",
       "band": "Online",
       "categories": [
         "Reggaetón"
@@ -7663,44 +7876,6 @@
         }
       ],
       "source": "https://mytuner-radio.com/es/emisora/radio-la-nueva-fm-chile-513905/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-421669",
-      "name": "LOS40 Urban",
-      "band": "Online",
-      "categories": [
-        "Reggaetón"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/wjjjFDCWEd.jpg",
-      "website": "https://mytuner-radio.com/es/emisora/los-40-urban-421669/",
-      "streams": [
-        {
-          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_URBAN.mp3",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/los-40-urban-421669/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/los-40-urban-421669/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-470872",
-      "name": "Extremo 98.5 FM",
-      "band": "Online",
-      "categories": [
-        "Reggaetón"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/c5dyearwxuvw.png",
-      "website": "https://sp.sintonizapp.com/",
-      "streams": [
-        {
-          "url": "https://sp.sintonizapp.com:7006/",
-          "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/extremo-985-fm-470872/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/extremo-985-fm-470872/",
       "verifiedAt": "2026-12-26"
     },
     {
@@ -7723,330 +7898,127 @@
       "verifiedAt": "2026-12-26"
     },
     {
-      "id": "tema-mytuner-468045",
-      "name": "Radio Románticas Inolvidables",
+      "id": "tema-mytuner-466815",
+      "name": "Radio Rumba 107.3 FM",
       "band": "Online",
       "categories": [
-        "Clásicos en español",
-        "Años 80",
-        "Años 90"
+        "Reggaetón"
       ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/045/radio-baladas-del-recuerdo.c3c7390d.png",
-      "website": "https://inolvidable.fmlima.com/",
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/815/radio-rumba-network.e02fb56c.png",
+      "website": "https://radiorumba.fm/",
       "streams": [
         {
-          "url": "https://stream.zeno.fm/6m1ba7yt3vduv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/radio-baladas-del-recuerdo-468045/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-baladas-del-recuerdo-468045/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-463584",
-      "name": "Radio Ritmo y Romance",
-      "band": "Online",
-      "categories": [
-        "Clásicos en español",
-        "Años 90"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/584/radio-ritmo-y-romance.446b6bb1.png",
-      "website": "https://radioritmoyromance.blogspot.com/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/7glwqektfbjvv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/radio-ritmo-y-romance-463584/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-ritmo-y-romance-463584/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-456343",
-      "name": "Estrellas de los 80s",
-      "band": "Online",
-      "categories": [
-        "Años 80",
-        "Años 90",
-        "Clásicos en español"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/343/estrellas-de-los-80s.55f8a2cb.png",
-      "website": "https://mytuner-radio.com/es/emisora/estrellas-de-los-80s-456343/",
-      "streams": [
-        {
-          "url": "https://panel.retrolandigital.com/listen/estrellas_de_los_80s/listen",
+          "url": "https://streamingecuador.net:8078/RadioRumba",
           "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/estrellas-de-los-80s-456343/"
+          "source": "https://mytuner-radio.com/es/emisora/radio-rumba-network-466815/"
         }
       ],
-      "source": "https://mytuner-radio.com/es/emisora/estrellas-de-los-80s-456343/",
+      "source": "https://mytuner-radio.com/es/emisora/radio-rumba-network-466815/",
       "verifiedAt": "2026-12-26"
     },
     {
-      "id": "tema-mytuner-468125",
-      "name": "Romanticas del Ayer Radio",
+      "id": "tema-mytuner-475919",
+      "name": "Zona Urbana 101.9 FM",
+      "band": "Online",
+      "categories": [
+        "Reggaetón"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/919/zona-urbana-889-fm.241d2d22.jpg",
+      "website": "https://mytuner-radio.com/es/emisora/zona-urbana-889-fm-475919/",
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/9bs4fcs77gruv",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/zona-urbana-889-fm-475919/"
+        },
+        {
+          "url": "https://stream.zeno.fm/58uyett1v2quv",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/zona-urbana-889-fm-475919/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/zona-urbana-889-fm-475919/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-471280",
+      "name": "MuyBuena Valencia · 105.0 FM",
+      "band": "Online",
+      "categories": [
+        "Reggaetón"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/280/muybuena-valencia.7f53b86e.png",
+      "website": "https://www.emisorasmusicales.net/emisoras/muybuena/",
+      "streams": [
+        {
+          "url": "https://stream.emisorasmusicales.net/listen/muybuena/muybuena.mp3",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/muybuena-valencia-471280/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/muybuena-valencia-471280/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-460133",
+      "name": "La Fresca FM · 90.7 FM",
+      "band": "Online",
+      "categories": [
+        "Reggaetón"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/133/la-fresca-fm.3be84880.png",
+      "website": "https://www.lafresca.fm/",
+      "streams": [
+        {
+          "url": "https://stream.produccionesdale.com/listen/lafresca/altacalidad",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/la-fresca-fm-460133/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/la-fresca-fm-460133/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-496003",
+      "name": "Dinamica 89.9 FM",
+      "band": "Online",
+      "categories": [
+        "Reggaetón"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/K5dxL8D6my.jpg",
+      "website": "https://www.corporacionradialfm.com/dinamicafm",
+      "streams": [
+        {
+          "url": "https://cloudstream2032.conectarhosting.com/8312/stream",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/dinamica-899-fm-496003/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/dinamica-899-fm-496003/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-395086",
+      "name": "Radio Corazón · 94.3 FM",
       "band": "Online",
       "categories": [
         "Clásicos en español"
       ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/LXNZ2TBBMv.jpg",
-      "website": "https://mytuner-radio.com/es/emisora/romanticas-del-ayer-radio-468125/",
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/eLk5CpPL4E.png",
+      "website": "https://mdstrm.com/",
       "streams": [
         {
-          "url": "https://stream.zeno.fm/ge6pacdcreruv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/romanticas-del-ayer-radio-468125/"
+          "url": "https://mdstrm.com/audio/5fada514fc16c006bd63370f/live.m3u8",
+          "format": "hls",
+          "source": "https://mytuner-radio.com/es/emisora/radio-corazon-395086/"
         }
       ],
-      "source": "https://mytuner-radio.com/es/emisora/romanticas-del-ayer-radio-468125/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-471808",
-      "name": "La Rocka 90",
-      "band": "Online",
-      "categories": [
-        "Clásicos en español",
-        "Años 90",
-        "Rock en español"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/808/la-rocka-90.d585d4cb.png",
-      "website": "https://radioarg.net/la-rocka-90",
-      "streams": [
-        {
-          "url": "https://audiopanel.com.ar:8020/radio.aac",
-          "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/la-rocka-90-471808/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/la-rocka-90-471808/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-510255",
-      "name": "Amor Stereo",
-      "band": "Online",
-      "categories": [
-        "Clásicos en español"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/255/amor-stereo-colombia.de762d3a.png",
-      "website": "https://amorstereopas.wixsite.com/amores",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/aycnet07h0hvv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/amor-stereo-colombia-510255/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/amor-stereo-colombia-510255/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-502326",
-      "name": "La Enamorada FM",
-      "band": "Online",
-      "categories": [
-        "Clásicos en español",
-        "Años 80",
-        "Años 90"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/326/la-enamorada-fm.95f0ad2a.png",
-      "website": "https://laenamoradafm.com/",
-      "streams": [
-        {
-          "url": "https://laenamoradafm.com/live/",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/la-enamorada-fm-502326/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/la-enamorada-fm-502326/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-451574",
-      "name": "Enamorate Stereo",
-      "band": "Online",
-      "categories": [
-        "Clásicos en español",
-        "Años 80",
-        "Años 90"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/574/enamorate-stereo.f4b4d430.png",
-      "website": "https://a9.asurahosting.com/",
-      "streams": [
-        {
-          "url": "https://a9.asurahosting.com:8170/radio.mp3",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/enamorate-stereo-451574/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/enamorate-stereo-451574/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-520756",
-      "name": "Romance Radio Cali",
-      "band": "Online",
-      "categories": [
-        "Clásicos en español",
-        "Años 2000"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/756/romance-radio-cali.9155e363.png",
-      "website": "https://romanceradiofm.com/",
-      "streams": [
-        {
-          "url": "https://davidflorproducciones.fasthostunlimited.com/listen/romance_cali/radio.mp3",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/romance-radio-cali-520756/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/romance-radio-cali-520756/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-478150",
-      "name": "Bésame FM Bogotá",
-      "band": "Online",
-      "categories": [
-        "Clásicos en español"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/150/besame-fm-bogota.d9fb44d6.png",
-      "website": "https://emisorascolombianas.online/besame-bogota/",
-      "streams": [
-        {
-          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_BOGOTA_SC",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/besame-fm-bogota-478150/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/besame-fm-bogota-478150/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-474299",
-      "name": "Luna Radio Latina",
-      "band": "Online",
-      "categories": [
-        "Clásicos en español"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/h6qvkgkkl47x.jpg",
-      "website": "https://mytuner-radio.com/es/emisora/luna-radio-baranoa-474299/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/u31fgudds2zuv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/luna-radio-baranoa-474299/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/luna-radio-baranoa-474299/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-505728",
-      "name": "Bellos Recuerdos",
-      "band": "Online",
-      "categories": [
-        "Clásicos en español"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/728/bellos-recuerdos.83f21ada.png",
-      "website": "https://radiomx.com.mx/bellosrecuerdos/",
-      "streams": [
-        {
-          "url": "https://radio.radiomx.com.mx/listen/bellos_recuerdos/radio.aac",
-          "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/bellos-recuerdos-505728/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/bellos-recuerdos-505728/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-417979",
-      "name": "Café Romántico Radio",
-      "band": "Online",
-      "categories": [
-        "Clásicos en español",
-        "Años 80",
-        "Años 90"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/979/cafe-romantico-radio.dbb1bab4.png",
-      "website": "https://caferomanticoradio.com/movil-android.html",
-      "streams": [
-        {
-          "url": "https://panel.retrolandigital.com/listen/cafe_romantico_radio/listen",
-          "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/cafe-romantico-radio-417979/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/cafe-romantico-radio-417979/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-497116",
-      "name": "Rock En Español Chile",
-      "band": "Online",
-      "categories": [
-        "Clásicos en español",
-        "Años 80",
-        "Años 90",
-        "Rock en español"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/SJwbwrj4p8.jpg",
-      "website": "https://stream.zeno.fm/aaxwtg4w6x1uv",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/aaxwtg4w6x1uv",
-          "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/rock-en-espanol-chile-497116/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/rock-en-espanol-chile-497116/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-492351",
-      "name": "LibelulaChile REC",
-      "band": "Online",
-      "categories": [
-        "Clásicos en español",
-        "Años 2000"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/351/libelulachilecl-senal-2.7f0ede85.png",
-      "website": "https://www.libelulachile.cl/rec",
-      "streams": [
-        {
-          "url": "https://radio.libelulachile.cl/listen/rec/radio.mp3",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/libelulachilecl-senal-2-492351/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/libelulachilecl-senal-2-492351/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-507830",
-      "name": "Con Letra Mayúscula Radio",
-      "band": "Online",
-      "categories": [
-        "Clásicos en español"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/830/con-letra-mayuscula-radio.04db24c4.jpg",
-      "website": "https://zeno.fm/radio/con-letra-mayuscula-radio/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/1uk1bcorzuhvv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/con-letra-mayuscula-radio-507830/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/con-letra-mayuscula-radio-507830/",
+      "source": "https://mytuner-radio.com/es/emisora/radio-corazon-395086/",
       "verifiedAt": "2026-12-26"
     },
     {
       "id": "tema-mytuner-521250",
-      "name": "Radio Cadena Hispana",
+      "name": "Radio Cadena Hispana · 97.0 FM",
       "band": "Online",
       "categories": [
         "Clásicos en español",
@@ -8067,542 +8039,289 @@
       "verifiedAt": "2026-12-26"
     },
     {
-      "id": "tema-mytuner-509755",
-      "name": "Radio Romance",
+      "id": "tema-mytuner-421891",
+      "name": "Romántica 90.7 FM",
       "band": "Online",
       "categories": [
         "Clásicos en español"
       ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/755/radio-romance-guatemala.efaad9b0.png",
-      "website": "https://arcangelvoiceover.blogspot.com/?m=1",
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/891/los-40-principales-tehuacan.df5bce9e.png",
+      "website": "https://streamingcwsradio30.com/",
       "streams": [
         {
-          "url": "https://stream.zeno.fm/gnkysrxv3a0uv",
+          "url": "https://streamingcwsradio30.com:7041/",
           "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/radio-romance-guatemala-509755/"
+          "source": "https://mytuner-radio.com/es/emisora/los-40-principales-tehuacan-421891/"
         }
       ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-romance-guatemala-509755/",
+      "source": "https://mytuner-radio.com/es/emisora/los-40-principales-tehuacan-421891/",
       "verifiedAt": "2026-12-26"
     },
     {
-      "id": "tema-mytuner-492680",
-      "name": "Wonder 80's",
+      "id": "tema-mytuner-424415",
+      "name": "Radio Sinfonola · 90.3 FM",
       "band": "Online",
       "categories": [
-        "Años 80",
-        "Éxitos internacionales"
+        "Clásicos en español"
       ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/680/wonder-80s.46eec212.jpg",
-      "website": "https://mytuner-radio.com/es/emisora/wonder-80s-492680/",
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/415/radio-sinfonola.79d5c3e6.png",
+      "website": "https://radiosinfonola.com/",
       "streams": [
         {
-          "url": "https://80.streeemer.com/listen/80s/radio.mp3",
+          "url": "https://live.turadio.stream:7006/",
           "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/wonder-80s-492680/"
+          "source": "https://mytuner-radio.com/es/emisora/radio-sinfonola-424415/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/radio-sinfonola-424415/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-481241",
+      "name": "Eclipse FM 93.7 FM",
+      "band": "Online",
+      "categories": [
+        "Clásicos en español"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/241/eclipse-fm-937.36a714d6.png",
+      "website": "https://radioarg.net/eclipse-fm-937",
+      "streams": [
+        {
+          "url": "https://https.nvradios.com/radio/9372/radio.mp3",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/eclipse-fm-937-481241/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/eclipse-fm-937-481241/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-396384",
+      "name": "FM Classic 91.3 FM",
+      "band": "Online",
+      "categories": [
+        "Retro"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/384/fm-classic-913.1de02720.png",
+      "website": "https://radiohd.net/",
+      "streams": [
+        {
+          "url": "https://radiohd.net/7028/stream",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/fm-classic-913-396384/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/fm-classic-913-396384/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-470750",
+      "name": "Berlin 107.7 FM",
+      "band": "Online",
+      "categories": [
+        "Retro",
+        "Años 80",
+        "Años 90"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/750/radio-berlin.f0b3ecae.png",
+      "website": "https://berlin1077.com/",
+      "streams": [
+        {
+          "url": "https://unlimited5-us.dps.live/berlin/aac/icecast.audio",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/radio-berlin-470750/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/radio-berlin-470750/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-505239",
+      "name": "Now 97.9 FM",
+      "band": "Online",
+      "categories": [
+        "Retro",
+        "Años 90",
+        "Años 2000"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/239/now-979.0c923fbb.jpg",
+      "website": "https://979now.com/",
+      "streams": [
+        {
+          "url": "https://ipanel.instream.audio:7002/stream",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/now-979-505239/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/now-979-505239/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-496499",
+      "name": "Radio Arcoiris FM · 99.3 FM",
+      "band": "Online",
+      "categories": [
+        "Retro",
+        "Años 80",
+        "Años 90",
+        "Años 2000"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/499/radio-arcoiris-fm.1120ffd3.png",
+      "website": "https://fmarcoiris.cl/",
+      "streams": [
+        {
+          "url": "https://audio2.tustreaming.cl/7210/stream",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/radio-arcoiris-fm-496499/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/radio-arcoiris-fm-496499/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-404710",
+      "name": "Océano FM · 93.9 FM",
+      "band": "Online",
+      "categories": [
+        "Retro"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/710/oceano-fm.9ba81407.jpg",
+      "website": "https://oceanofm.com/",
+      "streams": [
+        {
+          "url": "https://oceano-2.nty.uy/netradio/listen.mp3:8000/;?download=false",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/oceano-fm-404710/"
         },
         {
-          "url": "https://80.streeemer.com/listen/80s/radio.aac",
-          "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/wonder-80s-492680/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/wonder-80s-492680/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-395099",
-      "name": "Radio Oxígeno",
-      "band": "Online",
-      "categories": [
-        "Años 80",
-        "Años 90",
-        "Años 2000",
-        "Rock y pop"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/ns3bnMSxg9.jpeg",
-      "website": "https://www.oxigeno.com.pe/",
-      "streams": [
-        {
-          "url": "https://mdstrm.com/audio/5fab0687bcd6c2389ee9480c/live.m3u8",
-          "format": "hls",
-          "source": "https://mytuner-radio.com/es/emisora/radio-oxigeno-395099/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-oxigeno-395099/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-396033",
-      "name": "Los40 Classic",
-      "band": "Online",
-      "categories": [
-        "Años 80",
-        "Años 90",
-        "Años 2000",
-        "Rock y pop"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/WwgbG6g5tt.png",
-      "website": "https://los40.com/seccion/los40classic/",
-      "streams": [
-        {
-          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3",
+          "url": "https://oceano-2.nty.uy/",
           "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/los-40-classic-396033/"
+          "source": "https://mytuner-radio.com/es/emisora/oceano-fm-404710/"
         }
       ],
-      "source": "https://mytuner-radio.com/es/emisora/los-40-classic-396033/",
+      "source": "https://mytuner-radio.com/es/emisora/oceano-fm-404710/",
       "verifiedAt": "2026-12-26"
     },
     {
-      "id": "tema-mytuner-500200",
-      "name": "Ochentóxico Retro",
+      "id": "tema-mytuner-491009",
+      "name": "FM Brillante 101.5 FM",
       "band": "Online",
       "categories": [
         "Retro",
         "Años 80",
         "Años 90"
       ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/200/ohentoxico-retro.34d16548.png",
-      "website": "https://miestacion.turadioonline.com.ar/",
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/Rk5LNSZcj3.jpg",
+      "website": "https://fmbrillante.blogspot.com/",
       "streams": [
         {
-          "url": "https://miestacion.turadioonline.com.ar/8016/stream",
+          "url": "https://stream.zeno.fm/wqnqm4xfjbpuv",
           "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/ohentoxico-retro-500200/"
+          "source": "https://mytuner-radio.com/es/emisora/fm-brillante-1015-491009/"
         }
       ],
-      "source": "https://mytuner-radio.com/es/emisora/ohentoxico-retro-500200/",
+      "source": "https://mytuner-radio.com/es/emisora/fm-brillante-1015-491009/",
       "verifiedAt": "2026-12-26"
     },
     {
-      "id": "tema-mytuner-467776",
-      "name": "RPM Oldies & Retro Hits",
+      "id": "tema-mytuner-395164",
+      "name": "Radio Hit 104.7 FM",
       "band": "Online",
       "categories": [
         "Retro",
-        "Años 80",
-        "Años 90",
-        "Años 2000"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/776/rpm-oldies-retro-hits.51720c3b.jpg",
-      "website": "https://rpmhitsradio.blogspot.com/",
-      "streams": [
-        {
-          "url": "https://radios.solumedia.com/6118/stream",
-          "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/rpm-oldies-retro-hits-467776/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/rpm-oldies-retro-hits-467776/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-487536",
-      "name": "Panamericana Retro Rock",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 80",
-        "Años 90",
-        "Años 2000"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/536/panamericana-retro-80s.30826cf8.png",
-      "website": "https://www.radiopanamericana.com/",
-      "streams": [
-        {
-          "url": "https://mdstrm.com/audio/6598b728d982060896866b8a/icecast.audio",
-          "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/panamericana-retro-80s-487536/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/panamericana-retro-80s-487536/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-423777",
-      "name": "Radio Retro",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 80",
-        "Años 90",
-        "Años 2000"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/777/radio-retro-peru.9bdc124c.png",
-      "website": "https://www.siempreretro.com/",
-      "streams": [
-        {
-          "url": "https://stream2.eistreaming.com/7068/stream",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/radio-retro-peru-423777/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-retro-peru-423777/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-502446",
-      "name": "Rock and Pop Classics",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 80",
-        "Años 90",
-        "Años 2000"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/446/rock-and-pop-classics.c217e555.png",
-      "website": "https://rockandpopclassics.wixsite.com/rockandpopclassics",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/kusrlthtbhltv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/rock-and-pop-classics-502446/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/rock-and-pop-classics-502446/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-495352",
-      "name": "RetRock",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 80",
-        "Años 90",
-        "Años 2000"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/352/retrock.991573fc.png",
-      "website": "https://mytuner-radio.com/es/emisora/retrock-495352/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/t4s9iembgkbvv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/retrock-495352/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/retrock-495352/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-462533",
-      "name": "Radio Super Amor",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 80",
         "Años 90"
       ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/533/super-amor-la-radio-que-te-enamora.0d2ad26d.png",
-      "website": "https://panelautodj.innovatestream.pe/",
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/164/radio-hit-1047-fm.1180f4a3.jpg",
+      "website": "https://1047hit.com/",
       "streams": [
         {
-          "url": "https://panelautodj.innovatestream.pe:10993/stream?icy=http",
-          "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/super-amor-la-radio-que-te-enamora-462533/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/super-amor-la-radio-que-te-enamora-462533/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-521059",
-      "name": "Stereo Retro",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 80",
-        "Años 90"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/059/stereo-retro.bb621404.png",
-      "website": "https://stereoretroapp.pages.dev/",
-      "streams": [
-        {
-          "url": "https://stream.surfernetwork.com/gf2m0z9267zuv",
+          "url": "https://live.turadio.stream:7004/stream?type=http&nocache=596",
           "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/stereo-retro-521059/"
+          "source": "https://mytuner-radio.com/es/emisora/radio-hit-1047-fm-395164/"
         }
       ],
-      "source": "https://mytuner-radio.com/es/emisora/stereo-retro-521059/",
+      "source": "https://mytuner-radio.com/es/emisora/radio-hit-1047-fm-395164/",
       "verifiedAt": "2026-12-26"
     },
     {
-      "id": "tema-mytuner-500814",
-      "name": "Radio KiloWatt",
+      "id": "tema-mytuner-416915",
+      "name": "Olímpica Stereo Cali 104.5 FM",
       "band": "Online",
       "categories": [
-        "Retro",
-        "Años 2000",
-        "Años 80",
-        "Años 90"
+        "Cumbia"
       ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/814/world-rock-radio.cec39940.jpg",
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/915/olimpica-stereo-cali-1045-fm.e7dfd862.png",
+      "website": "https://olimpicastereo.com.co/",
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_CALIAAC.aac?dist=oro_web",
+          "format": "aac",
+          "source": "https://mytuner-radio.com/es/emisora/olimpica-stereo-cali-1045-fm-416915/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/olimpica-stereo-cali-1045-fm-416915/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-499311",
+      "name": "Radio La Popular FM · 98.7 FM",
+      "band": "Online",
+      "categories": [
+        "Cumbia"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/311/radio-la-popular-fm.14c7894c.jpg",
+      "website": "https://mytuner-radio.com/es/emisora/radio-la-popular-fm-499311/",
+      "streams": [
+        {
+          "url": "https://sonic-us.arkeo.cl/8056/stream",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/radio-la-popular-fm-499311/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/radio-la-popular-fm-499311/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-485666",
+      "name": "Radio Bonita 89.3 FM",
+      "band": "Online",
+      "categories": [
+        "Reggaetón"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/666/radio-bonita-893-fm.913a0907.png",
       "website": "https://mediastreamm.com/",
       "streams": [
         {
-          "url": "https://mediastreamm.com/8036/stream",
-          "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/world-rock-radio-500814/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/world-rock-radio-500814/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-499975",
-      "name": "Radio Power",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 90",
-        "Años 80",
-        "Años 2000"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/975/radio-power-colombia.45c07007.png",
-      "website": "https://radiopowercolombia.blogspot.com/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/dlvtl3hthyxvv.mp3",
+          "url": "https://mediastreamm.com/labonitafm/stream",
           "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/radio-power-colombia-499975/"
+          "source": "https://mytuner-radio.com/es/emisora/radio-bonita-893-fm-485666/"
         }
       ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-power-colombia-499975/",
+      "source": "https://mytuner-radio.com/es/emisora/radio-bonita-893-fm-485666/",
       "verifiedAt": "2026-12-26"
     },
     {
-      "id": "tema-mytuner-513733",
-      "name": "Alta Energía Retro",
+      "id": "tema-mytuner-498999",
+      "name": "Más Radio 95.9 FM",
       "band": "Online",
       "categories": [
-        "Retro",
-        "Años 90",
-        "Años 2000"
+        "Retro"
       ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/733/alta-energia-retro.aa10177f.png",
-      "website": "https://mytuner-radio.com/es/emisora/alta-energia-retro-513733/",
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/999/mas-radio-959-fm.8166907d.jpg",
+      "website": "https://www.masradiofm.cl/",
       "streams": [
         {
-          "url": "https://stream.zeno.fm/1q7963xmbd0uv",
+          "url": "https://broadcast.radio247.net/listen/mas_radio_la_union/radio.mp3",
           "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/alta-energia-retro-513733/"
+          "source": "https://mytuner-radio.com/es/emisora/mas-radio-959-fm-498999/"
         }
       ],
-      "source": "https://mytuner-radio.com/es/emisora/alta-energia-retro-513733/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-487287",
-      "name": "Radio Rock and Pop México",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 90"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/287/radio-rock-and-pop-mexico.2c4ad4da.png",
-      "website": "https://mytuner-radio.com/es/emisora/radio-rock-and-pop-mexico-487287/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/4d34u6dz6mruv",
-          "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/radio-rock-and-pop-mexico-487287/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-rock-and-pop-mexico-487287/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-480701",
-      "name": "Retro Radio 80 & 90",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 80",
-        "Años 90"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/701/retro-radio-80-90.f09ced7f.png",
-      "website": "https://www.radios-chilenas.com/retro-radio-80-90",
-      "streams": [
-        {
-          "url": "https://sonic.portalfoxmix.club/8394/stream",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/retro-radio-80-90-480701/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/retro-radio-80-90-480701/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-464807",
-      "name": "Radio Antofagasta Online Retro",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 80",
-        "Años 90"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/807/radio-antofagasta-online.c6845889.png",
-      "website": "https://zeno.fm/radio/radioantofagastaonlineretro/",
-      "streams": [
-        {
-          "url": "https://sonic.portalfoxmix.club:7157/;",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/radio-antofagasta-online-464807/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-antofagasta-online-464807/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-515213",
-      "name": "Radio Alfa Chile",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 2000"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/213/radio-alfa-chile.25ed63df.jpg",
-      "website": "https://tunein.radiomaniacos.cl/",
-      "streams": [
-        {
-          "url": "https://tunein.radiomaniacos.cl/alfa.mp3",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/radio-alfa-chile-515213/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-alfa-chile-515213/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-490796",
-      "name": "Recital Radio",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 80",
-        "Años 90"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/ae6kbksukrf7.png",
-      "website": "https://mytuner-radio.com/es/emisora/recital-radio-490796/",
-      "streams": [
-        {
-          "url": "https://recital-zikoxweb2.radioca.st/",
-          "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/recital-radio-490796/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/recital-radio-490796/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-469874",
-      "name": "Retro Music Uruguay",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 80",
-        "Años 90"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/qxbuy8v9crdb.png",
-      "website": "https://mytuner-radio.com/es/emisora/retro-music-uruguay-469874/",
-      "streams": [
-        {
-          "url": "https://retroleo-zikoxweb.radioca.st/",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/retro-music-uruguay-469874/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/retro-music-uruguay-469874/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-471259",
-      "name": "Radio Deejay Ec",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 90"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/nwapqna9vaue.png",
-      "website": "https://mytuner-radio.com/es/emisora/radio-deejay-ecuador-471259/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/9zh4yhnaqy8uv",
-          "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/radio-deejay-ecuador-471259/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-deejay-ecuador-471259/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-470639",
-      "name": "Radio DJ's Retro",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 80",
-        "Años 90",
-        "Años 2000"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/639/djs-retro-la-radio-retro.fe3346a6.png",
-      "website": "https://radio.djsretro.com/",
-      "streams": [
-        {
-          "url": "https://www.streamingrv.com:8000/stream",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/djs-retro-la-radio-retro-470639/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/djs-retro-la-radio-retro-470639/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-475460",
-      "name": "Radio Digital Ecuador",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 80",
-        "Años 90"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/ssrwkqb8ahxb.jpg",
-      "website": "https://mytuner-radio.com/es/emisora/radio-digital-ecuador-475460/",
-      "streams": [
-        {
-          "url": "https://stream.zeno.fm/ed7k8qs1a5zuv",
-          "format": "mp3",
-          "source": "https://mytuner-radio.com/es/emisora/radio-digital-ecuador-475460/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/radio-digital-ecuador-475460/",
-      "verifiedAt": "2026-12-26"
-    },
-    {
-      "id": "tema-mytuner-506965",
-      "name": "Bloom Radio",
-      "band": "Online",
-      "categories": [
-        "Retro",
-        "Años 90",
-        "Años 2000"
-      ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/965/bloom-radio-ecuador.bcde5edc.png",
-      "website": "https://mytuner-radio.com/es/emisora/bloom-radio-ecuador-506965/",
-      "streams": [
-        {
-          "url": "https://streaming.viphosting.cl/8288/stream",
-          "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/bloom-radio-ecuador-506965/"
-        }
-      ],
-      "source": "https://mytuner-radio.com/es/emisora/bloom-radio-ecuador-506965/",
+      "source": "https://mytuner-radio.com/es/emisora/mas-radio-959-fm-498999/",
       "verifiedAt": "2026-12-26"
     },
     {
       "id": "tema-mytuner-515151",
-      "name": "Radio Urbana 95.2",
+      "name": "Radio Urbana 95.2 FM",
       "band": "Online",
       "categories": [
         "Retro",
@@ -8621,26 +8340,51 @@
       "verifiedAt": "2026-12-26"
     },
     {
-      "id": "tema-mytuner-499725",
-      "name": "Sinai Workshop",
+      "id": "tema-mytuner-482831",
+      "name": "Kiss FM 91.6 FM",
+      "band": "Online",
+      "categories": [
+        "Retro",
+        "Años 90"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/831/kiss-music-fm.f5fc5ea5.png",
+      "website": "https://www.kissfm.es/",
+      "streams": [
+        {
+          "url": "https://adhandler.kissfmradio.cires21.com/get_link?url=https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3&lang=es&gdpr=0&gdpr_consent=null",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/kiss-music-fm-482831/"
+        },
+        {
+          "url": "https://frontend.streamonkey.net/fhn-gong971/stream/mp3",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/kiss-music-fm-482831/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/kiss-music-fm-482831/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "tema-mytuner-495811",
+      "name": "Radio Universal 95.5 FM",
       "band": "Online",
       "categories": [
         "Retro",
         "Años 80",
         "Años 90"
       ],
-      "logo": "https://static2.mytuner.mobi/media/tvos_radios/UPSFudAvfs.png",
-      "website": "https://venezuela.gt/",
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/811/radio-universal-955-fm.d1c22c34.png",
+      "website": "https://radioarg.net/radio-universal",
       "streams": [
         {
-          "url": "https://radio.forensedigital.gt:8070/stream",
+          "url": "https://masservidor.net:7327//;type=mp3",
           "format": "aac",
-          "source": "https://mytuner-radio.com/es/emisora/sinai-workshop-499725/"
+          "source": "https://mytuner-radio.com/es/emisora/radio-universal-955-fm-495811/"
         }
       ],
-      "source": "https://mytuner-radio.com/es/emisora/sinai-workshop-499725/",
+      "source": "https://mytuner-radio.com/es/emisora/radio-universal-955-fm-495811/",
       "verifiedAt": "2026-12-26"
     }
   ],
-  "thematicRevision": 1
+  "thematicRevision": 2
 }
