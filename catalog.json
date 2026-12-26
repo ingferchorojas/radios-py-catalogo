@@ -3770,18 +3770,18 @@
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         },
         {
           "url": "https://www.desdeparaguay.com/concierto",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         }
       ],
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-10T09:16:52.080652+00:00"
@@ -4201,9 +4201,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-26T03:47:12.985642+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T10:14:40.947292+00:00"
       }
     },
     {
@@ -5493,9 +5492,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T17:10:05.596744+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T10:14:40.947292+00:00"
       }
     },
     {
@@ -5861,9 +5859,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-26T02:15:11.800645+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T10:14:40.947292+00:00"
       }
     },
     {
@@ -6656,9 +6653,8 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T00:42:25.429602+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T10:14:40.947292+00:00"
       }
     },
     {
@@ -6889,9 +6885,8 @@
       ],
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-25T04:43:28.533039+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T10:14:40.947292+00:00"
       }
     },
     {
