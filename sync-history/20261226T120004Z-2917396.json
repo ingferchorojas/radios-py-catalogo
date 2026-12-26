@@ -1,0 +1,62 @@
+{
+  "baseCommit": "235d5b0c98e946ea79581fcaac3ce7e1974612f4",
+  "createdAt": "2026-12-26T12:14:01.945621+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-santalucia",
+      "name": "Radio Santa Lucía",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T12:14:00.709137+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-poder",
+      "name": "Radio Poder",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T12:14:00.709137+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-bado",
+      "name": "Radio Capitán Bado",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T12:14:00.709137+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-iturbe",
+      "name": "Radio Iturbe",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T12:14:00.709137+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-interactivafm",
+      "name": "Radio Interactiva",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T12:14:00.709137+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
