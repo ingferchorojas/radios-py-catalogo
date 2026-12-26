@@ -1,0 +1,53 @@
+{
+  "baseCommit": "717d77ffcb7006ff64271ef46909033b57d6c1d2",
+  "createdAt": "2026-12-26T16:41:52.663638+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-multiradio",
+      "name": "Multi",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T16:41:51.488058+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-misiones-fm",
+      "name": "Radio Misiones",
+      "availability": {
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-26T16:41:51.488058+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rdp-yrenda-fm",
+      "name": "Radio Yrenda",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T16:41:51.488058+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sonadorfm",
+      "name": "Radio Soñador",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T16:41:51.488058+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}

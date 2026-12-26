@@ -2554,9 +2554,8 @@
       "source": "https://www.desdeparaguay.com/multiradio",
       "verifiedAt": "2026-12-26",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T14:46:52.690381+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T16:41:51.488058+00:00"
       }
     },
     {
@@ -4202,8 +4201,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T10:14:40.947292+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-26T16:41:51.488058+00:00"
       }
     },
     {
@@ -4428,9 +4428,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-13T21:15:34.308539+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-26T16:41:51.488058+00:00"
       }
     },
     {
@@ -5637,8 +5636,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T08:46:24.832334+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T16:41:51.488058+00:00"
       }
     },
     {
