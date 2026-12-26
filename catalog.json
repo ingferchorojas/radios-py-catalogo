@@ -1885,8 +1885,9 @@
       "source": "https://www.desdeparaguay.com/universocde",
       "verifiedAt": "2026-12-26",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T07:16:30.932938+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T15:43:40.996206+00:00"
       }
     },
     {
@@ -3438,8 +3439,9 @@
       "source": "https://www.desdeparaguay.com/700",
       "verifiedAt": "2026-12-24",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T08:15:50.250500+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T15:43:40.996206+00:00"
       }
     },
     {
@@ -3580,8 +3582,9 @@
       ],
       "verifiedAt": "2026-12-25",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T11:13:26.021261+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T15:43:40.996206+00:00"
       }
     },
     {
@@ -6984,8 +6987,9 @@
       ],
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T12:14:00.709137+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T15:43:40.996206+00:00"
       }
     },
     {
