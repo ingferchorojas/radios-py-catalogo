@@ -1,0 +1,84 @@
+{
+  "baseCommit": "604bf3973606f1dbc729a41790c175dab9e28085",
+  "createdAt": "2026-12-26T09:43:38.879601+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rdp-koejufm91-5",
+      "name": "Radio Ko’eju",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T09:43:37.702757+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-classic",
+      "name": "Radio Classic",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T09:43:37.702757+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-takuara",
+      "name": "Radio Takuara",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T09:43:37.702757+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-emisoralider",
+      "name": "Radio Emisora Lider",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T09:43:37.702757+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-6deenero",
+      "name": "Radio 6 de Enero",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T09:43:37.702757+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-agro-yguazu-fm",
+      "name": "Radio Agro Yguazú",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T09:43:37.702757+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-cafetalfm",
+      "name": "Radio Cafetal",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-26T09:43:37.702757+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
