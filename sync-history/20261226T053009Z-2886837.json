@@ -1,0 +1,19 @@
+{
+  "baseCommit": "0a43ff206bad10c35717e9df2c44d506837bab84",
+  "createdAt": "2026-12-26T05:49:48.181846+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-villaoliva",
+      "name": "Villa Oliva",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T05:49:46.897954+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
