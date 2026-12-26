@@ -1,0 +1,19 @@
+{
+  "baseCommit": "67c0c71455e05eb0d3d89e6b8a0405f87517d4a8",
+  "createdAt": "2026-12-26T03:17:48.794530+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-santalucia",
+      "name": "Radio Santa Lucía",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T03:17:47.571769+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}

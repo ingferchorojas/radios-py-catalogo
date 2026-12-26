@@ -5008,8 +5008,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-25T06:15:45.030381+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-26T03:17:47.571769+00:00"
       }
     },
     {
