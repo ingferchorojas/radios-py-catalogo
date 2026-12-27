@@ -7164,6 +7164,28 @@
         "reason": "connection",
         "checkedAt": "2026-12-27T00:47:41.645667+00:00"
       }
+    },
+    {
+      "id": "reggaeton-clasicos",
+      "name": "Reggaetón Clásicos",
+      "city": "Independencia",
+      "department": "Guairá",
+      "frequency": "Online",
+      "band": "FM",
+      "categories": [
+        "Reguetón"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/026/reggaeton-clasicos.456af120.jpg",
+      "website": "https://zeno.fm/radio/reggaeton-clasicos-nhgw/",
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/0adkntz03hsuv",
+          "format": "mp3",
+          "source": "https://zeno.fm/radio/reggaeton-clasicos-nhgw/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/reggaeton-clasicos-502026/",
+      "verifiedAt": "2026-12-26"
     }
   ],
   "thematicStations": [],
