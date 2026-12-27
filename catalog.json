@@ -7186,6 +7186,209 @@
       ],
       "source": "https://mytuner-radio.com/es/emisora/reggaeton-clasicos-502026/",
       "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "mytuner-468125",
+      "name": "Románticas del Ayer Radio",
+      "city": "Lambaré",
+      "department": "Central",
+      "frequency": "Online",
+      "band": "FM",
+      "categories": [
+        "Romántica"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/LXNZ2TBBMv.jpg",
+      "website": "https://zeno.fm/romanticasdelayer/",
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/ge6pacdcreruv",
+          "format": "mp3",
+          "source": "https://zeno.fm/romanticasdelayer/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/romanticas-del-ayer-radio-468125/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "mytuner-500007",
+      "name": "Recuerda",
+      "city": "Abu Dabi",
+      "department": "Mundo",
+      "frequency": "Online",
+      "band": "FM",
+      "categories": [
+        "Romántica"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/007/recuerda.ec023a93.png",
+      "website": "https://recuerda.streeemer.com/public/recuerda",
+      "streams": [
+        {
+          "url": "https://recuerda.streeemer.com/listen/recuerda/radio.mp3",
+          "format": "mp3",
+          "source": "https://recuerda.streeemer.com/public/recuerda"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/recuerda-500007/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "mytuner-442934",
+      "name": "Viejitas Pero Bonitas Radio",
+      "city": "Mundo",
+      "department": "Mundo",
+      "frequency": "Online",
+      "band": "FM",
+      "categories": [
+        "Clásicos en español"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/pyf7yfvvqh2k.jpg",
+      "website": "https://zeno.fm/radio/viejitas-pero-bonitas-radio/",
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/k8yuexp35k0uv",
+          "format": "aac",
+          "source": "https://zeno.fm/radio/viejitas-pero-bonitas-radio/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/viejitas-pero-bonitas-radio-442934/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "mytuner-492680",
+      "name": "Wonder 80’s",
+      "city": "Lisboa",
+      "department": "Mundo",
+      "frequency": "Online",
+      "band": "FM",
+      "categories": [
+        "Años 80"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/680/wonder-80s.46eec212.jpg",
+      "website": "https://80.streeemer.com/public/80s",
+      "streams": [
+        {
+          "url": "https://80.streeemer.com/listen/80s/radio.mp3",
+          "format": "mp3",
+          "source": "https://80.streeemer.com/public/80s"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/wonder-80s-492680/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "mytuner-500005",
+      "name": "80s Pop Vibes",
+      "city": "Dubái",
+      "department": "Mundo",
+      "frequency": "Online",
+      "band": "FM",
+      "categories": [
+        "Años 80"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/005/oldies-vibes.89fd564b.png",
+      "website": "https://oldies.streeemer.com/public/oldies",
+      "streams": [
+        {
+          "url": "https://oldies.streeemer.com/listen/oldies/radio.mp3",
+          "format": "mp3",
+          "source": "https://oldies.streeemer.com/public/oldies"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/oldies-vibes-500005/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "mytuner-502650",
+      "name": "Amour",
+      "city": "Dubái",
+      "department": "Mundo",
+      "frequency": "Online",
+      "band": "FM",
+      "categories": [
+        "Romántica"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/650/amour-waves.c8b4a87c.jpg",
+      "website": "https://amour.funstream.net/public/amour_waves",
+      "streams": [
+        {
+          "url": "https://amour.funstream.net/listen/amour_waves/radio.mp3",
+          "format": "mp3",
+          "source": "https://amour.funstream.net/public/amour_waves"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/amour-502650/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "mytuner-492112",
+      "name": "Cumbia Gruperas Éxitos Inmortales Radio",
+      "city": "Lambaré",
+      "department": "Central",
+      "frequency": "Online",
+      "band": "FM",
+      "categories": [
+        "Cumbia"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/zDvSYyuvCF.png",
+      "website": "https://mytuner-radio.com/es/emisora/cumbia-gruperas-exitos-inmortales-radio-492112/",
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/thzq84ehbpquv",
+          "format": "mp3",
+          "source": "https://mytuner-radio.com/es/emisora/cumbia-gruperas-exitos-inmortales-radio-492112/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/cumbia-gruperas-exitos-inmortales-radio-492112/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "mytuner-466362",
+      "name": "Esto es KchaK con Monchi Bogarín Radio",
+      "city": "Lambaré",
+      "department": "Central",
+      "frequency": "Online",
+      "band": "FM",
+      "categories": [
+        "Cachaca"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/fRRHKYudbm.png",
+      "website": "https://zeno.fm/radio/esto-es-kchak-con-monchi-bogarin-radio/",
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/ch1z10swchruv",
+          "format": "mp3",
+          "source": "https://zeno.fm/radio/esto-es-kchak-con-monchi-bogarin-radio/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/esto-es-cerro-con-monchi-bogarin-radio-466362/",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "id": "mytuner-490846",
+      "name": "Radio Purahei PY",
+      "city": "Encarnación",
+      "department": "Itapúa",
+      "frequency": "Online",
+      "band": "FM",
+      "categories": [
+        "Folclore"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/846/radio-purahei-py.782c7e8f.jpg",
+      "website": "https://zeno.fm/radio/radio-purahei-py/",
+      "streams": [
+        {
+          "url": "https://cast4.asurahosting.com/proxy/urbiet/live",
+          "format": "mp3",
+          "source": "https://radios-paraguay.com/339-radio-purahei-py.html"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/radio-purahei-py-490846/",
+      "verifiedAt": "2026-12-26",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-27T01:53:15.244784+00:00"
+      }
     }
   ],
   "thematicStations": [],
