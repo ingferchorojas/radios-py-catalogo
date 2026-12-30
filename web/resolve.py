@@ -3,15 +3,18 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
+from hashlib import sha256
 from html import unescape
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import json
 from pathlib import Path
+from threading import BoundedSemaphore, Lock
+from time import monotonic
 import re
 from urllib.parse import urlsplit
-from urllib.request import build_opener, HTTPRedirectHandler, Request
+from urllib.request import build_opener, HTTPRedirectHandler, Request, urlopen
 
-from build import safe_url
+from build import BRAND, CATALOG, cards, is_listed, safe_url, slug, station_page, validate
 
 DESDE = 'www.desdeparaguay.com'
 ASPEN = 'www.radioaspen.com.py'
@@ -72,7 +75,39 @@ def resolve(stream):
 
 @lru_cache(maxsize=3)
 def read_stations(path):
-    return {s['id']: s['streams'] for s in json.loads(path.read_bytes())['stations']}
+    return index_catalog(path.read_bytes())
+
+
+def index_catalog(raw):
+    stations = validate(json.loads(raw))
+    return {station['id']: station for station in stations}
+
+
+class Catalog:
+    def __init__(self, published, live=False):
+        self.published = published
+        self.live = live
+        self.last_good = None
+        self.next_attempt = 0
+        self.lock = Lock()
+
+    def stations(self):
+        if self.live and monotonic() >= self.next_attempt and self.lock.acquire(blocking=False):
+            try:
+                if monotonic() >= self.next_attempt:
+                    self.next_attempt = monotonic() + 30
+                    request = Request(CATALOG, headers={'User-Agent': BRAND, 'Cache-Control': 'no-cache'})
+                    try:
+                        with urlopen(request, timeout=4) as response:
+                            raw = response.read(2_000_001)
+                        if len(raw) > 2_000_000:
+                            raise ValueError('Catálogo demasiado grande')
+                        self.last_good = index_catalog(raw)
+                    except (OSError, ValueError, TypeError, KeyError):
+                        pass
+            finally:
+                self.lock.release()
+        return self.last_good or read_stations(self.published.resolve())
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -80,24 +115,38 @@ class Handler(BaseHTTPRequestHandler):
         self.request.settimeout(12)
         super().setup()
 
-    def send_json(self, status, body):
+    def send_json(self, status, body, *, revalidate=False):
         payload = json.dumps(body, separators=(',', ':')).encode()
+        if revalidate:
+            tag = '"' + sha256(payload).hexdigest() + '"'
+            if self.headers.get('If-None-Match') == tag:
+                self.send_response(304)
+                self.send_header('ETag', tag)
+                self.send_header('Cache-Control', 'no-cache')
+                self.end_headers()
+                return
         self.send_response(status)
+        if revalidate:
+            self.send_header('ETag', tag)
         self.send_header('Content-Type', 'application/json; charset=utf-8')
-        self.send_header('Cache-Control', 'no-store')
+        self.send_header('Cache-Control', 'no-cache' if revalidate else 'no-store')
         self.send_header('Content-Length', str(len(payload)))
         self.end_headers()
         self.wfile.write(payload)
 
     def do_GET(self):
         path = urlsplit(self.path).path
+        if path == '/api/catalogo' or path.startswith('/api/ficha/'):
+            self.serve_directory(path)
+            return
         lookup = re.fullmatch(r'/api/emisora/([a-z0-9-]{1,80})(?:/([0-7]))?', path)
         if not lookup:
             self.send_json(404, {'error': 'No encontrado'})
             return
         station_id, index = lookup.groups()
         try:
-            streams = read_stations(self.server.catalog.resolve()).get(station_id)
+            station = self.server.catalog.stations().get(station_id)
+            streams = station['streams'] if station and is_listed(station) else None
         except (OSError, KeyError, ValueError):
             self.send_json(503, {'error': 'Catálogo no disponible'})
             return
@@ -121,6 +170,35 @@ class Handler(BaseHTTPRequestHandler):
                 choices.append({'url': stream['url'], 'format': kind})
         self.send_json(200, {'streams': choices})
 
+    def serve_directory(self, path):
+        try:
+            catalog = self.server.catalog.stations()
+            published = read_stations(self.server.catalog.published.resolve()) if path != '/api/catalogo' else {}
+        except (OSError, KeyError, ValueError, TypeError):
+            self.send_json(503, {'error': 'Catálogo no disponible'})
+            return
+        stations = sorted((s for s in catalog.values() if is_listed(s)), key=lambda s: (slug(s['name']), s['id']))
+        if path == '/api/catalogo':
+            departments = sorted({s['department'] for s in stations} - {'Sin confirmar'}, key=slug)
+            self.send_json(200, {'html': cards(stations), 'departments': departments}, revalidate=True)
+            return
+        station = catalog.get(path.removeprefix('/api/ficha/'))
+        if station is None or not is_listed(station):
+            self.send_json(404, {'error': 'No encontrado'})
+            return
+        group = [s for s in stations if s['department'] == station['department']]
+        related = sorted((s for s in group if s != station), key=lambda s: s['city'] != station['city'])[:6]
+        has_department = station['department'] != 'Sin confirmar' and any(
+            s['department'] == station['department'] and is_listed(s) for s in published.values()
+        )
+        body = station_page(station, has_department, related).encode()
+        self.send_response(200)
+        self.send_header('Content-Type', 'text/html; charset=utf-8')
+        self.send_header('Cache-Control', 'no-store')
+        self.send_header('Content-Length', str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
     def log_message(self, *_):
         pass
 
@@ -128,9 +206,10 @@ class Handler(BaseHTTPRequestHandler):
 class Server(HTTPServer):
     request_queue_size = 24
 
-    def __init__(self, catalog, port):
-        self.catalog = catalog
+    def __init__(self, catalog, port, live=False):
+        self.catalog = Catalog(catalog, live)
         self.pool = ThreadPoolExecutor(max_workers=8)
+        self.slots = BoundedSemaphore(24)
         super().__init__(('127.0.0.1', port), Handler)
 
     def process_request(self, request, address):
@@ -151,12 +230,10 @@ class Server(HTTPServer):
 
 
 if __name__ == '__main__':
-    from threading import BoundedSemaphore
-
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--catalog', type=Path, required=True)
     parser.add_argument('--port', type=int, default=18771)
+    parser.add_argument('--live-catalog', action='store_true')
     args = parser.parse_args()
-    server = Server(args.catalog, args.port)
-    server.slots = BoundedSemaphore(24)
+    server = Server(args.catalog, args.port, args.live_catalog)
     server.serve_forever()

@@ -6,7 +6,7 @@ Wants=network-online.target
 [Service]
 User=radios-web
 Group=radios-web
-ExecStart=/usr/bin/python3 -B /opt/radiosparaguayas/resolve.py --catalog /var/www/radiosparaguayas/current/catalog.json
+ExecStart=/usr/bin/python3 -B /opt/radiosparaguayas/resolve.py --catalog /var/www/radiosparaguayas/current/catalog.json --live-catalog
 Restart=on-failure
 RestartSec=3
 NoNewPrivileges=yes

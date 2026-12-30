@@ -37,8 +37,8 @@ def safe_url(value):
 
 
 def validate(catalog):
-    stations = catalog.get('stations', [])
-    if catalog.get('version') != 1 or not 1 <= len(stations) <= 500:
+    stations = catalog.get('stations') if isinstance(catalog, dict) else None
+    if not isinstance(stations, list) or catalog.get('version') != 1 or not 1 <= len(stations) <= 500:
         raise ValueError('Catálogo incompatible')
     ids = set()
     for s in stations:
@@ -60,6 +60,10 @@ def validate(catalog):
             if stream['format'] not in ('mp3', 'aac', 'hls') or not safe_url(stream['url']):
                 raise ValueError('Audio incompatible')
     return stations
+
+
+def is_listed(station):
+    return (station.get("availability") or {}).get("status") != "unavailable"
 
 
 def slug(value):
@@ -146,7 +150,13 @@ def logo(s, size=64, lazy=True):
     return f'<span class="station-logo" aria-hidden="true"><span>{escape(s["name"][:1].upper())}</span>{picture}</span>'
 
 
+def frequency(s):
+    return 'Online' if s['frequency'].casefold() == 'online' else f'{s["frequency"]} {s["band"]}'
+
+
 def location(s):
+    if s['department'] in ('Capital', 'Mundo', 'Sin confirmar'):
+        return s['city']
     return s['city'] if s['city'] == s['department'] else f'{s["city"]}, {s["department"]}'
 
 
@@ -163,21 +173,21 @@ def cards(stations):
     for s in stations:
         href, name = escape(station_url(s)), escape(s['name'])
         loc, band = escape(location(s)), escape(s['band'])
-        freq = escape(s['frequency'])
+        freq = escape(frequency(s))
         terms = escape(' '.join([s['name'], s['city'], s['department'], *s['categories'], s['frequency'], s['band']]))
         markup.append(f'''<li class="station-card" data-card data-terms="{terms}" data-band="{band}" data-department="{escape(s['department'])}">
 <a class="station-link" href="{href}">{logo(s)}<span class="station-text"><strong>{name}</strong><span>{loc}</span></span></a>
-<span class="frequency">{freq} {band}</span>{player_button(s)}</li>''')
+<span class="frequency">{freq}</span>{player_button(s)}</li>''')
     return '<ul class="station-grid" id="station-list">' + ''.join(markup) + '</ul>'
 
 
-def directory(stations, departments=None):
+def directory(stations, departments=None, *, department=None):
     count = len(stations)
     select = ''
     if departments:
         select = '<label>Departamento<select id="department-filter"><option value="">Todos</option>' + ''.join(
             f'<option>{escape(d)}</option>' for d in departments) + '</select></label>'
-    return f'''<section class="catalog" id="catalogo" aria-labelledby="catalog-title">
+    return f'''<section class="catalog" id="catalogo" data-live-department="{escape(department or '')}" aria-labelledby="catalog-title">
 <div class="section-heading"><h2 id="catalog-title">Emisoras de radio</h2><p id="result-count" role="status" aria-atomic="true">{count} emisoras</p></div>
 <form class="filters" id="filters" role="search" aria-label="Filtrar emisoras" hidden>
 <label class="search">Buscar emisora<input id="search" type="search" placeholder="Nombre, ciudad o frecuencia" autocomplete="off"></label>
@@ -186,20 +196,35 @@ def directory(stations, departments=None):
 {cards(stations)}<p class="empty" id="no-results" hidden>No encontramos emisoras con esos filtros.</p></section>'''
 
 
+def department_name(department):
+    return {'Capital': 'Asunción', 'Mundo': 'Internacionales'}.get(department, department)
+
+
 def department_cards(groups):
     return '<ul class="department-grid">' + ''.join(
-        f'<li><a href="{department_url(d)}"><strong>{escape(d)}</strong><span>{len(items)} {"emisora" if len(items) == 1 else "emisoras"}</span></a></li>'
+        f'<li><a href="{department_url(d)}"><strong>{escape(department_name(d))}</strong><span>{len(items)} {"emisora" if len(items) == 1 else "emisoras"}</span></a></li>'
         for d, items in groups.items()) + '</ul>'
 
 
 def station_page(s, group, related):
     href, name = station_url(s), s['name']
-    freq, loc = f'{s["frequency"]} {s["band"]}', location(s)
-    title = f'{name} {freq} en vivo | {BRAND}'
-    desc = f'Escuchá {name} {freq} en vivo desde {loc}, Paraguay. Consultá la frecuencia, el enlace de la emisora y radios de la zona.'
+    freq, loc = frequency(s), location(s)
+    label = name if freq == 'Online' else f'{name} {freq}'
+    listed = is_listed(s)
+    international = s['department'] == 'Mundo'
+    origin = (s['city'] or 'el exterior') if international else f'{loc}, Paraguay'
+    if listed:
+        title = f'{label} en vivo | {BRAND}'
+        intro = f'Escuchá {name} en vivo desde {origin}.'
+    else:
+        title = f'{label} | {BRAND}'
+        intro = f'Señal temporalmente no disponible. {name} transmite desde {origin}.'
+    details = [freq] if freq != 'Online' else []
+    details += [category for category in s['categories'] if category != 'Radio']
+    desc = f'{intro} {" · ".join(details)}.' if details else intro
     trail = [('Inicio', '/'), ('Departamentos', '/departamentos/')]
     if group:
-        trail.append((s['department'], department_url(s['department'])))
+        trail.append((department_name(s['department']), department_url(s['department'])))
     trail.append((name, href))
     breadcrumb, breadcrumb_schema = crumbs(trail)
     values = [
@@ -210,24 +235,25 @@ def station_page(s, group, related):
         ('Enlace verificado', f'<time datetime="{escape(s["verifiedAt"])}">{escape(s["verifiedAt"])}</time>'),
     ]
     facts = ''.join(f'<div><dt>{label}</dt><dd>{value}</dd></div>' for label, value in values)
-    notice = '<p class="notice">La última comprobación no detectó audio. Podés intentar reproducir la señal.</p>' if s.get('availability', {}).get('status') == 'unavailable' else ''
+    play = player_button(s, True) if listed else '<a class="listen" href="/#catalogo">Buscar otras emisoras</a>'
     ext = f'<a class="out-link" href="{escape(s["website"])}">Sitio de la emisora</a>'
     if s['source'] != s['website']:
         ext += f'<a class="out-link" href="{escape(s["source"])}">Fuente del catálogo</a>'
     content = f'''{breadcrumb}<article class="detail">
 <div class="detail-top">{logo(s, 96, False)}<div><p class="kicker">{escape(freq)} · {escape(loc)}</p><h1>{escape(name)}</h1></div></div>
-<p class="intro">Escuchá {escape(name)} en vivo desde {escape(loc)}, Paraguay.</p>
-{notice}<div class="detail-actions">{player_button(s, True)}{ext}</div>
+<p class="intro">{escape(intro)}</p>
+<div class="detail-actions">{play}{ext}</div>
 <dl class="facts">{facts}</dl></article>'''
     if related:
         content += '<section class="catalog" aria-labelledby="related"><h2 id="related">Más radios de la zona</h2>' + cards(related) + '</section>'
-    radio = schema('RadioStation', name=name, url=ORIGIN + href,
-                   address={'@type': 'PostalAddress', 'addressLocality': s['city'],
-                            'addressRegion': s['department'], 'addressCountry': 'PY'})
+    radio = schema('RadioStation', name=name, url=ORIGIN + href, description=desc)
+    if not international:
+        radio['address'] = {'@type': 'PostalAddress', 'addressLocality': s['city'],
+                            'addressRegion': department_name(s['department']), 'addressCountry': 'PY'}
     if s['logo']:
         radio['logo'] = s['logo']
         radio['image'] = s['logo']
-    return page(title, desc, href, content, (radio, breadcrumb_schema), image=s['logo'] or SOCIAL)
+    return page(title, desc, href, content, (radio, breadcrumb_schema), image=s['logo'] or SOCIAL, index=listed)
 
 
 def write(root, path, data):
@@ -239,7 +265,8 @@ def write(root, path, data):
 
 
 def render(root, catalog, raw):
-    stations = sorted(validate(catalog), key=lambda s: (slug(s['name']), s['id']))
+    all_stations = sorted(validate(catalog), key=lambda s: (slug(s['name']), s['id']))
+    stations = [s for s in all_stations if is_listed(s)]
     groups = defaultdict(list)
     for s in stations:
         if s['department'] != 'Sin confirmar':
@@ -252,9 +279,9 @@ def render(root, catalog, raw):
 <h1 id="hero-title">Radios de Paraguay</h1>
 <p>Escuchá emisoras AM y FM de todo el país. Encontrá tu radio por nombre, ciudad o frecuencia.</p>
 <a href="#catalogo" class="listen">Explorar emisoras</a></div></section>'''
-    home_schema = schema('WebSite', name=BRAND, url=ORIGIN, inLanguage='es-PY', description=DESCRIPTION)
+    home_schema = schema('WebSite', name=BRAND, url=ORIGIN + '/', alternateName='Radios PY', inLanguage='es-PY', description=DESCRIPTION)
     write(root, '/', page('Radios de Paraguay en vivo', DESCRIPTION, '/',
-                          hero + directory(stations, groups), (home_schema,), hero=True))
+                          hero + directory(stations, groups) + '<section class="catalog" aria-labelledby="regions"><h2 id="regions">Radios por departamento</h2>' + department_cards(groups) + '</section>', (home_schema,), hero=True))
     dept_title = 'Radios por departamento'
     dept_desc = 'Explorá radios AM y FM en vivo de Paraguay por departamento y encontrá emisoras de tu ciudad.'
     trail, breadcrumb = crumbs([('Inicio', '/'), ('Departamentos', '/departamentos/')])
@@ -264,15 +291,25 @@ def render(root, catalog, raw):
     for dep, items in groups.items():
         path = department_url(dep)
         paths.append(path)
-        title = f'Radios de {dep} en vivo' if dep != 'Capital' else 'Radios de Asunción en vivo'
-        desc = f'Escuchá {len(items)} emisoras AM y FM de {dep}, Paraguay. Buscá por ciudad, nombre o frecuencia.'
-        trail, breadcrumb = crumbs([('Inicio', '/'), ('Departamentos', '/departamentos/'), (dep, path)])
+        if dep == 'Mundo':
+            title = 'Radios internacionales en vivo'
+            desc = f'Escuchá {len(items)} emisoras internacionales en vivo. Buscá por ciudad, nombre o frecuencia.'
+        else:
+            area = 'Asunción' if dep == 'Capital' else dep
+            title = f'Radios de {area} en vivo'
+            desc = f'Escuchá {len(items)} emisoras AM y FM de {area}, Paraguay. Buscá por ciudad, nombre o frecuencia.'
+        cities = sorted({station['city'] for station in items}, key=slug)
+        city_summary = ''
+        if len(cities) > 1:
+            city_summary = f'<p>Ciudades del catálogo: {escape(", ".join(cities))}.</p>'
+        trail, breadcrumb = crumbs([('Inicio', '/'), ('Departamentos', '/departamentos/'), (department_name(dep), path)])
         write(root, path, page(f'{title} | {BRAND}', desc, path,
-              f'{trail}<div class="subhead"><h1>{escape(title)}</h1><p>{escape(desc)}</p></div>{directory(items)}',
+              f'{trail}<div class="subhead"><h1>{escape(title)}</h1><p>{escape(desc)}</p>{city_summary}</div>{directory(items, department=dep)}',
               (schema('CollectionPage', name=title, url=ORIGIN + path), breadcrumb)))
-    for s in stations:
+    for s in all_stations:
         path = station_url(s)
-        paths.append(path)
+        if is_listed(s):
+            paths.append(path)
         group = groups.get(s['department'], [])
         related = sorted((r for r in group if r != s), key=lambda r: r['city'] != s['city'])[:6]
         write(root, path, station_page(s, group, related))

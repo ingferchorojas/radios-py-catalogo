@@ -9,9 +9,15 @@ if (filters) {
   const band = document.querySelector('#band-filter');
   const results = document.querySelector('#result-count');
   const noResults = document.querySelector('#no-results');
-  const cards = [...document.querySelectorAll('[data-card]')].map(element => ({
-    element, text: normalize(element.dataset.terms)
-  }));
+  const directory = filters.closest('[data-live-department]');
+  let list = document.querySelector('#station-list');
+  let cards;
+  const indexCards = () => {
+    cards = [...list.querySelectorAll('[data-card]')].map(element => ({
+      element, text: normalize(element.dataset.terms)
+    }));
+  };
+  indexCards();
 
   function filter() {
     const words = normalize(search.value).trim().split(/\s+/);
@@ -34,12 +40,44 @@ if (filters) {
     filter();
     search.focus();
   }));
+  if (directory) {
+    async function refreshCatalog() {
+      try {
+        const response = await fetch('/api/catalogo', { cache: 'no-cache', signal: AbortSignal.timeout(7000) });
+        if (!response.ok) return;
+        const { html, departments } = await response.json();
+        if (typeof html !== 'string' || !Array.isArray(departments) || list.contains(document.activeElement)) return;
+        const next = new DOMParser().parseFromString(html, 'text/html').querySelector('#station-list');
+        if (!next) return;
+        const scope = directory.dataset.liveDepartment;
+        if (scope) {
+          next.querySelectorAll('[data-card]').forEach(card => {
+            if (card.dataset.department !== scope) card.remove();
+          });
+        }
+        next.querySelectorAll('[data-play]').forEach(button => { button.hidden = false; });
+        list.replaceWith(next);
+        list = next;
+        if (department) {
+          const selected = department.value;
+          department.replaceChildren(new Option('Todos', ''), ...departments.map(name => new Option(name, name)));
+          if (departments.includes(selected)) department.value = selected;
+        }
+        indexCards();
+        filter();
+      } catch {
+        // The published directory remains available if the live service cannot respond.
+      }
+    }
+    void refreshCatalog();
+  }
 }
 
+document.addEventListener('error', event => {
+  if (event.target.matches?.('.station-logo img')) event.target.hidden = true;
+}, true);
 document.querySelectorAll('.station-logo img').forEach(img => {
-  const hide = () => { img.hidden = true; };
-  img.addEventListener('error', hide, { once: true });
-  if (img.complete && !img.naturalWidth) hide();
+  if (img.complete && !img.naturalWidth) img.hidden = true;
 });
 
 const player = document.querySelector('#player');
@@ -206,9 +244,10 @@ async function start(button) {
   }
 }
 
-document.querySelectorAll('[data-play]').forEach(button => {
-  button.hidden = false;
-  button.addEventListener('click', () => start(button));
+document.querySelectorAll('[data-play]').forEach(button => { button.hidden = false; });
+document.addEventListener('click', event => {
+  const button = event.target.closest('[data-play]');
+  if (button) void start(button);
 });
 
 togglePlay.addEventListener('click', async () => {
@@ -274,6 +313,8 @@ document.querySelector('#close-player').addEventListener('click', () => {
   player.hidden = true;
   resetAudio();
   report('');
-  if (opener && !opener.closest('[hidden]')) opener.focus();
+  const returnTo = opener?.isConnected ? opener : [...document.querySelectorAll('[data-play]')]
+    .find(button => button.dataset.play === opener?.dataset.play);
+  if (returnTo && !returnTo.closest('[hidden]')) returnTo.focus();
   else if (filters) document.querySelector('#search').focus();
 });
