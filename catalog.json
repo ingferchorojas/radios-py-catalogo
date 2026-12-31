@@ -1977,14 +1977,20 @@
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/mov660/mov660.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/660"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/660",
+          "format": "hls",
+          "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/mov660/mov660.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/660"
         }
       ],
       "source": "https://www.desdeparaguay.com/660",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-31",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-31T03:20:01.704511+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T07:27:06.091667+00:00"
       }
     },
     {
@@ -3771,14 +3777,20 @@
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movcentro/movcentro.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/centro"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/centro",
+          "format": "hls",
+          "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movcentro/movcentro.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/centro"
         }
       ],
       "source": "https://www.desdeparaguay.com/centro",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-31",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T14:13:31.316601+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T07:27:06.091667+00:00"
       }
     },
     {
@@ -5449,9 +5461,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T00:56:34.822234+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T07:27:06.091667+00:00"
       }
     },
     {
@@ -7108,9 +7119,8 @@
       ],
       "verifiedAt": "2026-12-17",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T19:18:38.603611+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T07:27:06.091667+00:00"
       }
     },
     {
@@ -7681,6 +7691,28 @@
       ],
       "source": "https://mytuner-radio.com/es/emisora/clasicos-del-vallenato-493681/",
       "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "rep-sinfrontera",
+      "name": "Radio Sin Frontera",
+      "city": "Filadelfia",
+      "department": "Boquerón",
+      "frequency": "106.7",
+      "band": "FM",
+      "categories": [
+        "Radio"
+      ],
+      "logo": "https://www.radiosenpy.com/apk/imagenes/sinfrontera.jpg",
+      "website": "https://www.radiosenparaguay.com/sinfrontera",
+      "source": "https://www.radiosenparaguay.com/sinfrontera",
+      "streams": [
+        {
+          "url": "https://stream.radiosenpy.net/8170/;",
+          "source": "https://www.radiosenparaguay.com/sinfrontera",
+          "format": "aac"
+        }
+      ],
+      "verifiedAt": "2026-12-31"
     }
   ],
   "thematicStations": [],
