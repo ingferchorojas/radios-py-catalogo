@@ -2070,6 +2070,13 @@
           "url": "https://www.desdeparaguay.com/lacosta",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movlacosta/movlacosta.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/lacosta"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/lacosta",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movlacosta/movlacosta.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/lacosta"
         },
@@ -2078,13 +2085,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movlacosta/movlacosta.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/lacosta"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/lacosta",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movlacosta/movlacosta.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/lacosta"
         }
       ],
@@ -2148,6 +2148,13 @@
           "url": "https://www.desdeparaguay.com/kaaguazu",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movkaaguazu/movkaaguazu.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/kaaguazu"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/kaaguazu",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movkaaguazu/movkaaguazu.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/kaaguazu"
         },
@@ -2156,13 +2163,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movkaaguazu/movkaaguazu.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/kaaguazu"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/kaaguazu",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movkaaguazu/movkaaguazu.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/kaaguazu"
         }
       ],
@@ -2226,6 +2226,13 @@
           "url": "https://www.desdeparaguay.com/delsol",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movdelsol/movdelsol.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/delsol"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/delsol",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movdelsol/movdelsol.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/delsol"
         },
@@ -2234,13 +2241,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movdelsol/movdelsol.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/delsol"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/delsol",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movdelsol/movdelsol.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/delsol"
         }
       ],
@@ -2268,6 +2268,13 @@
           "url": "https://www.desdeparaguay.com/fiesta",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movfiesta/movfiesta.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/fiesta"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/fiesta",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movfiesta/movfiesta.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/fiesta"
         },
@@ -2276,13 +2283,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movfiesta/movfiesta.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/fiesta"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/fiesta",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movfiesta/movfiesta.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/fiesta"
         }
       ],
@@ -2310,6 +2310,13 @@
           "url": "https://www.desdeparaguay.com/radiomas",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movradiomas/movradiomas.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/radiomas"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/radiomas",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movradiomas/movradiomas.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/radiomas"
         },
@@ -2318,13 +2325,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movradiomas/movradiomas.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/radiomas"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/radiomas",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movradiomas/movradiomas.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/radiomas"
         }
       ],
@@ -3237,8 +3237,9 @@
       "source": "https://www.desdeparaguay.com/republica",
       "verifiedAt": "2026-12-31",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-04T01:14:11.201638+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T05:25:17.079192+00:00"
       }
     },
     {
@@ -4647,8 +4648,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T07:44:07.862816+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-31T05:25:17.079192+00:00"
       }
     },
     {
@@ -4932,8 +4934,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T08:46:24.832334+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T05:25:17.079192+00:00"
       }
     },
     {
@@ -5246,8 +5249,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T03:52:25.102098+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-31T05:25:17.079192+00:00"
       }
     },
     {
