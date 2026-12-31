@@ -1667,19 +1667,19 @@
           "url": "https://www.desdeparaguay.com/atyra",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movatyra/movatyra.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movatyra/movatyra.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/atyra"
         },
         {
           "url": "https://www.desdeparaguay.com/atyra",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movatyra/movatyra.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movatyra/movatyra.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/atyra"
         }
       ],
       "source": "https://www.desdeparaguay.com/atyra",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-30",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-25T12:41:35.752235+00:00"
@@ -3714,8 +3714,9 @@
       ],
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-27T01:18:38.635689+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T01:18:09.411009+00:00"
       }
     },
     {
@@ -3887,8 +3888,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T09:14:14.204764+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-31T01:18:09.411009+00:00"
       }
     },
     {
@@ -4959,8 +4961,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T09:14:14.204764+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T01:18:09.411009+00:00"
       }
     },
     {
@@ -5430,8 +5433,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T08:46:24.832334+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-31T01:18:09.411009+00:00"
       }
     },
     {
@@ -5807,8 +5811,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T20:49:00.437989+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T01:18:09.411009+00:00"
       }
     },
     {
@@ -6040,8 +6045,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T13:44:25.004712+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T01:18:09.411009+00:00"
       }
     },
     {
