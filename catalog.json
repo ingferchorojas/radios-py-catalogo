@@ -358,8 +358,9 @@
       "source": "https://www.desdeparaguay.com/780",
       "verifiedAt": "2026-11-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T16:52:54.073067+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T21:44:38.157340+00:00"
       }
     },
     {
@@ -630,8 +631,9 @@
       "source": "https://www.desdeparaguay.com/1000",
       "verifiedAt": "2026-11-02",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T14:24:53.071558+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T21:44:38.157340+00:00"
       }
     },
     {
@@ -705,8 +707,9 @@
       "source": "https://www.desdeparaguay.com/1020",
       "verifiedAt": "2026-12-23",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T14:24:53.071558+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T21:44:38.157340+00:00"
       }
     },
     {
@@ -882,8 +885,9 @@
       "source": "https://www.desdeparaguay.com/canal100",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T14:24:53.071558+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T21:44:38.157340+00:00"
       }
     },
     {
@@ -1244,8 +1248,9 @@
       "source": "https://www.desdeparaguay.com/go",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T23:51:29.335973+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T21:44:38.157340+00:00"
       }
     },
     {
@@ -1531,8 +1536,9 @@
       "source": "https://www.desdeparaguay.com/romance",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T16:52:54.073067+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T21:44:38.157340+00:00"
       }
     },
     {
@@ -1566,8 +1572,9 @@
       "source": "https://www.desdeparaguay.com/tropicalia",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T18:56:25.505436+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T21:44:38.157340+00:00"
       }
     },
     {
@@ -5883,9 +5890,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T18:56:25.505436+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T21:44:38.157340+00:00"
       }
     },
     {
@@ -6330,9 +6336,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T20:26:12.127610+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T21:44:38.157340+00:00"
       }
     },
     {
