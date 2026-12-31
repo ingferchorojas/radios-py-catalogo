@@ -1,0 +1,29 @@
+{
+  "baseCommit": "29048337ec5b4d3b61084f27f893cfecef6b187e",
+  "createdAt": "2026-12-31T07:57:22.877139+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-sanjuan",
+      "name": "Radio San Juan",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T07:57:21.805611+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-yukeri",
+      "name": "Radio Yukeri",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T07:57:21.805611+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}

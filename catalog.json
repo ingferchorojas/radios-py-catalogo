@@ -5722,9 +5722,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T00:56:34.822234+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T07:57:21.805611+00:00"
       }
     },
     {
@@ -6850,9 +6849,8 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T20:49:00.437989+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T07:57:21.805611+00:00"
       }
     },
     {
