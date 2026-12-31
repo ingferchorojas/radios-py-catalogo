@@ -77,9 +77,8 @@
       "source": "https://www.radioaspen.com.py/",
       "verifiedAt": "2026-11-04",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T15:27:38.658828+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T16:52:54.073067+00:00"
       }
     },
     {
@@ -358,9 +357,8 @@
       "source": "https://www.desdeparaguay.com/780",
       "verifiedAt": "2026-11-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T13:58:09.767267+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T16:52:54.073067+00:00"
       }
     },
     {
@@ -1135,9 +1133,8 @@
       "source": "https://www.desdeparaguay.com/exclusiva",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T16:27:57.502451+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T16:52:54.073067+00:00"
       }
     },
     {
@@ -1171,9 +1168,8 @@
       "source": "https://www.desdeparaguay.com/farra",
       "verifiedAt": "2026-11-02",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T06:57:25.128384+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T16:52:54.073067+00:00"
       }
     },
     {
@@ -1313,9 +1309,8 @@
       "source": "https://www.desdeparaguay.com/latina",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T16:27:57.502451+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T16:52:54.073067+00:00"
       }
     },
     {
@@ -1349,9 +1344,8 @@
       "source": "https://www.desdeparaguay.com/memories",
       "verifiedAt": "2026-11-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T16:27:57.502451+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T16:52:54.073067+00:00"
       }
     },
     {
@@ -1456,9 +1450,8 @@
       "source": "https://www.desdeparaguay.com/883",
       "verifiedAt": "2026-11-01",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T15:27:38.658828+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T16:52:54.073067+00:00"
       }
     },
     {
@@ -1528,9 +1521,8 @@
       "source": "https://www.desdeparaguay.com/romance",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T06:57:25.128384+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T16:52:54.073067+00:00"
       }
     },
     {
@@ -1636,8 +1628,9 @@
       "source": "https://www.desdeparaguay.com/vibras",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T14:54:11.919174+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T16:52:54.073067+00:00"
       }
     },
     {
@@ -3129,14 +3122,14 @@
           "url": "https://www.desdeparaguay.com/unasur",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movunasur/movunasur.stream/playlist.m3u8",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movunasur/movunasur.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/unasur"
         },
         {
           "url": "https://www.desdeparaguay.com/unasur",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movunasur/movunasur.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movunasur/movunasur.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/unasur"
         },
         {
@@ -3297,14 +3290,14 @@
           "url": "https://www.desdeparaguay.com/itapora",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movitapora/movitapora.stream/playlist.m3u8",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movitapora/movitapora.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/itapora"
         },
         {
           "url": "https://www.desdeparaguay.com/itapora",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movitapora/movitapora.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movitapora/movitapora.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/itapora"
         },
         {
@@ -3423,14 +3416,14 @@
           "url": "https://www.desdeparaguay.com/visionfm",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movvision/movvision.stream/playlist.m3u8",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movvision/movvision.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/visionfm"
         },
         {
           "url": "https://www.desdeparaguay.com/visionfm",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movvision/movvision.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movvision/movvision.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/visionfm"
         },
         {
@@ -3995,9 +3988,8 @@
       ],
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T14:24:53.071558+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T16:52:54.073067+00:00"
       }
     },
     {
@@ -4102,8 +4094,9 @@
       ],
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T14:24:53.071558+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T16:52:54.073067+00:00"
       }
     },
     {
@@ -4312,8 +4305,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T08:55:51.496222+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T16:52:54.073067+00:00"
       }
     },
     {
