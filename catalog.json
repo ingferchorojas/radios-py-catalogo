@@ -268,9 +268,8 @@
       "source": "https://www.lanacion.com.py/medios/",
       "verifiedAt": "2026-10-27",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2026-12-31T02:18:54.898718+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T09:25:41.373675+00:00"
       }
     },
     {
@@ -1136,9 +1135,8 @@
       "source": "https://www.desdeparaguay.com/exclusiva",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T01:48:24.480615+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T09:25:41.373675+00:00"
       }
     },
     {
@@ -2679,14 +2677,20 @@
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movlosangeles/movlosangeles.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/losangeles"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/losangeles",
+          "format": "hls",
+          "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movlosangeles/movlosangeles.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/losangeles"
         }
       ],
       "source": "https://www.desdeparaguay.com/losangeles",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-31",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T01:48:24.480615+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T09:25:41.373675+00:00"
       }
     },
     {
@@ -4018,22 +4022,21 @@
           "url": "https://www.desdeparaguay.com/mdq",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movmdq/movmdq.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movmdq/movmdq.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/mdq"
         },
         {
           "url": "https://www.desdeparaguay.com/mdq",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movmdq/movmdq.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movmdq/movmdq.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/mdq"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-31",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T20:49:00.437989+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T09:25:41.373675+00:00"
       }
     },
     {
@@ -5979,9 +5982,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T09:25:41.373675+00:00"
       }
     },
     {
@@ -6502,9 +6504,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T19:48:44.053077+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T09:25:41.373675+00:00"
       }
     },
     {
@@ -6555,9 +6556,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-23T16:10:29.479963+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T09:25:41.373675+00:00"
       }
     },
     {
@@ -6928,9 +6928,8 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T01:48:24.480615+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T09:25:41.373675+00:00"
       }
     },
     {
