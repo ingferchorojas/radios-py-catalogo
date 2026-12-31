@@ -1,0 +1,131 @@
+{
+  "baseCommit": "6c3464a777ad0f2273947ed661b6c2fce7d671d1",
+  "createdAt": "2026-12-31T12:58:15.721060+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "id": "dsd-universocde",
+      "name": "Universo",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/universocde",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/universocde"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-4dmasnoticias",
+      "name": "4Dmás Noticias",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/4dmasnoticias",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/mov4dmasnoticias/mov4dmasnoticias.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/4dmasnoticias"
+      },
+      "action": "add_stream",
+      "position": "append",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-camara",
+      "name": "Cámara",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T12:58:14.519242+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-883",
+      "name": "Ñemby",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T12:58:14.519242+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-4dmasnoticias",
+      "name": "4Dmás Noticias",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T12:58:14.519242+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-800",
+      "name": "La Unión",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T12:58:14.519242+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-horqueta-fm",
+      "name": "Radio Horqueta",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T12:58:14.519242+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-centralfm",
+      "name": "Radio Central",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T12:58:14.519242+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-iturbe",
+      "name": "Radio Iturbe",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T12:58:14.519242+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-estrella",
+      "name": "Radio Estrella",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T12:58:14.519242+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
