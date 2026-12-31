@@ -1631,9 +1631,8 @@
       "source": "https://www.desdeparaguay.com/vibras",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T06:57:25.128384+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T14:54:11.919174+00:00"
       }
     },
     {
@@ -5650,9 +5649,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-24T17:39:33.105809+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T14:54:11.919174+00:00"
       }
     },
     {
@@ -6749,8 +6747,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T00:56:34.822234+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T14:54:11.919174+00:00"
       }
     },
     {
@@ -7171,9 +7170,8 @@
       ],
       "verifiedAt": "2026-12-17",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T18:19:07.641619+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T14:54:11.919174+00:00"
       }
     },
     {
