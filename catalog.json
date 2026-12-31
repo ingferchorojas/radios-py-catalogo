@@ -1608,8 +1608,9 @@
       "source": "https://www.desdeparaguay.com/venus",
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T17:14:51.268209+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T22:13:09.945426+00:00"
       }
     },
     {
@@ -1643,8 +1644,9 @@
       "source": "https://www.desdeparaguay.com/vibras",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T19:26:16.260246+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T22:13:09.945426+00:00"
       }
     },
     {
@@ -3857,8 +3859,9 @@
       "source": "https://www.desdeparaguay.com/portaldelchaco",
       "verifiedAt": "2026-12-31",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T22:13:09.945426+00:00"
       }
     },
     {
@@ -5369,9 +5372,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T15:27:38.658828+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T22:13:09.945426+00:00"
       }
     },
     {
@@ -7310,9 +7312,8 @@
       ],
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T23:51:29.335973+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T22:13:09.945426+00:00"
       }
     },
     {
