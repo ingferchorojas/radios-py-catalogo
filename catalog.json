@@ -1592,9 +1592,8 @@
       "source": "https://www.desdeparaguay.com/venus",
       "verifiedAt": "2026-10-30",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T11:58:31.186434+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T17:14:51.268209+00:00"
       }
     },
     {
@@ -4305,9 +4304,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T16:52:54.073067+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T17:14:51.268209+00:00"
       }
     },
     {
