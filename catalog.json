@@ -467,9 +467,8 @@
       "source": "https://www.desdeparaguay.com/1330",
       "verifiedAt": "2026-11-06",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T13:28:52.650564+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T19:26:16.260246+00:00"
       }
     },
     {
@@ -1626,9 +1625,8 @@
       "source": "https://www.desdeparaguay.com/vibras",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T16:52:54.073067+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T19:26:16.260246+00:00"
       }
     },
     {
@@ -2658,14 +2656,14 @@
           "url": "https://www.desdeparaguay.com/continental",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movcontinental/movcontinental.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movcontinental/movcontinental.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/continental"
         },
         {
           "url": "https://www.desdeparaguay.com/continental",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movcontinental/movcontinental.stream/playlist.m3u8",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movcontinental/movcontinental.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/continental"
         },
         {

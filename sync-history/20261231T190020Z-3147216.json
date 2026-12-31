@@ -1,0 +1,47 @@
+{
+  "baseCommit": "4287caa17b8238c9114cc6b16f90ddf49628c866",
+  "createdAt": "2026-12-31T19:26:17.320135+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "id": "dsd-continental",
+      "name": "Continental",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/continental",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/movcontinental/movcontinental.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/continental"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1330",
+      "name": "Chaco Boreal",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T19:26:16.260246+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-vibras",
+      "name": "Vibras",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T19:26:16.260246+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
