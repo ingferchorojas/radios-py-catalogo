@@ -3884,8 +3884,9 @@
       "source": "https://www.desdeparaguay.com/4dmasnoticias",
       "verifiedAt": "2026-12-31",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T12:58:14.519242+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T15:58:03.572123+00:00"
       }
     },
     {
@@ -4169,6 +4170,13 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/concierto"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/concierto",
+          "format": "hls",
+          "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movconcierto/movconcierto.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/concierto"
         }
       ],
@@ -5192,9 +5200,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-19T03:20:56.608589+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T15:58:03.572123+00:00"
       }
     },
     {
@@ -6288,9 +6295,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T00:56:34.822234+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T15:58:03.572123+00:00"
       }
     },
     {
@@ -6578,9 +6584,8 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T15:27:38.658828+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T15:58:03.572123+00:00"
       }
     },
     {
