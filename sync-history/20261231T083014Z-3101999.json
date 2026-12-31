@@ -1,0 +1,211 @@
+{
+  "baseCommit": "6c1b8e9a506af3ac256ddb222bed80d139fcab09",
+  "createdAt": "2026-12-31T08:55:52.524897+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "id": "dsd-altopy",
+      "name": "Alto Paraguay",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/altopy",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movaltopy/movaltopy.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/altopy"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-1420",
+      "name": "Guyrá Campana",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/1420",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/mov1420/mov1420.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/1420"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-serrania",
+      "name": "Serranía",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/serrania",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movserrania/movserrania.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/serrania"
+      },
+      "action": "add_stream",
+      "position": "append",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-agr",
+      "name": "AGR",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/agr",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movagr/movagr.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/agr"
+      },
+      "action": "add_stream",
+      "position": "append",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-altopy",
+      "name": "Alto Paraguay",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T08:55:51.496222+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-agr",
+      "name": "AGR",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T08:55:51.496222+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1420",
+      "name": "Guyrá Campana",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T08:55:51.496222+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1200",
+      "name": "Libre",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T08:55:51.496222+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-digital",
+      "name": "Radio Digital",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T08:55:51.496222+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-edelira-fm",
+      "name": "Radio Edelira",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T08:55:51.496222+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-fmdelsur",
+      "name": "Radio FM del Sur",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T08:55:51.496222+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-maxima",
+      "name": "Radio Máxima",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T08:55:51.496222+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-conquista",
+      "name": "Radio Conquista",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T08:55:51.496222+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-radioactivafm",
+      "name": "Radio Activa",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T08:55:51.496222+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-digital",
+      "name": "Radio Digital Comunicaciones",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T08:55:51.496222+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-pastoreo-fm",
+      "name": "Radio Pastoreo",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T08:55:51.496222+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
