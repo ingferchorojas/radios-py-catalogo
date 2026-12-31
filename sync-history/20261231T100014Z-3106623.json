@@ -1,0 +1,472 @@
+{
+  "baseCommit": "c995fb9ec57d533a24da87b858fdcde13cdcb6d1",
+  "createdAt": "2026-12-31T10:22:26.400668+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "id": "dsd-unasur",
+      "name": "Unasur",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/unasur",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movunasur/movunasur.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/unasur"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-portaldelchaco",
+      "name": "Portal del Chaco",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/portaldelchaco",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/movportaldelchaco/movportaldelchaco.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/portaldelchaco"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-capital",
+      "name": "Capital",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/capital",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movcapital/movcapital.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/capital"
+      },
+      "action": "add_stream",
+      "position": "append",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-arandu",
+      "name": "Arandú",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/arandu",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/movarandu/movarandu.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/arandu"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-lareddelsol",
+      "name": "La Red del Sol",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/lareddelsol",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movsol/movsol.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/lareddelsol"
+      },
+      "action": "add_stream",
+      "position": "append",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-atyra",
+      "name": "Atyra",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-caraguatay",
+      "name": "Caraguatay",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-capital",
+      "name": "Capital",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-piribebuy",
+      "name": "Piribebuy",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-arandu",
+      "name": "Arandú",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-unasur",
+      "name": "Unasur",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-lareddelsol",
+      "name": "La Red del Sol",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-portaldelchaco",
+      "name": "Portal del Chaco",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-koejufm91-5",
+      "name": "Radio Ko’eju",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-misiones-fm",
+      "name": "Radio Misiones",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-norte-comunicaciones",
+      "name": "Radio Norte Comunicaciones",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-santanifm",
+      "name": "Radio Santani",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-vive-fm",
+      "name": "Radio Vive",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-mundoradio",
+      "name": "Mundo Radio",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-caazapapoty",
+      "name": "Radio Caazapá Poty",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-conecta",
+      "name": "Radio Conecta",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-tropicana",
+      "name": "Radio Tropicana",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-santalucia",
+      "name": "Radio Santa Lucía",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-ciudadanafm",
+      "name": "Radio Ciudadana",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-classic",
+      "name": "Radio Classic",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-nuevaitalia",
+      "name": "Radio Nueva Italia",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-kaagata",
+      "name": "Radio Kaagata",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-preferida",
+      "name": "Radio Preferida",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sonadorfm",
+      "name": "Radio Soñador",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-dagostinofm",
+      "name": "Radio Dagostino",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-emisoralider",
+      "name": "Radio Emisora Lider",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-fmmundoradio",
+      "name": "Mundo Radio",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-jardin",
+      "name": "Radio Jardin",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-panambi-vera",
+      "name": "Radio Panambi Vera",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-carayao",
+      "name": "Radio Carayaó",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-arafm",
+      "name": "Radio Ara",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-portal",
+      "name": "Radio Portal del Norte",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-estacioncordillera",
+      "name": "Estación Cordillera",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-santo-tomas-fm",
+      "name": "Radio Santo Tomás",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
