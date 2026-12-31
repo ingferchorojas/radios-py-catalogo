@@ -7395,6 +7395,28 @@
         "status": "available",
         "checkedAt": "2026-12-31T00:56:34.822234+00:00"
       }
+    },
+    {
+      "id": "mytuner-493681",
+      "name": "Clásicos del Vallenato",
+      "city": "Socopó",
+      "department": "Mundo",
+      "frequency": "Online",
+      "band": "FM",
+      "categories": [
+        "Vallenato"
+      ],
+      "logo": "https://static2.mytuner.mobi/media/tvos_radios/681/clasicos-del-vallenato.a44caf80.png",
+      "website": "https://clasicosdelvallenato.webnode.com.ve/",
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/a2g7x1p6ynhvv",
+          "format": "mp3",
+          "source": "https://clasicosdelvallenato.webnode.com.ve/"
+        }
+      ],
+      "source": "https://mytuner-radio.com/es/emisora/clasicos-del-vallenato-493681/",
+      "verifiedAt": "2026-12-30"
     }
   ],
   "thematicStations": [],
