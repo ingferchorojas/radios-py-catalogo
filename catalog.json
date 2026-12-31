@@ -491,6 +491,13 @@
           "url": "https://www.desdeparaguay.com/1300",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movfeyalegria/movfeyalegria.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/1300"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/1300",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movfeyalegria/movfeyalegria.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/1300"
         },
@@ -499,13 +506,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movfeyalegria/movfeyalegria.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/1300"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/1300",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movfeyalegria/movfeyalegria.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/1300"
         }
       ],
@@ -1920,6 +1920,13 @@
           "url": "https://www.desdeparaguay.com/universocde",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/universocde"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/universocde",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         },
@@ -1928,13 +1935,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/universocde"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/universocde",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/universocde"
         }
       ],
@@ -2466,6 +2466,13 @@
           "url": "https://www.desdeparaguay.com/santahelena",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movsantahelena/movsantahelena.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/santahelena"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/santahelena",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movsantahelena/movsantahelena.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/santahelena"
         },
@@ -2474,13 +2481,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movsantahelena/movsantahelena.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/santahelena"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/santahelena",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movsantahelena/movsantahelena.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/santahelena"
         }
       ],
@@ -2592,6 +2592,13 @@
           "url": "https://www.desdeparaguay.com/continental",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movcontinental/movcontinental.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/continental"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/continental",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movcontinental/movcontinental.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/continental"
         },
@@ -2600,13 +2607,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movcontinental/movcontinental.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/continental"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/continental",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movcontinental/movcontinental.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/continental"
         }
       ],
@@ -2706,6 +2706,13 @@
           "url": "https://www.desdeparaguay.com/yacyreta",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movyacyreta/movyacyreta.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/yacyreta"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/yacyreta",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movyacyreta/movyacyreta.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/yacyreta"
         },
@@ -2714,13 +2721,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movyacyreta/movyacyreta.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/yacyreta"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/yacyreta",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movyacyreta/movyacyreta.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/yacyreta"
         }
       ],
@@ -2748,6 +2748,13 @@
           "url": "https://www.desdeparaguay.com/arapy",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movarapy/movarapy.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/arapy"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/arapy",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movarapy/movarapy.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/arapy"
         },
@@ -2756,13 +2763,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movarapy/movarapy.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/arapy"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/arapy",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movarapy/movarapy.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/arapy"
         }
       ],
@@ -2976,6 +2976,13 @@
           "url": "https://www.desdeparaguay.com/tapiracuai",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movtapiracuai/movtapiracuai.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/tapiracuai"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/tapiracuai",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movtapiracuai/movtapiracuai.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/tapiracuai"
         },
@@ -2984,13 +2991,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movtapiracuai/movtapiracuai.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/tapiracuai"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/tapiracuai",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movtapiracuai/movtapiracuai.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/tapiracuai"
         }
       ],
@@ -3090,6 +3090,13 @@
           "url": "https://www.desdeparaguay.com/metro",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movmetro/movmetro.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/metro"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/metro",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movmetro/movmetro.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/metro"
         },
@@ -3098,13 +3105,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movmetro/movmetro.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/metro"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/metro",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movmetro/movmetro.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/metro"
         }
       ],
@@ -3132,6 +3132,13 @@
           "url": "https://www.desdeparaguay.com/sanguri",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movsanguri/movsanguri.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/sanguri"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/sanguri",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movsanguri/movsanguri.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/sanguri"
         },
@@ -3140,13 +3147,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movsanguri/movsanguri.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/sanguri"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/sanguri",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movsanguri/movsanguri.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/sanguri"
         }
       ],
@@ -3174,6 +3174,13 @@
           "url": "https://www.desdeparaguay.com/itapora",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movitapora/movitapora.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/itapora"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/itapora",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movitapora/movitapora.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/itapora"
         },
@@ -3182,13 +3189,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movitapora/movitapora.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/itapora"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/itapora",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movitapora/movitapora.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/itapora"
         }
       ],
@@ -3259,6 +3259,13 @@
           "url": "https://www.desdeparaguay.com/tvillarrica",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movtransamerica/movtransamerica.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/tvillarrica"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/tvillarrica",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movtransamerica/movtransamerica.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/tvillarrica"
         },
@@ -3267,13 +3274,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movtransamerica/movtransamerica.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/tvillarrica"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/tvillarrica",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movtransamerica/movtransamerica.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/tvillarrica"
         }
       ],
@@ -3301,6 +3301,13 @@
           "url": "https://www.desdeparaguay.com/visionfm",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movvision/movvision.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/visionfm"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/visionfm",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movvision/movvision.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/visionfm"
         },
@@ -3309,13 +3316,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movvision/movvision.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/visionfm"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/visionfm",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movvision/movvision.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/visionfm"
         }
       ],
@@ -3492,6 +3492,13 @@
           "url": "https://www.desdeparaguay.com/elangel",
           "format": "hls",
           "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movelangel/movelangel.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/elangel"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/elangel",
+          "format": "hls",
+          "resolver": "desdeparaguay",
           "endpoint": "https://rds3.desdeparaguay.net/movelangel/movelangel.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/elangel"
         },
@@ -3500,13 +3507,6 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movelangel/movelangel.stream/playlist.m3u8",
-          "source": "https://www.desdeparaguay.com/elangel"
-        },
-        {
-          "url": "https://www.desdeparaguay.com/elangel",
-          "format": "hls",
-          "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movelangel/movelangel.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/elangel"
         }
       ],
