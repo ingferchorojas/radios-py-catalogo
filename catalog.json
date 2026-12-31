@@ -77,8 +77,9 @@
       "source": "https://www.radioaspen.com.py/",
       "verifiedAt": "2026-11-04",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T23:51:29.335973+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T06:57:25.128384+00:00"
       }
     },
     {
@@ -741,8 +742,9 @@
       "source": "https://www.desdeparaguay.com/amor",
       "verifiedAt": "2026-11-01",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T22:22:27.511871+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T06:57:25.128384+00:00"
       }
     },
     {
@@ -1170,8 +1172,9 @@
       "source": "https://www.desdeparaguay.com/farra",
       "verifiedAt": "2026-11-02",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-18T01:46:31.180662+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T06:57:25.128384+00:00"
       }
     },
     {
@@ -1205,8 +1208,9 @@
       "source": "https://www.desdeparaguay.com/fernando",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T23:51:29.335973+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T06:57:25.128384+00:00"
       }
     },
     {
@@ -1523,8 +1527,9 @@
       "source": "https://www.desdeparaguay.com/romance",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T23:51:29.335973+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T06:57:25.128384+00:00"
       }
     },
     {
@@ -1628,8 +1633,9 @@
       "source": "https://www.desdeparaguay.com/vibras",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T23:51:29.335973+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T06:57:25.128384+00:00"
       }
     },
     {
@@ -3866,13 +3872,19 @@
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movyariguaa/movyariguaa.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/yariguaa"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/yariguaa",
+          "format": "hls",
+          "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movyariguaa/movyariguaa.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/yariguaa"
         }
       ],
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-31",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T01:48:24.480615+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T06:57:25.128384+00:00"
       }
     },
     {
@@ -4420,8 +4432,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T14:46:52.690381+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2026-12-31T06:57:25.128384+00:00"
       }
     },
     {
