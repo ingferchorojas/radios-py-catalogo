@@ -1967,8 +1967,9 @@
       "source": "https://www.desdeparaguay.com/aquidaban",
       "verifiedAt": "2026-12-26",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-23T11:12:20.158003+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T02:49:20.980172+00:00"
       }
     },
     {
@@ -2886,8 +2887,9 @@
       "source": "https://www.desdeparaguay.com/unasur",
       "verifiedAt": "2026-11-20",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-25T16:41:25.375982+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T02:49:20.980172+00:00"
       }
     },
     {
