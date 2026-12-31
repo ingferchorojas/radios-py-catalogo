@@ -1,0 +1,297 @@
+{
+  "baseCommit": "f6fe706d6bc44b0198053eb06b8a3101d4f0bb86",
+  "createdAt": "2026-12-31T12:29:16.389352+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "id": "dsd-aquidaban",
+      "name": "Aquidabán",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/aquidaban",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movaquidaban/movaquidaban.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/aquidaban"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-saltosdelguaira",
+      "name": "Multi",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/saltosdelguaira",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movsaltosdelguaira/movsaltosdelguaira.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/saltosdelguaira"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-cardinalromance",
+      "name": "Cardinal Romance",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/cardinalromance",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/transabcfm/transabcfm/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/cardinalromance"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-sanandres",
+      "name": "San Andrés",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/sanandres",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movsanandres/movsanandres.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/sanandres"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-atyra",
+      "name": "Atyra",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/atyra",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movatyra/movatyra.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/atyra"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-caraguatay",
+      "name": "Caraguatay",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/caraguatay",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movcaraguatay/movcaraguatay.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/caraguatay"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-concepcion",
+      "name": "Concepción",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/concepcion",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movconcepcion/movconcepcion.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/concepcion"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-agr",
+      "name": "AGR",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/agr",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movagr/movagr.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/agr"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-curuguaty",
+      "name": "Curuguaty",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/curuguaty",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movcuruguaty/movcuruguaty.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/curuguaty"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-ciudad",
+      "name": "Ciudad",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/ciudad",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movciudad/movciudad.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/ciudad"
+      },
+      "action": "add_stream",
+      "position": "append",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-visionfm",
+      "name": "Visión",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/visionfm",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movvision/movvision.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/visionfm"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2026-12-31",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "aspen",
+      "name": "Aspen",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T12:29:15.146409+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-780",
+      "name": "1º de Marzo",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T12:29:15.146409+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-camara",
+      "name": "Cámara",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T12:29:15.146409+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-aquidaban",
+      "name": "Aquidabán",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T12:29:15.146409+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-800",
+      "name": "La Unión",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T12:29:15.146409+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1200",
+      "name": "Libre",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T12:29:15.146409+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-caazapapoty",
+      "name": "Radio Caazapá Poty",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T12:29:15.146409+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-yrybucua",
+      "name": "Radio Yrybucuá",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T12:29:15.146409+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
