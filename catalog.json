@@ -1556,9 +1556,8 @@
       "source": "https://www.desdeparaguay.com/tropicalia",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T16:27:57.502451+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T18:56:25.505436+00:00"
       }
     },
     {
@@ -2407,14 +2406,14 @@
           "url": "https://www.desdeparaguay.com/agr",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movagr/movagr.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movagr/movagr.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/agr"
         },
         {
           "url": "https://www.desdeparaguay.com/agr",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movagr/movagr.stream/playlist.m3u8",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movagr/movagr.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/agr"
         },
         {
@@ -2575,14 +2574,14 @@
           "url": "https://www.desdeparaguay.com/evolucion",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/evolucion"
         },
         {
           "url": "https://www.desdeparaguay.com/evolucion",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://tigocloud.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/evolucion"
         },
         {
@@ -5869,8 +5868,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T09:54:52.654924+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T18:56:25.505436+00:00"
       }
     },
     {
@@ -6040,9 +6040,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-31T13:58:09.767267+00:00"
+        "status": "available",
+        "checkedAt": "2026-12-31T18:56:25.505436+00:00"
       }
     },
     {
@@ -6263,8 +6262,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T13:28:52.650564+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T18:56:25.505436+00:00"
       }
     },
     {
