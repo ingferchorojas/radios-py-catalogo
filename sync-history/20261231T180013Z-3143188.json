@@ -1,0 +1,30 @@
+{
+  "baseCommit": "0cfe48ee3fc66d120091fa90393f22e57d319bce",
+  "createdAt": "2026-12-31T18:16:25.255297+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-1200",
+      "name": "Libre",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T18:16:24.092550+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-activa10",
+      "name": "Radio Activa10",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T18:16:24.092550+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
