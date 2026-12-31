@@ -1824,8 +1824,9 @@
       "source": "https://www.desdeparaguay.com/caraguatay",
       "verifiedAt": "2026-12-26",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T08:46:24.832334+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T04:22:06.800156+00:00"
       }
     },
     {
@@ -2509,6 +2510,13 @@
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/evolucion"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/evolucion",
+          "format": "hls",
+          "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movevolucion/movevolucion.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/evolucion"
         }
       ],
       "source": "https://www.desdeparaguay.com/evolucion",
@@ -2831,8 +2839,9 @@
       "source": "https://www.desdeparaguay.com/piribebuy",
       "verifiedAt": "2026-12-26",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T08:15:50.250500+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2026-12-31T04:22:06.800156+00:00"
       }
     },
     {
@@ -3292,6 +3301,13 @@
           "format": "hls",
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movvision/movvision.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/visionfm"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/visionfm",
+          "format": "hls",
+          "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movvision/movvision.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/visionfm"
         }
       ],
