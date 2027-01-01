@@ -1,0 +1,19 @@
+{
+  "baseCommit": "2373c0d09b1261ffa01e8b86db33413fdb2c5dac",
+  "createdAt": "2027-01-01T16:44:34.675526+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-centro",
+      "name": "Centro",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T16:44:33.602470+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}

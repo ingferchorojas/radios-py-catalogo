@@ -3928,8 +3928,9 @@
       "source": "https://www.desdeparaguay.com/centro",
       "verifiedAt": "2026-12-31",
       "availability": {
-        "status": "available",
-        "checkedAt": "2027-01-01T07:45:59.309084+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T16:44:33.602470+00:00"
       }
     },
     {
