@@ -1,0 +1,18 @@
+{
+  "baseCommit": "e193b44529d1a24a2bac6035b0d49e7d9e25f969",
+  "createdAt": "2027-01-01T22:47:36.723109+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-radioactivafm",
+      "name": "Radio Activa",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-01T22:47:35.534935+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
