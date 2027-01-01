@@ -1,0 +1,18 @@
+{
+  "baseCommit": "1e513d1c660e6310c8a7d59f4d8b428e2d97d097",
+  "createdAt": "2027-01-01T13:46:31.959332+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-iturbe",
+      "name": "Radio Iturbe",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-01T13:46:30.862689+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
