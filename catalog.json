@@ -773,8 +773,9 @@
       "source": "https://www.desdeparaguay.com/anr",
       "verifiedAt": "2026-10-29",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T07:16:30.932938+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T15:15:19.611289+00:00"
       }
     },
     {
@@ -5355,9 +5356,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2027-01-01T05:14:57.478472+00:00"
+        "status": "available",
+        "checkedAt": "2027-01-01T15:15:19.611289+00:00"
       }
     },
     {
