@@ -1,0 +1,19 @@
+{
+  "baseCommit": "8e0521b8a1a1d225d375cc00650e1a216072f1e4",
+  "createdAt": "2027-01-01T07:14:57.787544+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-capital",
+      "name": "Capital",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T07:14:56.736185+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
