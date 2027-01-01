@@ -7080,8 +7080,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2027-01-01T11:14:53.681337+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T21:17:31.136152+00:00"
       }
     },
     {

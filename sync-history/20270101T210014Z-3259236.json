@@ -1,0 +1,19 @@
+{
+  "baseCommit": "b4ad44df2752860d7fea6d25f3519b31eb1581d0",
+  "createdAt": "2027-01-01T21:17:32.345405+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-paisaje",
+      "name": "Radio Paisaje",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T21:17:31.136152+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
