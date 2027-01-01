@@ -1,0 +1,18 @@
+{
+  "baseCommit": "06a916e85ec4d18faf2376a263da9903d72d844b",
+  "createdAt": "2027-01-01T09:16:51.737510+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-alboradafm",
+      "name": "Radio Alborada",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-01T09:16:50.620537+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
