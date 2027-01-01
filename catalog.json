@@ -38,10 +38,17 @@
           "url": "https://media.streambrothers.com:8342/stream",
           "format": "mp3",
           "source": "https://www.abc.com.py/730am/"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/730",
+          "format": "hls",
+          "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/trans730/trans730/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/730"
         }
       ],
       "source": "https://www.abc.com.py/730am/",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2027-01-01",
       "availability": {
         "status": "available",
         "checkedAt": "2026-12-24T10:12:26.434875+00:00"
@@ -4522,8 +4529,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T11:58:31.186434+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T19:47:32.857548+00:00"
       }
     },
     {
