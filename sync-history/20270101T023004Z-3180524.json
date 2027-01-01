@@ -1,0 +1,43 @@
+{
+  "baseCommit": "47060090b1e33c9a96e134a9fff2d9f60eefa1ad",
+  "createdAt": "2027-01-01T02:45:56.448808+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-altopy",
+      "name": "Alto Paraguay",
+      "availability": {
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2027-01-01T02:45:55.203092+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rdp-digital",
+      "name": "Radio Digital",
+      "availability": {
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2027-01-01T02:45:55.203092+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-digital",
+      "name": "Radio Digital Comunicaciones",
+      "availability": {
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2027-01-01T02:45:55.203092+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
