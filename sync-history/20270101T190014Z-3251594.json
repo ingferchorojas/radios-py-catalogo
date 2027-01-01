@@ -1,0 +1,713 @@
+{
+  "baseCommit": "8a9b5f54e04b4258c05371e31ec6198e3e204442",
+  "createdAt": "2027-01-01T19:20:59.407316+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "id": "dsd-venus",
+      "name": "Venus",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/venus",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movvenus/movvenus.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/venus"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-vibras",
+      "name": "Vibras",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/vibras",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movvibras/movvibras.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/vibras"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-villaoliva",
+      "name": "Villa Oliva",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/villaoliva",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/transcamara/transcamara/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/villaoliva"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-rqp",
+      "name": "RQP",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/rqp",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/transrqp/transrqp/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/rqp"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-elangel",
+      "name": "El Ángel",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/elangel",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/transcamara/transcamara/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/elangel"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-1059",
+      "name": "Nacional San Pedro",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/1059",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/transcamara/transcamara/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/1059"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-800",
+      "name": "La Unión",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/800",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/mov800/mov800.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/800"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-1200",
+      "name": "Libre",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/1200",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/mov1200/mov1200.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/1200"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-780",
+      "name": "1º de Marzo",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/780",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/mov780/mov780.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/780"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-680",
+      "name": "Cáritas",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/680",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/trans680/trans680/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/680"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-1140",
+      "name": "Central",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/1140",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/mov1140/mov1140.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/1140"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-650",
+      "name": "La Tribu",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/650",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/transcamara/transcamara/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/650"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-1120",
+      "name": "La Tribu Deport",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/1120",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/transcamara/transcamara/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/1120"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-1000",
+      "name": "Mil",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/1000",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/mov1000/mov1000.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/1000"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-1020",
+      "name": "Ñanduti",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/1020",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/mov1020/mov1020.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/1020"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-amor",
+      "name": "Amor",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/amor",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movamor/movamor.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/amor"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-camara",
+      "name": "Cámara",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/camara",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/transcamara/transcamara/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/camara"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-canal100",
+      "name": "Canal",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/canal100",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movcanal100/movcanal100.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/canal100"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-cfa",
+      "name": "CFA",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/cfa",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movcfa/movcfa.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/cfa"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-exclusiva",
+      "name": "Exclusiva",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/exclusiva",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movexclusiva/movexclusiva.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/exclusiva"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-farra",
+      "name": "Farra",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/farra",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movfarra/movfarra.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/farra"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-fernando",
+      "name": "Fernando de la Mora",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/fernando",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movfernando/movfernando.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/fernando"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-go",
+      "name": "Go",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/go",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movgo/movgo.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/go"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-latina",
+      "name": "Latina",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/latina",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movlatina/movlatina.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/latina"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-memories",
+      "name": "Memories",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/memories",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movmemories/movmemories.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/memories"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-mix",
+      "name": "Mix",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/mix",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movmix/movmix.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/mix"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-883",
+      "name": "Ñemby",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/883",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/mov883/mov883.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/883"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-rockandpop",
+      "name": "Rock & Pop",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/rockandpop",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movrockandpop/movrockandpop.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/rockandpop"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-romance",
+      "name": "Romance",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/romance",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movromance/movromance.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/romance"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-tropicalia",
+      "name": "Tropicalia",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/tropicalia",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movtropicalia/movtropicalia.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/tropicalia"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-sanandres",
+      "name": "San Andrés",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/sanandres",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/transcamara/transcamara/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/sanandres"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-palma",
+      "name": "Palma",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/palma",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/transpalma/transpalma/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/palma"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-urbana",
+      "name": "Urbana",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/urbana",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/transurbana/transurbana/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/urbana"
+      },
+      "action": "add_stream",
+      "position": "append",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "aspen",
+      "name": "Aspen",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/aspen",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/aspen"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-1330",
+      "name": "Chaco Boreal",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/1330",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/mov1330/mov1330.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/1330"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-1080",
+      "name": "Monumental",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/1080",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/trans1080/trans1080/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/1080"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-radiodisney",
+      "name": "Disney",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/radiodisney",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/transradiodisney/transradiodisney/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/radiodisney"
+      },
+      "action": "add_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "dsd-estacion40",
+      "name": "E40",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/estacion40",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/transestacion40/transestacion40/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/estacion40"
+      },
+      "action": "add_stream",
+      "position": "append",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-rqp",
+      "name": "RQP",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-01T19:20:58.227956+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "dsd-1059",
+      "name": "Nacional San Pedro",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-01T19:20:58.227956+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
