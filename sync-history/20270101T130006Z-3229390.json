@@ -1,0 +1,19 @@
+{
+  "baseCommit": "fe769e80a5b2cf60e6bb9d805ba8ef489eee9ed1",
+  "createdAt": "2027-01-01T13:14:23.003301+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-centralfm",
+      "name": "Radio Central",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T13:14:21.872398+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
