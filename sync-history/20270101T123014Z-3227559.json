@@ -1,0 +1,18 @@
+{
+  "baseCommit": "d940a5b1466168db9ce8ee6ebbfa570ac636970a",
+  "createdAt": "2027-01-01T12:45:23.991997+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rdp-sanjosefm",
+      "name": "Radio San José",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-01T12:45:22.933174+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
