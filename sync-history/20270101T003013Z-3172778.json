@@ -1,0 +1,42 @@
+{
+  "baseCommit": "a3a356893002a624d76bccb611b2ec5265bcf48c",
+  "createdAt": "2027-01-01T00:44:47.054305+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-mdq",
+      "name": "MDQ",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T00:44:46.019274+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-radioamanecer",
+      "name": "Radio Amanecer",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-01T00:44:46.019274+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanjose",
+      "name": "Radio San José",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T00:44:46.019274+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
