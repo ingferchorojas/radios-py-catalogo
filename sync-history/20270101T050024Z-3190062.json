@@ -1,0 +1,127 @@
+{
+  "baseCommit": "428759ef95b7e11c486c04e886c332fb9a26c151",
+  "createdAt": "2027-01-01T05:14:58.513194+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-serrania",
+      "name": "Serranía",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T05:14:57.478472+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-caraguatay",
+      "name": "Caraguatay",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T05:14:57.478472+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-piribebuy",
+      "name": "Piribebuy",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T05:14:57.478472+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "dsd-pueblo",
+      "name": "Pueblo",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T05:14:57.478472+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-amistad",
+      "name": "Radio Amistad",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T05:14:57.478472+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-recordfm",
+      "name": "Radio Record",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T05:14:57.478472+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-progreso",
+      "name": "Radio Progreso",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T05:14:57.478472+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-3defebrero",
+      "name": "Radio 3 de Febrero",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T05:14:57.478472+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-arafm",
+      "name": "Radio Ara",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T05:14:57.478472+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-arapy",
+      "name": "Radio Arapy",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T05:14:57.478472+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
