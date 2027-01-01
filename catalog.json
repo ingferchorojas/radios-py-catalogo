@@ -7268,8 +7268,9 @@
       ],
       "verifiedAt": "2026-12-14",
       "availability": {
-        "status": "available",
-        "checkedAt": "2027-01-01T09:44:53.926694+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T23:47:55.329878+00:00"
       }
     },
     {
