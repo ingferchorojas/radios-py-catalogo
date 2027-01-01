@@ -1889,9 +1889,8 @@
       "source": "https://www.desdeparaguay.com/altopy",
       "verifiedAt": "2026-12-31",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2027-01-01T02:45:55.203092+00:00"
+        "status": "available",
+        "checkedAt": "2027-01-01T08:15:31.815647+00:00"
       }
     },
     {
@@ -2935,9 +2934,8 @@
       "source": "https://www.desdeparaguay.com/piribebuy",
       "verifiedAt": "2026-12-31",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2027-01-01T05:14:57.478472+00:00"
+        "status": "available",
+        "checkedAt": "2027-01-01T08:15:31.815647+00:00"
       }
     },
     {
@@ -6386,8 +6384,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T16:27:57.502451+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2027-01-01T08:15:31.815647+00:00"
       }
     },
     {
