@@ -1,0 +1,41 @@
+{
+  "baseCommit": "e83d9a1c2af1dc6f526e144a6efaf4e268cc5ecd",
+  "createdAt": "2027-01-01T15:45:01.805957+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-magicafm",
+      "name": "Radio Mágica",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-01T15:45:00.549746+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sanfrancisco",
+      "name": "Radio San Francisco",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-01T15:45:00.549746+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-yukeri",
+      "name": "Radio Yukeri",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T15:45:00.549746+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
