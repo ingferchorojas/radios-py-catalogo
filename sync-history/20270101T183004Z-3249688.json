@@ -1,0 +1,18 @@
+{
+  "baseCommit": "2c5f942de9fc8d08a9508b97b226c27b3194d4c4",
+  "createdAt": "2027-01-01T18:44:59.935888+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-emisoralider",
+      "name": "Radio Emisora Lider",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-01T18:44:58.836418+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
