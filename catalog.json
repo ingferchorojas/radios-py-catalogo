@@ -5884,8 +5884,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T21:44:38.157340+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T05:45:38.406774+00:00"
       }
     },
     {
@@ -6546,8 +6547,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T12:29:15.146409+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T05:45:38.406774+00:00"
       }
     },
     {
@@ -6706,8 +6708,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T12:58:14.519242+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T05:45:38.406774+00:00"
       }
     },
     {
@@ -7319,8 +7322,9 @@
       ],
       "verifiedAt": "2026-12-18",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T22:13:09.945426+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-01T05:45:38.406774+00:00"
       }
     },
     {
