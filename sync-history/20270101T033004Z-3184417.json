@@ -1,0 +1,25 @@
+{
+  "baseCommit": "af089546a7a87453fb5d1e7d69dd8c3591b3ddb1",
+  "createdAt": "2027-01-01T03:44:46.620938+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "id": "dsd-universocde",
+      "name": "Universo",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/universocde",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/transuniverso/transuniverso/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/universocde"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-01",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    }
+  ]
+}
