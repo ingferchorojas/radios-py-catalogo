@@ -1,0 +1,58 @@
+{
+  "baseCommit": "31b158626a79e9129ff213ff4af92c34d736fdd4",
+  "createdAt": "2027-01-02T11:46:14.061498+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "id": "dsd-saltosdelguaira",
+      "name": "Multi",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/saltosdelguaira",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://rds3.desdeparaguay.net/movsaltosdelguaira/movsaltosdelguaira.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/saltosdelguaira"
+      },
+      "action": "promote_stream",
+      "position": "prepend",
+      "verifiedAt": "2027-01-02",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "action": "availability",
+      "id": "dsd-saltosdelguaira",
+      "name": "Multi",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-02T11:46:12.997639+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-lamega",
+      "name": "Radio La Mega",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-02T11:46:12.997639+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rdp-panambi-vera",
+      "name": "Radio Panambi Vera",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-02T11:46:12.997639+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    }
+  ]
+}
