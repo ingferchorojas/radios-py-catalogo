@@ -4893,8 +4893,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2027-01-02T04:18:46.739908+00:00"
       }
     },
     {
@@ -5041,9 +5042,8 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "unavailable",
-        "reason": "silence",
-        "checkedAt": "2027-01-02T03:48:45.264807+00:00"
+        "status": "available",
+        "checkedAt": "2027-01-02T04:18:46.739908+00:00"
       }
     },
     {
