@@ -4325,22 +4325,21 @@
           "url": "https://www.desdeparaguay.com/ycuamandyyu",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://zn1radios.desdeparaguay.net/movycuamandyyu/movycuamandyyu.stream/playlist.m3u8",
+          "endpoint": "https://rds3.desdeparaguay.net/movycuamandyyu/movycuamandyyu.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/ycuamandyyu"
         },
         {
           "url": "https://www.desdeparaguay.com/ycuamandyyu",
           "format": "hls",
           "resolver": "desdeparaguay",
-          "endpoint": "https://rds3.desdeparaguay.net/movycuamandyyu/movycuamandyyu.stream/playlist.m3u8",
+          "endpoint": "https://zn1radios.desdeparaguay.net/movycuamandyyu/movycuamandyyu.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/ycuamandyyu"
         }
       ],
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2027-01-02",
       "availability": {
-        "status": "unavailable",
-        "reason": "connection",
-        "checkedAt": "2026-12-26T18:19:07.641619+00:00"
+        "status": "available",
+        "checkedAt": "2027-01-02T06:17:35.841492+00:00"
       }
     },
     {
@@ -5641,8 +5640,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2027-01-01T15:15:19.611289+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T06:17:35.841492+00:00"
       }
     },
     {
