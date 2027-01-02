@@ -1,0 +1,52 @@
+{
+  "baseCommit": "0fc8f5adf593f5285a768b103e3a1dfa5b167c23",
+  "createdAt": "2027-01-02T07:47:31.896875+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rep-takuara",
+      "name": "Radio Takuara",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-02T07:47:30.863855+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-yukeri",
+      "name": "Radio Yukeri",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-02T07:47:30.863855+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-portal",
+      "name": "Radio Portal del Norte",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-02T07:47:30.863855+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-sinfrontera",
+      "name": "Radio Sin Frontera",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T07:47:30.863855+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
