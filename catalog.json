@@ -3153,8 +3153,9 @@
       "source": "https://www.desdeparaguay.com/piribebuy",
       "verifiedAt": "2026-12-31",
       "availability": {
-        "status": "available",
-        "checkedAt": "2027-01-01T08:15:31.815647+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T04:48:02.420587+00:00"
       }
     },
     {
@@ -4587,8 +4588,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T17:14:51.268209+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T04:48:02.420587+00:00"
       }
     },
     {
@@ -6991,8 +6993,9 @@
       ],
       "verifiedAt": "2026-12-13",
       "availability": {
-        "status": "available",
-        "checkedAt": "2027-01-01T13:46:30.862689+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T04:48:02.420587+00:00"
       }
     },
     {
