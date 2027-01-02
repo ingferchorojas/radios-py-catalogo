@@ -1,0 +1,67 @@
+{
+  "baseCommit": "a5d95ebf294455fb53a7dc641fd855a088f40207",
+  "createdAt": "2027-01-02T02:18:14.379792+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "rdp-koejufm91-5",
+      "name": "Radio Ko’eju",
+      "availability": {
+        "status": "unavailable",
+        "reason": "silence",
+        "checkedAt": "2027-01-02T02:18:13.191696+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-conquista",
+      "name": "Radio Conquista",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T02:18:13.191696+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-radiosur",
+      "name": "Radio Sur",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T02:18:13.191696+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-poder",
+      "name": "Radio Poder",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T02:18:13.191696+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-yvypoty",
+      "name": "Radio Yvy Poty",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T02:18:13.191696+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
