@@ -1,0 +1,66 @@
+{
+  "baseCommit": "d4c31891f92335849445e4e39ae24311405532de",
+  "createdAt": "2027-01-02T01:18:51.776297+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-saltosdelguaira",
+      "name": "Multi",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T01:18:50.658476+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-santalucia",
+      "name": "Radio Santa Lucía",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T01:18:50.658476+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-radioactivafm",
+      "name": "Radio Activa",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T01:18:50.658476+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-yrybucua",
+      "name": "Radio Yrybucuá",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-02T01:18:50.658476+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-escobarfm",
+      "name": "Radio Escobar",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T01:18:50.658476+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
