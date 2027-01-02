@@ -1,0 +1,54 @@
+{
+  "baseCommit": "d8c9ee6e5658df4738eb6571074f466b25f7cfef",
+  "createdAt": "2027-01-02T01:48:36.200903+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "action": "availability",
+      "id": "dsd-1200",
+      "name": "Libre",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T01:48:35.081220+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rdp-fmdelsur",
+      "name": "Radio FM del Sur",
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-02T01:48:35.081220+00:00"
+      },
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1
+    },
+    {
+      "action": "availability",
+      "id": "rep-esperanza",
+      "name": "Radio Esperanza",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T01:48:35.081220+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    },
+    {
+      "action": "availability",
+      "id": "rep-pasoyobai",
+      "name": "Radio Paso Yobai",
+      "availability": {
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T01:48:35.081220+00:00"
+      },
+      "consecutiveFailures": 3,
+      "consecutiveSuccesses": 0
+    }
+  ]
+}
