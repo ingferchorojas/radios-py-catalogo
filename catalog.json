@@ -3363,8 +3363,9 @@
       "source": "https://www.desdeparaguay.com/unasur",
       "verifiedAt": "2026-12-31",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T10:22:25.115198+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T00:48:12.855391+00:00"
       }
     },
     {
@@ -6352,8 +6353,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-31T09:25:41.373675+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T00:48:12.855391+00:00"
       }
     },
     {
@@ -7830,8 +7832,9 @@
       ],
       "verifiedAt": "2026-12-24",
       "availability": {
-        "status": "available",
-        "checkedAt": "2027-01-01T11:14:53.681337+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T00:48:12.855391+00:00"
       }
     },
     {
