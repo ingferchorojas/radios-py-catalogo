@@ -4334,6 +4334,13 @@
           "resolver": "desdeparaguay",
           "endpoint": "https://zn1radios.desdeparaguay.net/movycuamandyyu/movycuamandyyu.stream/playlist.m3u8",
           "source": "https://www.desdeparaguay.com/ycuamandyyu"
+        },
+        {
+          "url": "https://www.desdeparaguay.com/ycuamandyyu",
+          "format": "hls",
+          "resolver": "desdeparaguay",
+          "endpoint": "https://tigocloud.desdeparaguay.net/movycuamandyyu/movycuamandyyu.stream/playlist.m3u8",
+          "source": "https://www.desdeparaguay.com/ycuamandyyu"
         }
       ],
       "verifiedAt": "2027-01-02",

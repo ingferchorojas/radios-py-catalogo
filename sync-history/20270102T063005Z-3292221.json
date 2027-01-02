@@ -1,0 +1,25 @@
+{
+  "baseCommit": "5836ba7014e85cf83a001f4423725eeac5363b9f",
+  "createdAt": "2027-01-02T06:47:29.690867+00:00",
+  "method": "Paraguay: audio probes and verified repairs. Thematic stations: HTTPS HEAD and audio MIME type.",
+  "changes": [
+    {
+      "id": "dsd-ycuamandyyu",
+      "name": "Ycuamandyyú",
+      "stream": {
+        "url": "https://www.desdeparaguay.com/ycuamandyyu",
+        "format": "hls",
+        "resolver": "desdeparaguay",
+        "endpoint": "https://tigocloud.desdeparaguay.net/movycuamandyyu/movycuamandyyu.stream/playlist.m3u8",
+        "source": "https://www.desdeparaguay.com/ycuamandyyu"
+      },
+      "action": "add_stream",
+      "position": "append",
+      "verifiedAt": "2027-01-02",
+      "confirmations": [
+        8.0,
+        8.0
+      ]
+    }
+  ]
+}
