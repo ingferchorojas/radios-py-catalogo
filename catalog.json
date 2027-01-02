@@ -4742,8 +4742,9 @@
       ],
       "verifiedAt": "2026-12-12",
       "availability": {
-        "status": "available",
-        "checkedAt": "2027-01-02T01:48:35.081220+00:00"
+        "status": "unavailable",
+        "reason": "connection",
+        "checkedAt": "2027-01-02T03:18:08.218727+00:00"
       }
     },
     {
